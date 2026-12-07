@@ -1,0 +1,5 @@
+cohort,rule_set,type_resolvable,biological_lgg_to_gbm,biological_gbm_to_lower,naming_only,biological_pct,naming_pct,unresolved
+GLASS,"common markers (IDH, 1p/19q, CDKN2A/B, EGFR amp)",266,4,2,6,2.255639097744361,2.255639097744361,0
+MSK,"common markers (IDH, 1p/19q, CDKN2A/B, EGFR amp)",582,21,0,19,3.6082474226804124,3.2646048109965635,3
+TCGA,full (cohort's own markers),820,68,0,24,8.292682926829269,2.926829268292683,14
+TCGA,"common markers (IDH, 1p/19q, CDKN2A/B, EGFR amp)",827,35,0,24,4.2321644498186215,2.902055622732769,7

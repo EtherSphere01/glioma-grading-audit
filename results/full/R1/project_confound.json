@@ -1,0 +1,137 @@
+{
+ "burden_by_project_within_idh": [
+  {
+   "idh": "mutant",
+   "variable": "mut_count",
+   "n_lgg_project": 405,
+   "n_gbm_project": 17,
+   "median_lgg": 18.0,
+   "median_gbm": 24.0,
+   "p_mannwhitney": 0.0008200276173674798
+  },
+  {
+   "idh": "mutant",
+   "variable": "purity",
+   "n_lgg_project": 330,
+   "n_gbm_project": 20,
+   "median_lgg": 0.77,
+   "median_gbm": 0.81,
+   "p_mannwhitney": 0.0837825076793543
+  },
+  {
+   "idh": "wildtype",
+   "variable": "mut_count",
+   "n_lgg_project": 80,
+   "n_gbm_project": 262,
+   "median_lgg": 33.0,
+   "median_gbm": 40.0,
+   "p_mannwhitney": 6.439809018119393e-06
+  },
+  {
+   "idh": "wildtype",
+   "variable": "purity",
+   "n_lgg_project": 72,
+   "n_gbm_project": 292,
+   "median_lgg": 0.705,
+   "median_gbm": 0.78,
+   "p_mannwhitney": 0.06217736568954661
+  }
+ ],
+ "h2_within_idh_wildtype": [
+  {
+   "cohort": "TCGA",
+   "stratum": "IDH-wildtype",
+   "genes_used": 14,
+   "n": 402,
+   "n_lgg": 81,
+   "n_gbm": 321,
+   "auc_age": 0.648795814479638,
+   "auc_full": 0.6755047369909503,
+   "delta": 0.026708922511312228,
+   "ci90": [
+    -0.058441209971159244,
+    0.1118590549937837
+   ],
+   "p_nb": 0.5964495452458538
+  },
+  {
+   "cohort": "MSK",
+   "stratum": "IDH-wildtype",
+   "genes_used": 14,
+   "n": 419,
+   "n_lgg": 63,
+   "n_gbm": 356,
+   "auc_age": 0.5616662904779102,
+   "auc_full": 0.5471128265318406,
+   "delta": -0.01455346394606957,
+   "ci90": [
+    -0.11957419429054435,
+    0.0904672663984052
+   ],
+   "p_nb": 0.814599838516439
+  }
+ ],
+ "leave_site_out": {
+  "model": "logistic regression, all predictors",
+  "scheme": "GroupKFold(5) by tissue-source site; pooled out-of-fold AUC",
+  "n_sites": 43,
+  "auc_leave_site_out": 0.9057891543774501,
+  "ci95_leave_site_out": [
+   0.8837429182248017,
+   0.9259920065847951
+  ],
+  "auc_random_cv": 0.9133668564495053,
+  "ci95_random_cv": [
+   0.8922835464585936,
+   0.9326971779617006
+  ],
+  "difference": -0.007577702072055215,
+  "ci95_difference": [
+   -0.0136700541661718,
+   -0.001728215100263789
+  ]
+ },
+ "call_set": "TCGA mutation flags are those of the UCI table (built from the TCGA-LGG and TCGA-GBM projects); the merged pan-glioma calls on cBioPortal (lgggbm_tcga_pub) cover only marker genes, so agreement is checked for EGFR and PDGFRA.",
+ "flag_agreement_by_project": [
+  {
+   "gene": "EGFR",
+   "project": "TCGA-LGG",
+   "n": 487,
+   "joint_pos": 30,
+   "uci_pos": 31,
+   "both": 28,
+   "uci_sensitivity_vs_joint": 0.9333333333333333,
+   "share_uci_pos_confirmed": 0.9032258064516129
+  },
+  {
+   "gene": "EGFR",
+   "project": "TCGA-GBM",
+   "n": 289,
+   "joint_pos": 54,
+   "uci_pos": 64,
+   "both": 50,
+   "uci_sensitivity_vs_joint": 0.9259259259259259,
+   "share_uci_pos_confirmed": 0.78125
+  },
+  {
+   "gene": "PDGFRA",
+   "project": "TCGA-LGG",
+   "n": 487,
+   "joint_pos": 5,
+   "uci_pos": 6,
+   "both": 4,
+   "uci_sensitivity_vs_joint": 0.8,
+   "share_uci_pos_confirmed": 0.6666666666666666
+  },
+  {
+   "gene": "PDGFRA",
+   "project": "TCGA-GBM",
+   "n": 289,
+   "joint_pos": 6,
+   "uci_pos": 13,
+   "both": 6,
+   "uci_sensitivity_vs_joint": 1.0,
+   "share_uci_pos_confirmed": 0.46153846153846156
+  }
+ ]
+}

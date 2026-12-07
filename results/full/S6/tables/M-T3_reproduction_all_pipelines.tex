@@ -1,0 +1,14 @@
+\begin{tabular}{llllrrllrrl}
+\toprule
+pipeline & read\_level & reported & reported\_protocol & as\_documented\_single\_split\_acc & as\_documented\_single\_split\_auc & as\_documented\_resamples\_acc & fair\_TCGA\_auc & split\_lottery\_mean\_acc & reported\_acc\_percentile & approximate\_reimplementation \\
+\midrule
+P1\_stacking\_GB\_LR & full text & \{"acc": 0.9405, "auc": 0.96\} & stratified 80/20, seed 42 & 0.869 & 0.921 & 0.870 +- 0.022 & 0.907 +- 0.006 & 0.871 & 99.800 & False \\
+P2\_GAM & full text & \{"acc": 0.9012, "f1": 0.8975, "cv\_acc\_own": 0.871\} & 80/20 held-out; Bayesian optimisation with 10-fold CV on training (MATLAB) & NaN & NaN & NaN & 0.921 +- 0.003 & 0.868 & 92.300 & True \\
+P3\_RFE\_SMOTE\_voting & full text + code & \{"auc\_tcga": 0.928, "auc\_cgga": 0.794\} & 80/20, random\_state=42, not stratified; CGGA external & NaN & NaN & NaN & 0.906 +- 0.006 & NaN & NaN & NaN \\
+P4\_LASSO\_XGBoost & full text & \{"acc": 0.863, "auc": 0.93, "acc\_lr": 0.8809\} & stratified 80/20; selection in training only & NaN & NaN & NaN & 0.914 +- 0.004 & 0.860 & 48.500 & True \\
+P5\_LightGBM & full text & \{"acc": 0.8988, "acc\_rf\_same\_split": 0.869\} & 80/20, random\_state=42, single split; random search 100 x 10-fold CV & NaN & NaN & NaN & 0.915 +- 0.003 & 0.858 & 93.600 & False \\
+P6\_oversampling\_ensemble & full text & \{"cv\_acc": 0.882, "auc": 0.923, "note": "ensembles significantly better than 3/4 single models"\} & stratified 10-fold CV & NaN & NaN & NaN & 0.917 +- 0.003 & NaN & NaN & NaN \\
+P7\_XGBoost & full text & \{"acc": 0.88, "auc": 0.92\} & shuffled 80/20, single split & NaN & NaN & NaN & 0.908 +- 0.004 & 0.846 & 89.900 & False \\
+P8\_voting\_FS\_ensemble & full text & \{"cv\_acc\_tcga": 0.87606, "cv\_acc\_cgga": 0.79668\} & 10-fold CV, selection inside folds & NaN & NaN & NaN & 0.911 +- 0.004 & NaN & NaN & NaN \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,284 @@
+{
+ "A_own_lottery_all5": {
+  "n": 5,
+  "u": [
+   0.998,
+   0.923,
+   0.485,
+   0.936,
+   0.899
+  ],
+  "fisher_T": 0.9783464822096736,
+  "p_exact": 0.003338585762385374,
+  "k_hat": 5.110663850609552,
+  "k_ci95": [
+   1.8326893021389046,
+   10.984235982750425
+  ],
+  "lr_k1": 8.269986042763712,
+  "p_lr": 0.0020152908111106763,
+  "ks_p": 0.0028344620029959965,
+  "median_u": 0.923,
+  "members": [
+   "P1_stacking_GB_LR",
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P7_XGBoost"
+  ]
+ },
+ "A_own_lottery_without_P1": {
+  "n": 4,
+  "u": [
+   0.923,
+   0.485,
+   0.936,
+   0.899
+  ],
+  "fisher_T": 0.9763444795390005,
+  "p_exact": 0.017571931681668568,
+  "k_hat": 4.096914648289583,
+  "k_ci95": [
+   1.2718872790667766,
+   9.517433462722506
+  ],
+  "lr_k1": 5.234562283989362,
+  "p_lr": 0.011071189741999892,
+  "ks_p": 0.017853147796999994,
+  "median_u": 0.911,
+  "members": [
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P7_XGBoost"
+  ]
+ },
+ "B_single_split_reference_lottery": {
+  "n": 19,
+  "u": [
+   0.998,
+   0.913,
+   0.311,
+   0.858,
+   0.615,
+   0.0005,
+   0.311,
+   0.9995,
+   0.729,
+   0.729,
+   0.0005,
+   0.951,
+   0.913,
+   0.951,
+   0.9995,
+   0.951,
+   0.527,
+   0.913,
+   0.615
+  ],
+  "fisher_T": 20.362648776148898,
+  "p_exact": 0.6486058795764955,
+  "k_hat": 1.0,
+  "k_ci95": [
+   1.0,
+   1.4244119659294479
+  ],
+  "lr_k1": 0.0,
+  "p_lr": 1.0,
+  "ks_p": 0.002280188763553817,
+  "median_u": 0.858,
+  "members": [
+   "S003",
+   "S001",
+   "S100",
+   "S033",
+   "S117",
+   "S016",
+   "S005",
+   "S007",
+   "S014",
+   "S020",
+   "S021",
+   "S035",
+   "S036",
+   "S037",
+   "S044",
+   "S046",
+   "S054",
+   "S091",
+   "S112"
+  ]
+ },
+ "B_single_split_without_S003": {
+  "n": 18,
+  "u": [
+   0.913,
+   0.311,
+   0.858,
+   0.615,
+   0.0005,
+   0.311,
+   0.9995,
+   0.729,
+   0.729,
+   0.0005,
+   0.951,
+   0.913,
+   0.951,
+   0.9995,
+   0.951,
+   0.527,
+   0.913,
+   0.615
+  ],
+  "fisher_T": 20.360646773478223,
+  "p_exact": 0.7296124903502117,
+  "k_hat": 1.0,
+  "k_ci95": [
+   1.0,
+   1.377424582559925
+  ],
+  "lr_k1": 0.0,
+  "p_lr": 1.0,
+  "ks_p": 0.007149724248569779,
+  "median_u": 0.7935,
+  "members": [
+   "S001",
+   "S100",
+   "S033",
+   "S117",
+   "S016",
+   "S005",
+   "S007",
+   "S014",
+   "S020",
+   "S021",
+   "S035",
+   "S036",
+   "S037",
+   "S044",
+   "S046",
+   "S054",
+   "S091",
+   "S112"
+  ]
+ },
+ "C_cv_control_reference_lottery": {
+  "n": 5,
+  "u": [
+   0.729,
+   0.615,
+   0.527,
+   0.415,
+   0.527
+  ],
+  "fisher_T": 2.9628007777820864,
+  "p_exact": 0.17852535186412652,
+  "k_hat": 1.6875923745851498,
+  "k_ci95": [
+   1.0,
+   3.6271047024394942
+  ],
+  "lr_k1": 1.1586303831766243,
+  "p_lr": 0.14087488404343582,
+  "ks_p": 0.13551823981875002,
+  "median_u": 0.527,
+  "members": [
+   "S032",
+   "S057",
+   "S045",
+   "S002",
+   "S004"
+  ]
+ },
+ "correlated_attempts": {
+  "pipelines": [
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P7_XGBoost"
+  ],
+  "mean_between_pipeline_correlation": 0.8117572633934339,
+  "range_correlation": [
+   0.7743249856251836,
+   0.8340525618941674
+  ],
+  "table": [
+   {
+    "m": 1,
+    "gain_best_of_m_models_same_split": 0.00047470238095237427,
+    "gain_best_of_m_independent_splits": 8.035714285725692e-05
+   },
+   {
+    "m": 2,
+    "gain_best_of_m_models_same_split": 0.0076785714285714235,
+    "gain_best_of_m_independent_splits": 0.013787202380952435
+   },
+   {
+    "m": 3,
+    "gain_best_of_m_models_same_split": 0.010705357142857252,
+    "gain_best_of_m_independent_splits": 0.02120386904761906
+   },
+   {
+    "m": 4,
+    "gain_best_of_m_models_same_split": 0.013041666666666618,
+    "gain_best_of_m_independent_splits": 0.02546130952380954
+   }
+  ]
+ },
+ "notes": "u = mid-rank percentile in the lottery. p_exact: one-sided exact test of 'one honest draw' (Gamma(n,1) on -sum log u). k_hat: maximum-likelihood number of independent splits under best-of-k; profile 95% interval. A common under-performance of our re-implementations would also raise u; the cross-validated claims, which agree with our CV estimates, bound it.",
+ "gap_per_metric": [
+  {
+   "metric": "acc",
+   "excludes_unstated_size": false,
+   "n_single": 6,
+   "n_cv": 6,
+   "median_single": 0.02886276019389794,
+   "ci_single": "(-0.057377245508982044, 0.05552895637296845)",
+   "median_cv": 0.0030887396635300157,
+   "ci_cv": "(-0.010156759338465882, 0.007329911605360784)",
+   "p_perm_median": 0.030303030303030304,
+   "p_perm_mean": 0.39826839826839827,
+   "n_permutations": 924
+  },
+  {
+   "metric": "acc",
+   "excludes_unstated_size": true,
+   "n_single": 5,
+   "n_cv": 6,
+   "median_single": 0.03087778728257773,
+   "ci_single": "(-0.004696036498431755, 0.06946492728828069)",
+   "median_cv": 0.0030887396635300157,
+   "ci_cv": "(-0.010156759338465882, 0.007329911605360784)",
+   "p_perm_median": 0.04112554112554113,
+   "p_perm_mean": 0.012987012987012988,
+   "n_permutations": 462
+  },
+  {
+   "metric": "auc",
+   "excludes_unstated_size": false,
+   "n_single": 4,
+   "n_cv": 3,
+   "median_single": 0.01654217689897014,
+   "ci_single": "(0.00886238533663608, 0.03977701089770269)",
+   "median_cv": 0.004325885885479108,
+   "ci_cv": "(0.0002263913800497619, 0.00562556953333726)",
+   "p_perm_median": 0.05714285714285714,
+   "p_perm_mean": 0.02857142857142857,
+   "n_permutations": 35
+  },
+  {
+   "metric": "auc",
+   "excludes_unstated_size": true,
+   "n_single": 4,
+   "n_cv": 3,
+   "median_single": 0.01654217689897014,
+   "ci_single": "(0.00886238533663608, 0.03977701089770269)",
+   "median_cv": 0.004325885885479108,
+   "ci_cv": "(0.0002263913800497619, 0.00562556953333726)",
+   "p_perm_median": 0.05714285714285714,
+   "p_perm_mean": 0.02857142857142857,
+   "n_permutations": 35
+  }
+ ]
+}

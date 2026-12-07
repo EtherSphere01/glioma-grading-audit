@@ -1,0 +1,13 @@
+item,agreement,kappa
+1 Protocol,0.889,0.839
+2 Leakage before split,0.852,0.746
+3 Best of many on one test set,0.926,0.816
+4 Simple baseline,1.0,1.0
+5 Uncertainty reported,1.0,1.0
+6 External validation,1.0,1.0
+7 Calibration,1.0,1.0
+RoB Participants,0.963,0.886
+RoB Predictors,1.0,1.0
+RoB Outcome,1.0,1.0
+RoB Analysis,0.926,0.719
+Overall,0.926,0.707

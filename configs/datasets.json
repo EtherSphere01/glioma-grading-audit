@@ -1,0 +1,32 @@
+{
+ "TCGA_UCI": {
+  "source": "csv",
+  "task": "binary",
+  "kaggle_slug": "glioma-audit-data",
+  "csv": "tcga_uci.csv",
+  "label_col": "y",
+  "group_col": "patient_id",
+  "license": "CC BY 4.0",
+  "url": "https://archive.ics.uci.edu/dataset/759"
+ },
+ "MSK_2019": {
+  "source": "csv",
+  "task": "binary",
+  "kaggle_slug": "glioma-audit-data",
+  "csv": "msk_2019.csv",
+  "label_col": "y",
+  "group_col": "patient_id",
+  "license": "public cBioPortal data (cite Jonsson 2019)",
+  "url": "https://www.cbioportal.org/study/summary?id=glioma_mskcc_2019"
+ },
+ "GLASS": {
+  "source": "csv",
+  "task": "binary",
+  "kaggle_slug": "glioma-audit-data",
+  "csv": "glass.csv",
+  "label_col": "y",
+  "group_col": "patient_id",
+  "license": "public cBioPortal data (cite Varn 2022)",
+  "url": "https://www.cbioportal.org/study/summary?id=difg_glass"
+ }
+}

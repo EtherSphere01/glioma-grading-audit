@@ -1,0 +1,98 @@
+{
+ "2": {
+  "GLASS-GLASS": {
+   "matches": 45,
+   "pairs": 10878,
+   "per_100k": 413.68
+  },
+  "MSK-MSK": {
+   "matches": 103,
+   "pairs": 68265,
+   "per_100k": 150.88
+  },
+  "TCGA-TCGA": {
+   "matches": 335,
+   "pairs": 163878,
+   "per_100k": 204.42
+  },
+  "GLASS-MSK": {
+   "matches": 131,
+   "pairs": 54760,
+   "per_100k": 239.23
+  },
+  "GLASS-TCGA": {
+   "matches": 209,
+   "pairs": 84804,
+   "per_100k": 246.45
+  },
+  "MSK-TCGA": {
+   "matches": 290,
+   "pairs": 212010,
+   "per_100k": 136.79
+  }
+ },
+ "3": {
+  "GLASS-GLASS": {
+   "matches": 41,
+   "pairs": 3403,
+   "per_100k": 1204.82
+  },
+  "MSK-MSK": {
+   "matches": 73,
+   "pairs": 18528,
+   "per_100k": 394.0
+  },
+  "TCGA-TCGA": {
+   "matches": 268,
+   "pairs": 54285,
+   "per_100k": 493.69
+  },
+  "GLASS-MSK": {
+   "matches": 114,
+   "pairs": 16019,
+   "per_100k": 711.65
+  },
+  "GLASS-TCGA": {
+   "matches": 175,
+   "pairs": 27390,
+   "per_100k": 638.92
+  },
+  "MSK-TCGA": {
+   "matches": 231,
+   "pairs": 63690,
+   "per_100k": 362.69
+  }
+ },
+ "4": {
+  "GLASS-GLASS": {
+   "matches": 0,
+   "pairs": 105,
+   "per_100k": 0.0
+  },
+  "MSK-MSK": {
+   "matches": 1,
+   "pairs": 1653,
+   "per_100k": 60.5
+  },
+  "TCGA-TCGA": {
+   "matches": 1,
+   "pairs": 3003,
+   "per_100k": 33.3
+  },
+  "GLASS-MSK": {
+   "matches": 1,
+   "pairs": 870,
+   "per_100k": 114.94
+  },
+  "GLASS-TCGA": {
+   "matches": 1,
+   "pairs": 1170,
+   "per_100k": 85.47
+  },
+  "MSK-TCGA": {
+   "matches": 3,
+   "pairs": 4524,
+   "per_100k": 66.31
+  }
+ }
+}

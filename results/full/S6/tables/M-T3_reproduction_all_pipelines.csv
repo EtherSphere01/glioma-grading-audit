@@ -1,0 +1,9 @@
+pipeline,read_level,reported,reported_protocol,as_documented_single_split_acc,as_documented_single_split_auc,as_documented_resamples_acc,fair_TCGA_auc,split_lottery_mean_acc,reported_acc_percentile,approximate_reimplementation
+P1_stacking_GB_LR,full text,"{""acc"": 0.9405, ""auc"": 0.96}","stratified 80/20, seed 42",0.8690476190476191,0.9205749963699724,0.870 +- 0.022,0.907 +- 0.006,0.870529761904762,99.8,False
+P2_GAM,full text,"{""acc"": 0.9012, ""f1"": 0.8975, ""cv_acc_own"": 0.871}",80/20 held-out; Bayesian optimisation with 10-fold CV on training (MATLAB),,,,0.921 +- 0.003,0.8677261904761905,92.30000000000001,True
+P3_RFE_SMOTE_voting,full text + code,"{""auc_tcga"": 0.928, ""auc_cgga"": 0.794}","80/20, random_state=42, not stratified; CGGA external",,,,0.906 +- 0.006,,,
+P4_LASSO_XGBoost,full text,"{""acc"": 0.863, ""auc"": 0.93, ""acc_lr"": 0.8809}",stratified 80/20; selection in training only,,,,0.914 +- 0.004,0.8601785714285715,48.5,True
+P5_LightGBM,full text,"{""acc"": 0.8988, ""acc_rf_same_split"": 0.869}","80/20, random_state=42, single split; random search 100 x 10-fold CV",,,,0.915 +- 0.003,0.8582202380952381,93.60000000000001,False
+P6_oversampling_ensemble,full text,"{""cv_acc"": 0.882, ""auc"": 0.923, ""note"": ""ensembles significantly better than 3/4 single models""}",stratified 10-fold CV,,,,0.917 +- 0.003,,,
+P7_XGBoost,full text,"{""acc"": 0.88, ""auc"": 0.92}","shuffled 80/20, single split",,,,0.908 +- 0.004,0.8464761904761905,89.9,False
+P8_voting_FS_ensemble,full text,"{""cv_acc_tcga"": 0.87606, ""cv_acc_cgga"": 0.79668}","10-fold CV, selection inside folds",,,,0.911 +- 0.004,,,

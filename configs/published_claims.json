@@ -1,0 +1,44 @@
+{
+ "_note": "Published explanation claims per pipeline, as stated in each paper (text) and, where available, its figure. Direction = effect of a mutation on the predicted probability of GBM: '+' raises it, '-' lowers it. 'pending' = full text not yet extracted. Pipeline ids only; citations in the bibliography.",
+ "P1_stacking_GB_LR": {
+  "source": "text (abstract and results) and SHAP summary figure",
+  "text_claims": {
+   "IDH1": "-",
+   "IDH2": "-",
+   "TP53": "-",
+   "PTEN": "-"
+  },
+  "figure_claims": {
+   "IDH1": "-",
+   "IDH2": "-",
+   "TP53": "+",
+   "PTEN": "+",
+   "EGFR": "+",
+   "RB1": "+",
+   "NF1": "-",
+   "ATRX": "-",
+   "PIK3CA": "-"
+  },
+  "text_note": "text calls TP53 and PTEN 'negative indicators' (may refer to tumour-suppressor biology rather than the SHAP sign)"
+ },
+ "P2_GAM": {
+  "source": "pending full text",
+  "text_claims": {},
+  "figure_claims": {}
+ },
+ "P4_LASSO_XGBoost": {
+  "source": "pending full text",
+  "text_claims": {},
+  "figure_claims": {}
+ },
+ "P5_LightGBM": {
+  "source": "pending full text",
+  "text_claims": {},
+  "figure_claims": {}
+ },
+ "P7_XGBoost": {
+  "source": "pending full text",
+  "text_claims": {},
+  "figure_claims": {}
+ }
+}

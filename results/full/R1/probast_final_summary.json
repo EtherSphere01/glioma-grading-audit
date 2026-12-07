@@ -1,0 +1,22 @@
+{
+ "single_split": 12,
+ "cv": 7,
+ "both": 6,
+ "not_stated": 2,
+ "leak_yes": 7,
+ "leak_unclear": 16,
+ "best_of_many": 20,
+ "baseline": 10,
+ "uncertainty": 2,
+ "external": 3,
+ "calibration": 5,
+ "overall": {
+  "high": 23,
+  "unclear": 4
+ },
+ "analysis": {
+  "high": 23,
+  "unclear": 2,
+  "low": 2
+ }
+}

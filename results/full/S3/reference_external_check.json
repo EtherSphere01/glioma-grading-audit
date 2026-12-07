@@ -1,0 +1,7 @@
+{
+ "expected_feasibility": {
+  "MSK": 0.8514,
+  "GLASS": 0.9557
+ },
+ "note": "reference-study stacking here uses SHARED features without race/Number_of_mutations (harmonised protocol); the feasibility value used race=majority and the UCI preprocessed file, so small differences are expected and reported."
+}

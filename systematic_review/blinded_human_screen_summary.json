@@ -1,0 +1,160 @@
+{
+ "primary": {
+  "three_class": {
+   "kappa": 0.619,
+   "kappa_95ci": [
+    0.495,
+    0.731
+   ],
+   "agreement_pct": 86.8,
+   "n": 190
+  },
+  "advance_vs_exclude": {
+   "kappa": 0.756,
+   "kappa_95ci": [
+    0.633,
+    0.86
+   ],
+   "agreement_pct": 92.1,
+   "n": 190
+  },
+  "counts_A": {
+   "include": 22,
+   "uncertain": 13,
+   "exclude": 155
+  },
+  "counts_B": {
+   "uncertain": 24,
+   "include": 18,
+   "exclude": 148
+  },
+  "disagreements": 25,
+  "disagreements_that_change_advance": 15
+ },
+ "method": "two human screeners, independent, blinded to all earlier decisions, to each other and to study codes; own random order per sheet; three-class Cohen's kappa with 2,000-resample bootstrap 95% interval",
+ "secondary": {
+  "adjudicated_final": {
+   "A": {
+    "kappa": 0.858,
+    "kappa_95ci": [
+     0.761,
+     0.939
+    ],
+    "agreement_pct": 95.8,
+    "n": 190
+   },
+   "B": {
+    "kappa": 0.679,
+    "kappa_95ci": [
+     0.56,
+     0.795
+    ],
+    "agreement_pct": 89.5,
+    "n": 190
+   },
+   "A_advance": {
+    "kappa": 0.907,
+    "kappa_95ci": [
+     0.822,
+     0.98
+    ],
+    "agreement_pct": 97.4,
+    "n": 190
+   },
+   "B_advance": {
+    "kappa": 0.796,
+    "kappa_95ci": [
+     0.682,
+     0.897
+    ],
+    "agreement_pct": 93.7,
+    "n": 190
+   }
+  },
+  "screener1": {
+   "A": {
+    "kappa": 0.804,
+    "kappa_95ci": [
+     0.702,
+     0.896
+    ],
+    "agreement_pct": 94.2,
+    "n": 190
+   },
+   "B": {
+    "kappa": 0.664,
+    "kappa_95ci": [
+     0.549,
+     0.779
+    ],
+    "agreement_pct": 88.9,
+    "n": 190
+   },
+   "A_advance": {
+    "kappa": 0.907,
+    "kappa_95ci": [
+     0.822,
+     0.98
+    ],
+    "agreement_pct": 97.4,
+    "n": 190
+   },
+   "B_advance": {
+    "kappa": 0.796,
+    "kappa_95ci": [
+     0.682,
+     0.897
+    ],
+    "agreement_pct": 93.7,
+    "n": 190
+   }
+  },
+  "advanced_by_a_human_but_excluded_earlier": [
+   "S019",
+   "S034",
+   "S047",
+   "S074",
+   "S075",
+   "S084",
+   "S085",
+   "S096",
+   "S104",
+   "S108",
+   "S125",
+   "S130",
+   "S135",
+   "S157",
+   "S161",
+   "S162"
+  ],
+  "advanced_earlier_but_excluded_by_both_humans": []
+ },
+ "adjudication": {
+  "disagreements": 25,
+  "resolved_by_A_plus_B": 24,
+  "resolved_by_third_person": 1,
+  "human_consensus_counts": {
+   "include": 21,
+   "uncertain": 10,
+   "exclude": 159
+  },
+  "advanced_to_full_text": 31,
+  "earlier_advanced_all_confirmed": true,
+  "new_full_text_checks": [
+   "S019"
+  ],
+  "note": "kappa values above were computed before adjudication and are not recomputed",
+  "full_text_outcome": {
+   "S019": "excluded at full text, E3 (three-subtype task, criterion 3)"
+  },
+  "prisma_final": {
+   "screened": 190,
+   "excluded_title_abstract": 159,
+   "full_texts_sought": 31,
+   "not_retrieved": 3,
+   "assessed": 28,
+   "excluded_full_text": 1,
+   "included": 27
+  }
+ }
+}

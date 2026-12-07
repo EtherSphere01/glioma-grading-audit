@@ -1,0 +1,11 @@
+# Local / CPU (no PyTorch). Used for smoke tests and all CPU analyses.
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+matplotlib
+shap
+imbalanced-learn
+jinja2
+pytest
+huggingface_hub[cli]  # pull Kaggle results from the private HF dataset (login: .venv/bin/hf auth login)

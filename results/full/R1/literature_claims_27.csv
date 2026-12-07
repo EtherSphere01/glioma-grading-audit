@@ -1,0 +1,39 @@
+study,pipeline,audited,venue_tier,metric,reported,protocol,test_n_or_folds,dataset_note,source,extraction_note
+S003,P1,yes,Q1,acc,0.9405,single split,168 (stratified 80/20 seed 42),UCI TCGA 839,full text,reference study; stacking GB+LR
+S003,P1,yes,Q1,auc,0.960,single split,168,UCI TCGA 839,full text,
+S001,P2,yes,Q2,acc,0.9012,single split,20% hold-out,UCI TCGA 839,full text,headline; the paper also reports its own 10-fold CV accuracy 0.871
+S018,P3,yes,Q1,auc,0.928,single split,non-stratified split,UCI TCGA 839,full text,best ensemble AUC
+S100,P4,yes,Q1,acc,0.863,single split,stratified 80/20,UCI TCGA 839,full text,XGBoost pipeline accuracy
+S100,P4,yes,Q1,auc,0.930,single split,stratified 80/20,UCI TCGA 839,full text,
+S033,P5,yes,not indexed,acc,0.8988,single split,80/20 seed 42,UCI TCGA 839,full text,
+S032,P6,yes,Q1,acc,0.882,cross-validation,10-fold,UCI TCGA 839,full text,
+S032,P6,yes,Q1,auc,0.923,cross-validation,10-fold,UCI TCGA 839,full text,
+S117,P7,yes,Q1,acc,0.880,single split,80/20,UCI TCGA 839,full text,
+S117,P7,yes,Q1,auc,0.920,single split,80/20,UCI TCGA 839,full text,
+S057,P8,yes,Q1,acc,0.876,cross-validation,10-fold,UCI TCGA 839,full text,
+S057,P8,yes,Q1,auc,0.920,cross-validation,10-fold,UCI TCGA 839,full text,
+S045,S045,yes,Q1,acc,0.870,cross-validation,5-fold,UCI TCGA 839,full text,
+S045,S045,yes,Q1,auc,0.911,cross-validation,5-fold,UCI TCGA 839,full text,
+S080,S080,yes,Q1,mcc,0.742,cross-validation,cross-validation,UCI TCGA 839,full text,accuracy not given as headline
+S002,S002,yes,Q1,acc,0.864,cross-validation,5-fold stratified,UCI TCGA 839,full text,
+S002,S002,yes,Q1,auc,0.919,cross-validation,5-fold stratified,UCI TCGA 839,full text,
+S016,S016,yes,Q1,acc,0.740,single split,size not stated,UCI TCGA 839,full text,quantum classifier headline; the paper also reports CV accuracy 0.83
+S004,,no,Q4,acc,0.8712,cross-validation,5- and 10-fold,UCI TCGA 839,full text,logistic regression best
+S005,,no,conference (not CORE-listed),acc,0.8613,single split,stratified 80/20,UCI TCGA 839,full text,AUC 0.9057
+S005,,no,conference (not CORE-listed),auc,0.9057,single split,stratified 80/20,UCI TCGA 839,full text,
+S006,,no,not indexed,auc,0.935,single split,30% hold-out (n = 337),different table: 1122 rows; grade II vs III/IV,full text,not comparable to the 839-patient LGG/GBM task; excluded from the lottery comparison
+S007,,no,conference (not CORE-listed),acc,0.9943,single split,257 test samples,UCI 832-839 rows,full text,
+S014,,no,not indexed,acc,0.882,single split,262 test samples,UCI-derived,full text,AUC 0.945
+S014,,no,not indexed,auc,0.945,single split,262 test samples,UCI-derived,full text,
+S020,,no,conference (not CORE-listed),acc,0.881,single split,stratified 80/20,UCI TCGA 839,full text,AUC 0.920; SMOTE
+S020,,no,conference (not CORE-listed),auc,0.920,single split,stratified 80/20,UCI TCGA 839,full text,
+S021,,no,not indexed,acc,0.760,single split,test set,UCI TCGA 839,full text,decision tree
+S035,,no,conference (not CORE-listed),acc,0.910,single split,held-out test after 5-fold tuning,UCI TCGA 839,full text,MLP + genetic algorithm
+S036,,no,not indexed,acc,0.900,not stated,not stated,UCI TCGA 839,full text,DNN after logistic-regression feature screening
+S037,,no,not indexed,acc,0.9048,single split,80:20,UCI TCGA 839,full text,Optuna-tuned LR
+S044,,no,conference (not CORE-listed),acc,0.963,not stated,mixed CV and percentage splits; headline protocol unclear,UCI TCGA 839,full text,
+S046,,no,conference (not CORE-listed),acc,0.907,single split,90:10 'validation',UCI TCGA 839,full text,
+S054,,no,not indexed,acc,0.873,single split,252 test samples,UCI TCGA 839,full text,
+S091,,no,conference (not CORE-listed),acc,0.90,single split,70/15/15,UCI TCGA 839,full text,'up to ~90%'
+S112,,no,conference (national),acc,0.8808,single split,stratified 80/20 (mean of repeated runs),UCI TCGA 839,full text,AUC 0.9181
+S112,,no,conference (national),auc,0.9181,single split,stratified 80/20,UCI TCGA 839,full text,

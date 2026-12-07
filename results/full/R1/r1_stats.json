@@ -1,0 +1,43 @@
+{
+ "n_units": 2775,
+ "models": 37,
+ "friedman_over_cohorts": {
+  "friedman_chi2": 73.12660028449505,
+  "friedman_p": 0.00024937064212340524,
+  "k_models": 37,
+  "n_cohorts": 3,
+  "nemenyi_cd": 34.03014092021886
+ },
+ "audited": {
+  "GLASS": {
+   "n": 12,
+   "equiv_0_01": 0,
+   "equiv_0_02": 4,
+   "equiv_0_03": 11,
+   "superior_holm": 0,
+   "inferior_holm": 0,
+   "median_d": -0.0009729716447982773,
+   "median_se": 0.010177159978647338
+  },
+  "MSK": {
+   "n": 12,
+   "equiv_0_01": 0,
+   "equiv_0_02": 0,
+   "equiv_0_03": 0,
+   "superior_holm": 0,
+   "inferior_holm": 0,
+   "median_d": 0.02664841437632135,
+   "median_se": 0.013445579598287686
+  },
+  "TCGA": {
+   "n": 12,
+   "equiv_0_01": 0,
+   "equiv_0_02": 0,
+   "equiv_0_03": 11,
+   "superior_holm": 0,
+   "inferior_holm": 0,
+   "median_d": 0.012496304568416165,
+   "median_se": 0.007205684417982115
+  }
+ }
+}

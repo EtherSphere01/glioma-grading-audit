@@ -1,0 +1,10 @@
+cohort,stratum,n,n_hist_gbm,n_hist_lgg,events,method,note,estimate,ci95_lo,ci95_hi,p,unit
+GLASS,CNS5 grade 4,175,171,4,156,all,fewer than 10 in a group: not estimated,,,,,
+MSK,CNS5 grade 4,422,368,54,168,"RMST pseudo-obs, age linear",,7.221053349408002,0.25972610391055984,14.182380594905442,0.042043435676746954,"months (5-year RMST, GBM minus LGG label)"
+MSK,CNS5 grade 4,422,368,54,168,"RMST pseudo-obs, age spline",,7.384442443984989,0.4207180096156389,14.34816687835434,0.037674695174929954,"months (5-year RMST, GBM minus LGG label)"
+MSK,CNS5 grade 4,422,368,54,168,"Cox, age spline (3 df)",,0.7451133399138445,0.4853178082268678,1.1439800475197732,0.17861509795387517,"hazard ratio, GBM vs LGG label"
+MSK,CNS5 grade 4,422,368,54,168,"Cox, stratified by age quartile (+ age linear)",,0.7637984125342904,0.4962593515645468,1.1755708243092375,0.22067256499592333,"hazard ratio, GBM vs LGG label"
+TCGA,CNS5 grade 4,409,339,70,257,"RMST pseudo-obs, age linear",,-4.140681777057474,-9.33035026677257,1.0489867126576211,0.11786528801812171,"months (5-year RMST, GBM minus LGG label)"
+TCGA,CNS5 grade 4,409,339,70,257,"RMST pseudo-obs, age spline",,-4.148954035298914,-9.354477223213966,1.056569152616138,0.11825299859447458,"months (5-year RMST, GBM minus LGG label)"
+TCGA,CNS5 grade 4,409,339,70,257,"Cox, age spline (3 df)",,1.3363357851911295,0.9005067352360894,1.9830982500249752,0.1499783242996045,"hazard ratio, GBM vs LGG label"
+TCGA,CNS5 grade 4,409,339,70,257,"Cox, stratified by age quartile (+ age linear)",,1.3344130950496476,0.8982660076605079,1.9823285007495963,0.15310403621185134,"hazard ratio, GBM vs LGG label"

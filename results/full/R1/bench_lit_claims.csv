@@ -1,0 +1,335 @@
+dataset,openalex_id,doi,year,venue,headline_acc,n_acc_values,protocol
+pima,https://openalex.org/W3130449168,https://doi.org/10.1016/j.icte.2021.02.004,2021,ICT Express,0.8859999999999999,1,not stated
+pima,https://openalex.org/W4414100153,https://doi.org/10.64252/3a8wqx36,2025,International Journal of Environmental Sciences,0.956,1,cross-validation
+pima,https://openalex.org/W7163586059,https://doi.org/10.55041/isjem07791,2026,International Scientific Journal of Engineering and Management,0.7532,2,not stated
+pima,https://openalex.org/W4412202047,https://doi.org/10.17694/bajece.1577929,2025,Balkan Journal of Electrical and Computer Engineering,0.83,2,cross-validation
+pima,https://openalex.org/W7219403119,,2025,Journal of Basic Physical Research,0.88,1,not stated
+pima,https://openalex.org/W7212269371,https://doi.org/10.14744/sigma.2026.2065,2026,Sigma Journal of Engineering and Natural Sciences – Sigma Mühendislik ve Fen Bilimleri Dergisi,0.8,1,not stated
+pima,https://openalex.org/W3204734758,https://doi.org/10.1155/2021/9930985,2021,Journal of Healthcare Engineering,0.8726,2,not stated
+pima,https://openalex.org/W4408171289,https://doi.org/10.56397/jimr/2025.02.07,2025,Journal of Innovations in Medical Research,0.85,1,not stated
+pima,https://openalex.org/W4406087158,https://doi.org/10.1038/s41598-024-82420-9,2025,Scientific Reports,0.905,1,not stated
+pima,https://openalex.org/W4220755962,https://doi.org/10.1016/j.cmpb.2022.106773,2022,Computer Methods and Programs in Biomedicine,0.9734,1,cross-validation
+pima,https://openalex.org/W4400833693,https://doi.org/10.52783/cana.v31.1008,2024,Communications on Applied Nonlinear Analysis,0.8986,1,not stated
+pima,https://openalex.org/W4407186477,https://doi.org/10.1038/s41598-025-87471-0,2025,Scientific Reports,0.9813,4,not stated
+pima,https://openalex.org/W4327981248,https://doi.org/10.32736/sisfokom.v12i1.1598,2023,Jurnal Sisfokom (Sistem Informasi dan Komputer),0.8312,1,not stated
+pima,https://openalex.org/W7203728474,https://doi.org/10.29024/jsim.283,2026,Journal of Scientific Innovation in Medicine,0.98,1,not stated
+pima,https://openalex.org/W4311364090,https://doi.org/10.1049/htl2.12039,2022,Healthcare Technology Letters,0.81,1,not stated
+pima,https://openalex.org/W4392855211,https://doi.org/10.33093/jetap.2024.6.1.12,2024,Journal of Engineering Technology and Applied Physics,0.92,2,single split
+pima,https://openalex.org/W3179092643,https://doi.org/10.3390/ijerph18147346,2021,International Journal of Environmental Research and Public Health,0.7826000000000001,1,cross-validation
+pima,https://openalex.org/W7212108567,https://doi.org/10.32628/cseit261253,2026,International Journal of Scientific Research in Computer Science Engineering and Information Technology,0.7726999999999999,1,cross-validation
+pima,https://openalex.org/W4391068733,https://doi.org/10.1016/j.heliyon.2024.e24536,2024,Heliyon,0.955,3,cross-validation
+pima,https://openalex.org/W4387954815,https://doi.org/10.26682/sjuod.2023.26.2.24,2023,The Journal of The University of Duhok,0.85,1,single split
+pima,https://openalex.org/W4393342543,https://doi.org/10.58346/jowua.2024.i1.015,2024,Journal of Wireless Mobile Networks Ubiquitous Computing and Dependable Applications,0.76,1,single split
+pima,https://openalex.org/W4230182985,https://doi.org/10.35940/ijitee.k2155.0981119,2019,International Journal of Innovative Technology and Exploring Engineering,0.7759999999999999,1,not stated
+pima,https://openalex.org/W7212155246,https://doi.org/10.5281/zenodo.22693310,2026,Zenodo (CERN European Organization for Nuclear Research),0.7726999999999999,1,cross-validation
+pima,https://openalex.org/W2937002248,https://doi.org/10.5815/ijieeb.2019.02.03,2019,International Journal of Information Engineering and Electronic Business,0.9834999999999999,2,cross-validation
+pima,https://openalex.org/W4317039742,https://doi.org/10.11591/eei.v12i3.4412,2023,Bulletin of Electrical Engineering and Informatics,0.987,2,not stated
+pima,https://openalex.org/W4384557662,https://doi.org/10.3390/diagnostics13142383,2023,Diagnostics,0.7959999999999999,2,not stated
+pima,https://openalex.org/W4381489033,https://doi.org/10.1007/s44174-023-00104-w,2023,Biomedical Materials & Devices,0.97,2,not stated
+pima,https://openalex.org/W2341040259,https://doi.org/10.5120/ijca2016909426,2016,International Journal of Computer Applications,0.98,1,not stated
+pima,https://openalex.org/W4410462885,https://doi.org/10.9734/ajrcos/2025/v18i6682,2025,Asian Journal of Research in Computer Science,0.8109999999999999,1,cross-validation
+pima,https://openalex.org/W4387881537,https://doi.org/10.1016/j.health.2023.100273,2023,Healthcare Analytics,0.91,1,not stated
+pima,https://openalex.org/W4412816191,https://doi.org/10.33022/ijcs.v14i4.4947,2025,Indonesian Journal of Computer Science,0.7565000000000001,1,not stated
+pima,https://openalex.org/W7222870229,https://doi.org/10.65542/djei.v2i4.99,2026,Dasinya Journal for Engineering and Informatics,0.8204,1,cross-validation
+pima,https://openalex.org/W4405145798,https://doi.org/10.70729/se211220184029,2021,International Journal of Scientific Engineering and Research,0.8523999999999999,2,not stated
+pima,https://openalex.org/W4389349937,https://doi.org/10.17762/ijritcc.v11i9.8868,2023,International Journal on Recent and Innovation Trends in Computing and Communication,0.65,1,not stated
+pima,https://openalex.org/W4210882272,https://doi.org/10.1007/s13755-021-00168-2,2022,Health Information Science and Systems,0.9091,1,not stated
+pima,https://openalex.org/W4405934136,https://doi.org/10.3390/healthcare13010037,2024,Healthcare,0.8,1,not stated
+pima,https://openalex.org/W4412646020,https://doi.org/10.55041/isjem04830,2025,International Scientific Journal of Engineering and Management,0.8,1,not stated
+pima,https://openalex.org/W4408589190,https://doi.org/10.56294/dm2025545,2025,Data & Metadata,0.7857,2,not stated
+pima,https://openalex.org/W4405062081,https://doi.org/10.47738/jads.v5i4.363,2024,Journal of Applied Data Sciences,0.99,1,cross-validation
+pima,https://openalex.org/W4286517661,https://doi.org/10.18280/ria.360301,2022,Revue d intelligence artificielle,0.882,1,not stated
+pima,https://openalex.org/W2991751580,https://doi.org/10.3390/machines7040074,2019,Machines,0.77,5,cross-validation
+pima,https://openalex.org/W4401185686,https://doi.org/10.54254/2755-2721/86/20241610,2024,Applied and Computational Engineering,0.7867000000000001,1,not stated
+pima,https://openalex.org/W4328122715,https://doi.org/10.22399/ijcesen.1185474,2023,International Journal of Computational and Experimental Science and Engineering,0.8170999999999999,1,not stated
+pima,https://openalex.org/W7115069891,https://doi.org/10.5281/zenodo.17919561,2025,International Journal of Emerging Trends in Engineering and Development,0.823,1,not stated
+pima,https://openalex.org/W4396856280,https://doi.org/10.31315/telematika.v20i2.9676,2023,Telematika,0.995,1,cross-validation
+pima,https://openalex.org/W7154625734,https://doi.org/10.37802/joti.v8i1.1195,2026,Journal of Technology and Informatics (JoTI),0.897,1,not stated
+pima,https://openalex.org/W4387293609,https://doi.org/10.1186/s12859-023-05488-6,2023,BMC Bioinformatics,0.9612999999999999,1,not stated
+pima,https://openalex.org/W4393865573,https://doi.org/10.47836/pjst.32.3.19,2024,Pertanika journal of science & technology,0.81,1,not stated
+pima,https://openalex.org/W7116981120,https://doi.org/10.61530/redtis.vol9.n1.2025.244,2025,Revista Digital de Tecnologías Informáticas y Sistemas,0.77,1,not stated
+pima,https://openalex.org/W7124266853,https://doi.org/10.1038/s41598-025-24964-y,2026,Scientific Reports,0.9998,1,not stated
+pima,https://openalex.org/W4400259849,https://doi.org/10.48175/ijarsct-19072,2024,International Journal of Advanced Research in Science Communication and Technology,0.92,1,not stated
+pima,https://openalex.org/W7147162990,https://doi.org/10.29294/ijase.12.3.2026.6298-6307,2026,International Journal of Advanced Science and Engineering,0.82,3,not stated
+pima,https://openalex.org/W4404233535,https://doi.org/10.17576/apjitm-2024-1302-07,2024,Asia-Pacific Journal of Information Technology and Multimedia,0.9665,2,cross-validation
+pima,https://openalex.org/W4395954876,https://doi.org/10.59018/032445,2024,ARPN Journal of Engineering and Applied Sciences,0.818,1,not stated
+pima,https://openalex.org/W4416555077,https://doi.org/10.37965/jait.2025.0899,2025,Journal of Artificial Intelligence and Technology,0.885,2,not stated
+pima,https://openalex.org/W4390780014,https://doi.org/10.1155/2024/6688934,2024,International Journal of Intelligent Systems,0.9740000000000001,2,not stated
+pima,https://openalex.org/W4401869092,https://doi.org/10.47191/ijmcr/v12i8.05,2024,INTERNATIONAL JOURNAL OF MATHEMATICS AND COMPUTER RESEARCH,0.91,1,not stated
+pima,https://openalex.org/W7118960523,https://doi.org/10.3126/nprcjmr.v2i14.86923,2025,NPRC Journal of Multidisciplinary Research.,0.74,1,not stated
+pima,https://openalex.org/W4414188708,https://doi.org/10.18280/isi.300701,2025,Ingénierie des systèmes d information,0.94,1,not stated
+pima,https://openalex.org/W3153134315,https://doi.org/10.17485/ijst/v14i10.2187,2021,Indian Journal of Science and Technology,0.8996999999999999,1,not stated
+pima,https://openalex.org/W7221226633,,2026,System Information and Computer Technology (SYNCTECH),0.7468,1,single split
+pima,https://openalex.org/W3126647681,https://doi.org/10.1016/j.ijcce.2021.01.001,2021,International Journal of Cognitive Computing in Engineering,0.9702,2,not stated
+pima,https://openalex.org/W4404852663,https://doi.org/10.11591/ijai.v14.i1.pp408-415,2024,IAES International Journal of Artificial Intelligence,0.95,2,not stated
+pima,https://openalex.org/W7219315992,,2026,Technical Journal,0.991,1,single split
+pima,https://openalex.org/W4385388583,https://doi.org/10.55730/1300-0632.4013,2023,TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES,0.975,2,not stated
+pima,https://openalex.org/W7218930993,https://doi.org/10.17762/jidmis.v3.3589,2026,Journal of Intelligent Decision Making and Information Science,0.7726999999999999,1,not stated
+pima,https://openalex.org/W7171620797,https://doi.org/10.5120/ijca544d1849f443,2026,International Journal of Computer Applications,0.75,1,not stated
+pima,https://openalex.org/W4229443789,https://doi.org/10.3389/fcomp.2022.835242,2022,Frontiers in Computer Science,0.9520000000000001,1,not stated
+pima,https://openalex.org/W4210461857,https://doi.org/10.26906/sunz.2021.4.073,2021,Системи управління навігації та зв’язку Збірник наукових праць,0.78,1,not stated
+pima,https://openalex.org/W4413438807,https://doi.org/10.62051/nzr6tw29,2025,Transactions on Computer Science and Intelligent Systems Research,0.7597,1,not stated
+pima,https://openalex.org/W4392599054,https://doi.org/10.4108/eetiot.5348,2024,EAI Endorsed Transactions on Internet of Things,0.9109999999999999,1,not stated
+pima,https://openalex.org/W4386462655,https://doi.org/10.54692/lgurjcsit.2023.0701411,2023,Lahore Garrison University Research Journal of Computer Science and Information Technology,0.7139,1,not stated
+pima,https://openalex.org/W4416225895,https://doi.org/10.55041/ijsrem53989,2025,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT,0.83,1,not stated
+pima,https://openalex.org/W4404045929,https://doi.org/10.1007/s44196-024-00678-3,2024,International Journal of Computational Intelligence Systems,0.94,2,not stated
+pima,https://openalex.org/W4313622669,https://doi.org/10.33166/aetic.2023.01.003,2023,Annals of Emerging Technologies in Computing,0.9417,1,cross-validation
+pima,https://openalex.org/W7164545715,https://doi.org/10.17148/ijarcce.2026.15646,2026,IJARCCE,0.894,1,not stated
+pima,https://openalex.org/W4387384901,https://doi.org/10.14569/ijacsa.2023.0140982,2023,International Journal of Advanced Computer Science and Applications,0.986,1,not stated
+pima,https://openalex.org/W7216380679,https://doi.org/10.5281/zenodo.23101819,2026,Zenodo (CERN European Organization for Nuclear Research),0.753,1,single split
+pima,https://openalex.org/W4386270237,https://doi.org/10.47582/jompac.1307319,2023,Journal of Medicine and Palliative Care,0.88,1,not stated
+pima,https://openalex.org/W7225076033,https://doi.org/10.64388/ire1724619,2026,Iconic Research and Engineering Journals,0.769,1,cross-validation
+pima,https://openalex.org/W7167617254,https://doi.org/10.70882/josrar.2026.v3i3.164,2026,Journal of Science Research and Reviews,0.74,1,not stated
+pima,https://openalex.org/W3093546748,https://doi.org/10.47760/ijcsmc.2020.v09i10.003,2020,International Journal of Computer Science and Mobile Computing,0.82,1,not stated
+pima,https://openalex.org/W7204455412,https://doi.org/10.33003/fjs-2026-1014-5650,2026,FUDMA Journal of Sciences,0.753,1,single split
+pima,https://openalex.org/W4405096778,https://doi.org/10.47191/ijcsrr/v7-i12-15,2024,International Journal of Current Science Research and Review,0.875,1,not stated
+pima,https://openalex.org/W4402271395,https://doi.org/10.47738/jads.v5i3.298,2024,Journal of Applied Data Sciences,0.91,3,not stated
+pima,https://openalex.org/W4412157330,https://doi.org/10.1371/journal.pone.0327120,2025,PLoS ONE,0.9741,2,not stated
+pima,https://openalex.org/W4399717287,https://doi.org/10.12694/scpe.v25i4.2873,2024,Scalable Computing Practice and Experience,0.93,1,not stated
+pima,https://openalex.org/W4409556416,https://doi.org/10.18196/jet.v8i2.24287,2025,Journal of Electrical Technology UMY,0.96,2,not stated
+pima,https://openalex.org/W7164343378,https://doi.org/10.25258/ijddt.16.52s.19,2026,International Journal of Drug Delivery Technology,0.81,1,cross-validation
+pima,https://openalex.org/W7131888739,https://doi.org/10.3126/nprcjmr.v3i2.91272,2026,NPRC Journal of Multidisciplinary Research.,0.88,5,not stated
+pima,https://openalex.org/W4414136038,https://doi.org/10.30574/ijsra.2025.16.3.2538,2025,International Journal of Science and Research Archive,0.764,2,single split
+pima,https://openalex.org/W7162937213,https://doi.org/10.64290/ijsat.v1i1.8,2026,International Journal of Innovation in Science and Technology (IJIST),0.85,2,single split
+pima,https://openalex.org/W4410595433,https://doi.org/10.18280/ria.390101,2025,Revue d intelligence artificielle,0.7773,1,not stated
+pima,https://openalex.org/W4379011748,https://doi.org/10.1142/s179329202350056x,2023,NANO,0.9858,1,not stated
+pima,https://openalex.org/W7167118757,https://doi.org/10.19139/soic-2310-5070-3582,2026,Statistics Optimization & Information Computing,0.805,2,not stated
+pima,https://openalex.org/W4415278914,https://doi.org/10.3390/diagnostics15202622,2025,Diagnostics,0.8515999999999999,1,cross-validation
+pima,https://openalex.org/W7170145828,https://doi.org/10.7717/peerj-cs.4031,2026,PeerJ Computer Science,0.84,1,not stated
+pima,https://openalex.org/W7163885116,https://doi.org/10.11591/ijai.v15.i3.pp2431-2448,2026,IAES International Journal of Artificial Intelligence,0.932,1,not stated
+pima,https://openalex.org/W2938987333,https://doi.org/10.33889/ijmems.2019.4.3-057,2019,International Journal of Mathematical Engineering and Management Sciences,0.8177,1,not stated
+pima,https://openalex.org/W4400609541,https://doi.org/10.21275/sr24708194212,2024,International Journal of Science and Research (IJSR),0.81,2,not stated
+pima,https://openalex.org/W3159624482,https://doi.org/10.1049/htl2.12010,2021,Healthcare Technology Letters,0.8320000000000001,1,cross-validation
+pima,https://openalex.org/W4402318835,https://doi.org/10.14569/ijacsa.2024.0150818,2024,International Journal of Advanced Computer Science and Applications,0.94,1,cross-validation
+pima,https://openalex.org/W7223716810,,2026,JDMIS Journal of Data Mining and Information System,0.7662,1,not stated
+pima,https://openalex.org/W4393105278,https://doi.org/10.54254/2755-2721/50/20241396,2024,Applied and Computational Engineering,0.7525,1,cross-validation
+pima,https://openalex.org/W7212295367,https://doi.org/10.5120/cae1e52adc932f2,2026,Communications on Applied Electronics,0.9198999999999999,3,cross-validation
+pima,https://openalex.org/W7126202480,https://doi.org/10.54097/y8w43a98,2026,Academic Journal of Science and Technology,0.78,1,not stated
+pima,https://openalex.org/W7143314534,https://doi.org/10.56726/irjmets83901,2026,International Research Journal of Modernization in Engineering Technology and Science,0.85,1,not stated
+pima,https://openalex.org/W4386464540,https://doi.org/10.5281/zenodo.8322225,2022,Zenodo (CERN European Organization for Nuclear Research),0.77,1,not stated
+pima,https://openalex.org/W4319080633,https://doi.org/10.3390/info14020092,2023,Information,0.9489,1,not stated
+pima,https://openalex.org/W3190620276,https://doi.org/10.20535/2523-4455.mea.228845,2021,Microsystems Electronics and Acoustics,0.83,1,not stated
+pima,https://openalex.org/W7162132513,https://doi.org/10.30743/infotekjar.v10i1.12810,2025,InfoTekJar (Jurnal Nasional Informatika dan Teknologi Jaringan),0.818,2,single split
+pima,https://openalex.org/W3056393250,https://doi.org/10.1515/jib-2019-0097,2020,Berichte aus der medizinischen Informatik und Bioinformatik/Journal of integrative bioinformatics,0.9687,1,not stated
+pima,https://openalex.org/W3083926240,https://doi.org/10.17148/ijarcce.2020.9701,2020,IJARCCE,0.83,1,not stated
+pima,https://openalex.org/W4399685445,https://doi.org/10.2337/db24-59-pub,2024,Diabetes,0.83,2,not stated
+pima,https://openalex.org/W7219929692,,2019,International journal of engineering science & humanities.,0.98,1,not stated
+pima,https://openalex.org/W2905097366,https://doi.org/10.1016/j.cegh.2018.12.004,2018,Clinical Epidemiology and Global Health,0.8626,1,not stated
+pima,https://openalex.org/W4394818076,https://doi.org/10.52783/jes.1444,2024,Journal of Electrical Systems,0.9719,1,not stated
+pima,https://openalex.org/W7225851640,https://doi.org/10.22034/aeis.2025.556011.1371,2025,DOAJ (DOAJ: Directory of Open Access Journals),0.941,2,not stated
+pima,https://openalex.org/W4410379639,https://doi.org/10.47857/irjms.2024.v06i02.03513,2025,International Research Journal of Multidisciplinary Scope,0.8034,1,not stated
+pima,https://openalex.org/W7135184206,https://doi.org/10.5281/zenodo.18999916,2026,Zenodo (CERN European Organization for Nuclear Research),0.8759999999999999,1,not stated
+pima,https://openalex.org/W4412735771,https://doi.org/10.30871/jaic.v9i3.9353,2025,Journal of Applied Informatics and Computing,0.8117,1,not stated
+pima,https://openalex.org/W2982326781,https://doi.org/10.11591/ijece.v9i6.pp4866-4872,2019,International Journal of Electrical and Computer Engineering (IJECE),0.7290000000000001,1,not stated
+pima,https://openalex.org/W4414099516,https://doi.org/10.3389/fmed.2025.1620268,2025,Frontiers in Medicine,0.915,1,cross-validation
+pima,https://openalex.org/W4410841326,https://doi.org/10.5815/ijisa.2025.03.06,2025,International Journal of Intelligent Systems and Applications,0.83,5,not stated
+pima,https://openalex.org/W7225288194,,2026,Maliki Interdisciplinary Journal,0.7012999999999999,1,single split
+wdbc,https://openalex.org/W4401048344,https://doi.org/10.14419/ijet.v7i4.36.23737,2018,International Journal of Engineering & Technology,0.981,1,not stated
+wdbc,https://openalex.org/W3019898597,https://doi.org/10.3390/healthcare8020111,2020,Healthcare,0.981,1,not stated
+wdbc,https://openalex.org/W4220706313,https://doi.org/10.3390/ijerph19063211,2022,International Journal of Environmental Research and Public Health,0.9761,1,cross-validation
+wdbc,https://openalex.org/W4327726800,https://doi.org/10.11591/eei.v12i4.4448,2023,Bulletin of Electrical Engineering and Informatics,0.9912000000000001,1,not stated
+wdbc,https://openalex.org/W4405702334,https://doi.org/10.51483/ijdsbda.4.2.2024.1-11,2024,International Journal of Data Science and Big Data Analytics,0.9737,4,not stated
+wdbc,https://openalex.org/W4293062801,https://doi.org/10.1155/2022/5869529,2022,Computational and Mathematical Methods in Medicine,0.9912000000000001,1,cross-validation
+wdbc,https://openalex.org/W7162946637,https://doi.org/10.5281/zenodo.20478100,2026,Zenodo (CERN European Organization for Nuclear Research),0.9737,1,single split
+wdbc,https://openalex.org/W3129125470,https://doi.org/10.3390/diagnostics11020241,2021,Diagnostics,0.9868,1,not stated
+wdbc,https://openalex.org/W4394626963,https://doi.org/10.1177/15330338241234791,2024,Technology in Cancer Research & Treatment,0.9912000000000001,1,not stated
+wdbc,https://openalex.org/W7118094080,https://doi.org/10.59145/jaust.v5i10.138,2026,مجلة جامعة عمران,0.998,1,single split
+wdbc,https://openalex.org/W4410084294,https://doi.org/10.31181/jopi31202539,2025,Journal of Operations Intelligence,0.9765999999999999,1,not stated
+wdbc,https://openalex.org/W4386139031,https://doi.org/10.4236/jsea.2023.168018,2023,Journal of Software Engineering and Applications,0.95,1,cross-validation
+wdbc,https://openalex.org/W4403209792,https://doi.org/10.11591/ijai.v13.i4.pp4372-4379,2024,IAES International Journal of Artificial Intelligence,0.925,1,not stated
+wdbc,https://openalex.org/W7202287665,https://doi.org/10.5336/biostatic.2026-121060,2026,Turkiye Klinikleri Journal of Biostatistics,0.976,1,single split
+wdbc,https://openalex.org/W4223632937,https://doi.org/10.1155/2022/4365855,2022,Journal of Healthcare Engineering,0.98,1,not stated
+wdbc,https://openalex.org/W4413539426,https://doi.org/10.30574/gjeta.2025.24.2.0246,2025,Global Journal of Engineering and Technology Advances,0.9790000000000001,1,single split
+wdbc,https://openalex.org/W7108320094,https://doi.org/10.5281/zenodo.17786186,2025,Global Journal of Engineering and Technology Advances,0.9790000000000001,1,single split
+wdbc,https://openalex.org/W4409476656,https://doi.org/10.1038/s41598-025-97685-x,2025,Scientific Reports,0.99,2,cross-validation
+wdbc,https://openalex.org/W4402413069,https://doi.org/10.37547/tajet/volume06issue09-04,2024,The American Journal of Engineering And Technology,0.9990000000000001,2,single split
+wdbc,https://openalex.org/W7216479636,https://doi.org/10.59287/ijanser.401,2023,International Journal of Advanced Natural Sciences and Engineering Researches,0.993,1,single split
+wdbc,https://openalex.org/W7215117945,https://doi.org/10.58190/ijamec.2026.171,2026,International Journal of Applied Methods in Electronics and Computers,0.9894,1,not stated
+wdbc,https://openalex.org/W2951086240,https://doi.org/10.2174/2213275912666190617160834,2019,Recent Advances in Computer Science and Communications,0.9789,1,cross-validation
+wdbc,https://openalex.org/W4389949802,https://doi.org/10.47191/etj/v8i12.06,2023,Engineering and Technology Journal,0.9990000000000001,2,not stated
+wdbc,https://openalex.org/W4410174014,https://doi.org/10.7763/ijmo.2025.v15.866,2025,International Journal of Modeling and Optimization,0.98,1,not stated
+wdbc,https://openalex.org/W4210533618,https://doi.org/10.22214/ijraset.2022.40204,2022,International Journal for Research in Applied Science and Engineering Technology,0.9823999999999999,1,not stated
+wdbc,https://openalex.org/W4386453486,https://doi.org/10.1109/access.2023.3312305,2023,IEEE Access,0.9952,1,cross-validation
+wdbc,https://openalex.org/W4408797667,https://doi.org/10.34218/ijdsrd_04_01_001,2025,,0.98,2,not stated
+wdbc,https://openalex.org/W4381685278,https://doi.org/10.21817/indjcse/2023/v14i3/231403009,2023,Indian Journal of Computer Science and Engineering,0.986,1,not stated
+wdbc,https://openalex.org/W4391043742,https://doi.org/10.4314/dujopas.v9i4b.8,2024,Dutse Journal of Pure and Applied Sciences,0.9926,1,not stated
+wdbc,https://openalex.org/W4411610887,https://doi.org/10.12688/f1000research.161073.3,2024,F1000Research,0.9868000000000001,1,not stated
+wdbc,https://openalex.org/W4386904973,https://doi.org/10.17509/coelite.v2i2.59717,2023,Journal of Computer Engineering Electronics and Information Technology,0.96,2,not stated
+wdbc,https://openalex.org/W3173068002,https://doi.org/10.18521/ktd.912462,2021,Konuralp Tıp Dergisi,0.965,1,not stated
+wdbc,https://openalex.org/W4400985586,https://doi.org/10.54254/2755-2721/79/20241623,2024,Applied and Computational Engineering,0.97,1,not stated
+wdbc,https://openalex.org/W7160718090,https://doi.org/10.12688/f1000research.161073.5,2026,F1000Research,0.9868000000000001,1,not stated
+wdbc,https://openalex.org/W4401287413,https://doi.org/10.14569/ijacsa.2024.0150792,2024,International Journal of Advanced Computer Science and Applications,0.9942,3,not stated
+wdbc,https://openalex.org/W4367294557,https://doi.org/10.3389/fonc.2023.1150840,2023,Frontiers in Oncology,0.9837,2,not stated
+wdbc,https://openalex.org/W7217570320,,2025,South Eastern European Journal of Public Health,0.9666,1,not stated
+wdbc,https://openalex.org/W4393267767,https://doi.org/10.31557/apjcp.2024.25.3.1077,2024,Asian Pacific Journal of Cancer Prevention,0.9649,2,not stated
+wdbc,https://openalex.org/W4406967552,https://doi.org/10.1007/s42452-025-06512-5,2025,Discover Applied Sciences,0.97,2,not stated
+wdbc,https://openalex.org/W7214750973,https://doi.org/10.65780/bima.v1i6.39,2026,Bulletin of Intelligent Machines and Algorithms,0.97,2,not stated
+wdbc,https://openalex.org/W7220557209,,2024,Journal of Computing & Biomedical Informatics,0.9864,3,not stated
+wdbc,https://openalex.org/W7117237917,https://doi.org/10.17654/0973514326002,2025,JP Journal of Biostatistics,0.993,1,cross-validation
+wdbc,https://openalex.org/W4407144429,https://doi.org/10.14569/ijacsa.2025.01601129,2025,International Journal of Advanced Computer Science and Applications,0.9813,1,cross-validation
+wdbc,https://openalex.org/W4392357448,https://doi.org/10.30574/wjarr.2024.21.2.0625,2024,World Journal of Advanced Research and Reviews,0.9473999999999999,1,not stated
+wdbc,https://openalex.org/W4416864595,https://doi.org/10.12688/f1000research.161073.2,2025,F1000Research,0.9868000000000001,1,not stated
+wdbc,https://openalex.org/W7165649998,https://doi.org/10.12688/f1000research.161073.6,2026,F1000Research,0.9868000000000001,1,not stated
+wdbc,https://openalex.org/W4401216579,https://doi.org/10.1371/journal.pone.0304768,2024,PLoS ONE,0.9825,1,not stated
+wdbc,https://openalex.org/W7213464341,https://doi.org/10.67580/nexura.v1i1.14,2026,Journal of Public Health and Community Systems,0.956,1,single split
+wdbc,https://openalex.org/W4391097175,https://doi.org/10.1109/access.2024.3356602,2024,IEEE Access,0.976,1,not stated
+wdbc,https://openalex.org/W4307703018,https://doi.org/10.3390/su142113998,2022,Sustainability,0.9945,2,not stated
+wdbc,https://openalex.org/W4283512560,https://doi.org/10.3390/biomedinformatics2030022,2022,BioMedInformatics,0.992,2,not stated
+wdbc,https://openalex.org/W4391261040,https://doi.org/10.11591/ijece.v14i2.pp1937-1947,2024,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,0.98,4,not stated
+wdbc,https://openalex.org/W4411655495,https://doi.org/10.62411/faith.3048-3719-68,2025,Journal of Future Artificial Intelligence and Technologies,0.99,2,not stated
+wdbc,https://openalex.org/W7154072461,https://doi.org/10.56726/irjmets94144,2026,International Research Journal of Modernization in Engineering Technology and Science,0.978,1,not stated
+wdbc,https://openalex.org/W4416864592,https://doi.org/10.12688/f1000research.161073.4,2025,F1000Research,0.9868000000000001,1,not stated
+wdbc,https://openalex.org/W7225056931,https://doi.org/10.59688/f03ccd28,2026,BULLETIN OF NETWORK ENGINEER AND INFORMATICS,0.9595999999999999,2,single split
+wdbc,https://openalex.org/W7202398423,https://doi.org/10.62527/joiv.10.4.4834,2026,JOIV International Journal on Informatics Visualization,0.9912000000000001,1,not stated
+wdbc,https://openalex.org/W4386124574,https://doi.org/10.1109/access.2023.3308446,2023,IEEE Access,0.986,2,not stated
+wdbc,https://openalex.org/W3139300154,https://doi.org/10.3390/electronics10060699,2021,Electronics,0.9883,3,not stated
+wdbc,https://openalex.org/W3215813502,https://doi.org/10.30880/ijie.2021.13.05.012,2021,International Journal of Integrated Engineering,0.9895,3,cross-validation
+wdbc,https://openalex.org/W7224703378,,2025,International Journal of Sciences and Innovation Engineering,0.96,1,not stated
+wdbc,https://openalex.org/W4387843610,https://doi.org/10.3390/life13102093,2023,Life,0.9989,1,cross-validation
+wdbc,https://openalex.org/W4415737364,https://doi.org/10.37943/24utrw4400,2025,Scientific Journal of Astana IT University,0.996,1,cross-validation
+wdbc,https://openalex.org/W3118625667,https://doi.org/10.1016/j.amsu.2020.12.043,2021,Annals of Medicine and Surgery,0.98,2,cross-validation
+wdbc,https://openalex.org/W7109716020,https://doi.org/10.35882/jeeemi.v7i4.1165,2025,Journal of Electronics Electromedical Engineering and Medical Informatics,0.9808,1,not stated
+wdbc,https://openalex.org/W7154912521,https://doi.org/10.11591/ijai.v15.i2.pp1327-1338,2026,IAES International Journal of Artificial Intelligence,0.9649,1,not stated
+wdbc,https://openalex.org/W7215892432,https://doi.org/10.47194/ijgor.v6i4.431,2025,International Journal of Global Operations Research,0.9737,2,single split
+wdbc,https://openalex.org/W7197025604,https://doi.org/10.4238/nkawvk27,2026,Genetics and Molecular Research,0.9823000000000001,1,cross-validation
+wdbc,https://openalex.org/W4367349834,https://doi.org/10.4236/jcc.2023.114007,2023,Journal of Computer and Communications,0.9883,3,not stated
+wdbc,https://openalex.org/W4393354623,https://doi.org/10.56532/mjsat.v4i2.245,2024,Malaysian Journal of Science and Advanced Technology,0.9825,1,not stated
+wdbc,https://openalex.org/W4309007274,https://doi.org/10.3390/app122211455,2022,Applied Sciences,0.9640000000000001,1,not stated
+wdbc,https://openalex.org/W4406824897,https://doi.org/10.54105/ijpmh.b1047.05020125,2025,International Journal of Preventive Medicine and Health,0.9298000000000001,1,not stated
+wdbc,https://openalex.org/W4403209748,https://doi.org/10.11591/ijai.v13.i4.pp4344-4351,2024,IAES International Journal of Artificial Intelligence,0.935,1,not stated
+wdbc,https://openalex.org/W4392386754,https://doi.org/10.18280/ts.410110,2024,Traitement du signal,0.9765999999999999,2,not stated
+wdbc,https://openalex.org/W7199640085,,2024,UVic’s Research and Learning Repository (University of Victoria),0.982,2,single split
+wdbc,https://openalex.org/W7218726704,https://doi.org/10.12928/biste.v7i4.13663,2025,Selamat Datang di Repository UAD (Universitas Ahmad Dahlan),0.9649,1,not stated
+wdbc,https://openalex.org/W4392763288,https://doi.org/10.1007/s44196-024-00428-5,2024,International Journal of Computational Intelligence Systems,0.99,5,not stated
+wdbc,https://openalex.org/W7213324595,https://doi.org/10.66838/sauc.6412,2026,Street Art & Urban Creativity,0.986,2,cross-validation
+wdbc,https://openalex.org/W7167912337,https://doi.org/10.1155/bmri/6986321,2026,BioMed Research International,0.953,1,cross-validation
+wdbc,https://openalex.org/W4212969578,https://doi.org/10.35940/ijitee.c9713.0111322,2022,International Journal of Innovative Technology and Exploring Engineering,0.95321,1,not stated
+wdbc,https://openalex.org/W7202025796,https://doi.org/10.59543/jidmis.v3.1591,2026,Journal of Intelligent Decision Making and Information Science,0.9649,1,not stated
+wdbc,https://openalex.org/W7167589306,https://doi.org/10.33411/ijist/1831,2026,International Journal of Innovations in Science and Technology,0.9778,3,cross-validation
+wdbc,https://openalex.org/W4382465016,https://doi.org/10.1080/00051144.2023.2226946,2023,Automatika,0.9325,1,not stated
+wdbc,https://openalex.org/W4385614086,https://doi.org/10.1016/j.dajour.2023.100298,2023,Decision Analytics Journal,0.9984000000000001,1,not stated
+wdbc,https://openalex.org/W7202259375,https://doi.org/10.11648/j.ajcst.20260903.11,2026,American Journal of Computer Science and Technology,0.956,3,single split
+wdbc,https://openalex.org/W4319780667,https://doi.org/10.26717/bjstr.2022.42.006722,2022,Biomedical Journal of Scientific & Technical Research,0.9561,1,not stated
+wdbc,https://openalex.org/W4310805858,https://doi.org/10.22214/ijraset.2022.47875,2022,International Journal for Research in Applied Science and Engineering Technology,0.981,1,not stated
+wdbc,https://openalex.org/W4411652166,https://doi.org/10.17349/jmcv11n27-076,2025,Journal of Media Critiques,0.965,1,single split
+wdbc,https://openalex.org/W3213956879,https://doi.org/10.47760/ijcsmc.2021.v10i11.002,2021,International Journal of Computer Science and Mobile Computing,0.99,1,not stated
+wdbc,https://openalex.org/W7217148418,,2023,Journal of Propulsion Technology,0.992,2,not stated
+wdbc,https://openalex.org/W7163900885,https://doi.org/10.5281/zenodo.20590808,2026,Zenodo (CERN European Organization for Nuclear Research),0.9825,1,cross-validation
+wdbc,https://openalex.org/W7217819749,,2024,Nanotechnology Perceptions,0.9912000000000001,2,cross-validation
+wdbc,https://openalex.org/W4312120311,https://doi.org/10.5120/ijca2022922490,2022,International Journal of Computer Applications,0.9689,1,not stated
+wdbc,https://openalex.org/W7131864888,https://doi.org/10.1016/j.lddd.2026.100295,2025,Letters in Drug Design & Discovery,0.9825,2,cross-validation
+wdbc,https://openalex.org/W4412948698,https://doi.org/10.5815/ijem.2025.04.03,2025,International Journal of Engineering and Manufacturing,0.9407,1,not stated
+wdbc,https://openalex.org/W7172331580,https://doi.org/10.25134/ilkom.v20i2.621,2026,NUANSA INFORMATIKA,0.9825,2,cross-validation
+wdbc,https://openalex.org/W4280535922,https://doi.org/10.3390/fi14050153,2022,Future Internet,0.985,1,not stated
+wdbc,https://openalex.org/W4403223568,https://doi.org/10.56294/dm2024.346,2024,Data & Metadata,0.9712000000000001,1,cross-validation
+wdbc,https://openalex.org/W4381052874,https://doi.org/10.30780/ijtrs.v08.i05.002,2023,International Journal of Technical Research & Science,0.944,1,not stated
+wdbc,https://openalex.org/W4412388518,https://doi.org/10.5755/j01.itc.54.2.39443,2025,Information Technology And Control,0.995,1,not stated
+wdbc,https://openalex.org/W7221444338,https://doi.org/10.29207/resti.v10i4.7216,2026,Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi),0.9309999999999999,1,single split
+wdbc,https://openalex.org/W4381988505,https://doi.org/10.1016/j.health.2023.100218,2023,Healthcare Analytics,0.9912000000000001,1,cross-validation
+wdbc,https://openalex.org/W2998505996,https://doi.org/10.30534/ijatcse/2019/70862019,2019,International Journal of Advanced Trends in Computer Science and Engineering,0.9714,1,not stated
+heart,https://openalex.org/W4365517060,https://doi.org/10.3390/pr11041210,2023,Processes,0.95,4,cross-validation
+heart,https://openalex.org/W4401157382,https://doi.org/10.38124/ijisrt/ijisrt24jul1400,2024,International Journal of Innovative Science and Research Technology (IJISRT),0.9790000000000001,1,not stated
+heart,https://openalex.org/W4225312515,https://doi.org/10.1155/2022/6517716,2022,Computational and Mathematical Methods in Medicine,0.885,2,not stated
+heart,https://openalex.org/W4226271739,https://doi.org/10.1109/access.2022.3165792,2022,IEEE Access,0.9804999999999999,1,cross-validation
+heart,https://openalex.org/W4283066933,https://doi.org/10.3390/healthcare10061137,2022,Healthcare,0.9903,2,not stated
+heart,https://openalex.org/W3044659283,https://doi.org/10.1016/j.imu.2020.100402,2020,Informatics in Medicine Unlocked,0.93,1,not stated
+heart,https://openalex.org/W4384694684,https://doi.org/10.3390/diagnostics13142392,2023,Diagnostics,0.9856,1,not stated
+heart,https://openalex.org/W4297509995,https://doi.org/10.32604/iasc.2023.032262,2022,Intelligent Automation & Soft Computing,0.9016,1,not stated
+heart,https://openalex.org/W3198994498,https://doi.org/10.3390/app11188352,2021,Applied Sciences,0.85148,1,cross-validation
+heart,https://openalex.org/W4409165687,https://doi.org/10.4314/jasem.v29i1.32,2025,Journal of applied science and environmental management,0.9811,2,not stated
+heart,https://openalex.org/W4322775603,https://doi.org/10.3390/pr11030734,2023,Processes,0.9903,2,cross-validation
+heart,https://openalex.org/W4229830609,https://doi.org/10.35940/ijrte.f9199.059120,2020,International Journal of Recent Technology and Engineering (IJRTE),0.87,1,not stated
+heart,https://openalex.org/W4283836184,https://doi.org/10.4314/jasem.v26i6.15,2022,Journal of applied science and environmental management,0.8853,1,not stated
+heart,https://openalex.org/W7163379862,https://doi.org/10.3390/epidemiologia7030075,2026,Epidemiologia,0.8667,2,cross-validation
+heart,https://openalex.org/W3123323825,https://doi.org/10.21786/bbrc/13.14/67,2020,Bioscience Biotechnology Research Communications,0.9473,1,not stated
+heart,https://openalex.org/W4408738415,https://doi.org/10.1186/s12872-025-04627-6,2025,BMC Cardiovascular Disorders,0.94,3,cross-validation
+heart,https://openalex.org/W4390667616,https://doi.org/10.12720/jait.15.1.27-32,2024,Journal of Advances in Information Technology,0.9495999999999999,2,cross-validation
+heart,https://openalex.org/W4287836366,https://doi.org/10.3390/app12157449,2022,Applied Sciences,0.988,1,cross-validation
+heart,https://openalex.org/W4394578057,https://doi.org/10.52783/jes.1386,2024,Journal of Electrical Systems,0.993,1,not stated
+heart,https://openalex.org/W4311537573,https://doi.org/10.11591/ijece.v13i2.pp2177-2185,2022,International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering,0.96,1,not stated
+heart,https://openalex.org/W7223330211,https://doi.org/10.63158/journalisi.v8i5.1794,2026,Journal of Information Systems and Informatics,0.8167,1,cross-validation
+heart,https://openalex.org/W7168276024,https://doi.org/10.56975/jetnr.v4i7.235419,2026,JOURNAL OF EMERGING TRENDS AND NOVEL RESEARCH,0.9024,1,cross-validation
+heart,https://openalex.org/W7128928623,https://doi.org/10.5281/zenodo.18643665,2026,Zenodo (CERN European Organization for Nuclear Research),0.887,1,not stated
+heart,https://openalex.org/W4412881093,https://doi.org/10.30574/gjeta.2025.24.2.0223,2025,Global Journal of Engineering and Technology Advances,0.88,1,not stated
+heart,https://openalex.org/W4394676114,https://doi.org/10.1515/jisys-2023-0261,2024,Journal of Intelligent Systems,0.85,2,not stated
+heart,https://openalex.org/W7106495526,https://doi.org/10.4236/jcc.2025.1311010,2025,Journal of Computer and Communications,0.9926,4,not stated
+heart,https://openalex.org/W4402637967,https://doi.org/10.55041/ijsrem37531,2024,INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT,0.89,1,not stated
+heart,https://openalex.org/W4410427965,https://doi.org/10.1016/j.asej.2025.103470,2025,Ain Shams Engineering Journal,0.9016,1,not stated
+heart,https://openalex.org/W4404512494,https://doi.org/10.1142/s2737599424500087,2024,Innovation and Emerging Technologies,0.9483,1,cross-validation
+heart,https://openalex.org/W4411156545,https://doi.org/10.63682/jns.v14i31s.7080,2025,Journal of Neonatal Surgery,0.9245,1,not stated
+heart,https://openalex.org/W4412848904,https://doi.org/10.69968/ijisem.2025v4i3185-191,2025,International Journal of Innovations in Science Engineering and Management.,0.966,1,cross-validation
+heart,https://openalex.org/W4379795217,https://doi.org/10.17485/ijst/v16i20.2279,2023,Indian Journal of Science and Technology,0.9533,1,cross-validation
+heart,https://openalex.org/W7225379737,https://doi.org/10.48175/ijarsct-40571,2026,International Journal of Advanced Research in Science Communication and Technology,0.836,1,cross-validation
+heart,https://openalex.org/W3183198325,https://doi.org/10.1109/access.2021.3098688,2021,IEEE Access,0.991,1,not stated
+heart,https://openalex.org/W4413467060,https://doi.org/10.11591/ijai.v14.i4.pp2849-2863,2025,IAES International Journal of Artificial Intelligence,0.94,1,not stated
+heart,https://openalex.org/W3191461861,,2021,"ATBU Journal of Science, Technology & Education",0.8598,1,not stated
+heart,https://openalex.org/W3021925134,https://doi.org/10.1016/j.imu.2020.100330,2020,Informatics in Medicine Unlocked,0.987,1,not stated
+heart,https://openalex.org/W7166313368,https://doi.org/10.63158/journalisi.v8i3.1668,2026,Journal of Information Systems and Informatics,0.8167,1,not stated
+heart,https://openalex.org/W7108339372,https://doi.org/10.5281/zenodo.17785505,2025,Global Journal of Engineering and Technology Advances,0.88,1,not stated
+heart,https://openalex.org/W4389237519,https://doi.org/10.3390/ai4040053,2023,AI,0.78,4,cross-validation
+heart,https://openalex.org/W4200517787,https://doi.org/10.1155/2021/1792201,2021,Mathematical Problems in Engineering,0.9209999999999999,1,not stated
+heart,https://openalex.org/W4414998026,https://doi.org/10.38124/ijisrt/25sep429,2025,,0.902,1,cross-validation
+heart,https://openalex.org/W4414710547,https://doi.org/10.6000/1929-6029.2025.14.56,2025,International Journal of Statistics in Medical Research,0.8641,1,cross-validation
+heart,https://openalex.org/W2339234242,https://doi.org/10.1016/j.imu.2016.01.001,2016,Informatics in Medicine Unlocked,0.9355,1,not stated
+heart,https://openalex.org/W4200034720,https://doi.org/10.1155/2021/8500314,2021,Computational and Mathematical Methods in Medicine,0.95,1,not stated
+heart,https://openalex.org/W4401967926,https://doi.org/10.34010/injiiscom.v5i2.12504,2024,International Journal of Informatics Information System and Computer Engineering (INJIISCOM),0.937,1,single split
+heart,https://openalex.org/W7139062635,https://doi.org/10.47164/ijngc.v16i2.1967,2025,INTERNATIONAL JOURNAL OF NEXT-GENERATION COMPUTING,0.8690000000000001,3,cross-validation
+heart,https://openalex.org/W4287833982,https://doi.org/10.3390/jpm12081208,2022,Journal of Personalized Medicine,0.8461,1,not stated
+heart,https://openalex.org/W4394610057,https://doi.org/10.12720/jait.15.4.467-479,2024,Journal of Advances in Information Technology,0.9329999999999999,2,not stated
+heart,https://openalex.org/W4221059823,https://doi.org/10.1007/s11042-022-12425-x,2022,Multimedia Tools and Applications,0.956,1,not stated
+heart,https://openalex.org/W7166582825,https://doi.org/10.9734/ajpas/2026/v28i7918,2026,Asian Journal of Probability and Statistics,0.8462000000000001,1,single split
+heart,https://openalex.org/W7167094211,https://doi.org/10.65890/dmp-lncse.impact26.133,2026,DMPedia Lecture Notes in Computer Science & Engineering,0.982,1,cross-validation
+heart,https://openalex.org/W4389319122,https://doi.org/10.1109/access.2023.3339225,2023,IEEE Access,0.9732,1,not stated
+heart,https://openalex.org/W7220099466,,2026,"Journal ""Fundamental Sciences and Applications",0.85,3,single split
+heart,https://openalex.org/W4292373754,https://doi.org/10.11591/eei.v11i5.3942,2022,Bulletin of Electrical Engineering and Informatics,0.9775,1,not stated
+heart,https://openalex.org/W2547039449,https://doi.org/10.14569/ijacsa.2016.071004,2016,International Journal of Advanced Computer Science and Applications,0.8014,1,not stated
+heart,https://openalex.org/W7167360064,https://doi.org/10.5281/zenodo.21187832,2026,Zenodo (CERN European Organization for Nuclear Research),0.96,2,single split
+heart,https://openalex.org/W4409283817,https://doi.org/10.63163/jpehss.v3i2.229,2025,Physical Education Health and Social Sciences,0.98,1,cross-validation
+heart,https://openalex.org/W3121216533,https://doi.org/10.1109/access.2021.3053759,2021,IEEE Access,0.9904999999999999,1,not stated
+heart,https://openalex.org/W3013125858,https://doi.org/10.3844/jcssp.2020.344.354,2020,Journal of Computer Science,0.96,1,cross-validation
+heart,https://openalex.org/W4405159458,https://doi.org/10.70504/ijepe.v1i1.11597,2024,International Journal of Educational Practices and Engineering.,0.8852,2,not stated
+heart,https://openalex.org/W7130646694,https://doi.org/10.47772/ijriss.2026.10190030,2026,International Journal of Research and Innovation in Social Science,0.88,1,not stated
+heart,https://openalex.org/W3001719400,https://doi.org/10.1080/03772063.2020.1713916,2020,IETE Journal of Research,0.9815,1,not stated
+heart,https://openalex.org/W4417227344,https://doi.org/10.3389/fphar.2025.1654681,2025,Frontiers in Pharmacology,0.97,3,cross-validation
+heart,https://openalex.org/W7166708233,https://doi.org/10.55041/isjem08081,2026,International Scientific Journal of Engineering and Management,0.904,1,cross-validation
+heart,https://openalex.org/W7133556693,https://doi.org/10.1007/s10791-026-09979-x,2026,Discover Computing,0.9902,1,not stated
+heart,https://openalex.org/W4308156224,https://doi.org/10.1016/j.cvdhj.2022.10.005,2022,Cardiovascular Digital Health Journal,0.9440000000000001,1,not stated
+heart,https://openalex.org/W7128483859,https://doi.org/10.11648/j.mcs.20261101.12,2026,Mathematics and Computer Science,0.8852,1,not stated
+heart,https://openalex.org/W7129559420,https://doi.org/10.36948/ijfmr.2026.v08i01.69115,2026,International Journal For Multidisciplinary Research,0.87,1,cross-validation
+heart,https://openalex.org/W4390588437,https://doi.org/10.1038/s41598-024-51184-7,2024,Scientific Reports,0.9651000000000001,1,not stated
+heart,https://openalex.org/W7162290615,https://doi.org/10.36838/ijhsr88.56,2026,International journal of high school research,0.97,4,not stated
+heart,https://openalex.org/W4392453841,https://doi.org/10.1016/j.prime.2024.100490,2024,e-Prime - Advances in Electrical Engineering Electronics and Energy,0.8715999999999999,2,not stated
+heart,https://openalex.org/W4402760983,https://doi.org/10.38016/jista.1439504,2024,Journal of Intelligent Systems Theory and Applications,0.91,1,cross-validation
+heart,https://openalex.org/W4323341780,https://doi.org/10.14569/ijacsa.2023.0140223,2023,International Journal of Advanced Computer Science and Applications,0.9873000000000001,1,not stated
+heart,https://openalex.org/W4210779967,https://doi.org/10.35940/ijrte.e6768.0110522,2022,International Journal of Recent Technology and Engineering (IJRTE),0.9804999999999999,1,not stated
+heart,https://openalex.org/W7166062072,https://doi.org/10.5281/zenodo.20929504,2026,Neliti,0.9179999999999999,1,not stated
+heart,https://openalex.org/W4296079274,https://doi.org/10.1109/access.2022.3207492,2022,IEEE Access,0.99,2,not stated
+heart,https://openalex.org/W7153838349,https://doi.org/10.3791/70124,2026,Journal of Visualized Experiments,0.9188,1,cross-validation
+heart,https://openalex.org/W3203616261,https://doi.org/10.3390/electronics10192347,2021,Electronics,0.973,1,not stated
+heart,https://openalex.org/W4366768356,https://doi.org/10.17485/ijst/v16i15.500,2023,Indian Journal of Science and Technology,0.9601999999999999,1,not stated
+heart,https://openalex.org/W4390881677,https://doi.org/10.3390/a17010034,2024,Algorithms,0.9179999999999999,1,not stated
+heart,https://openalex.org/W7165162657,https://doi.org/10.22214/ijraset.2026.83687,2026,International Journal for Research in Applied Science and Engineering Technology,0.9,1,single split
+heart,https://openalex.org/W4413123122,https://doi.org/10.1016/j.eij.2025.100750,2025,Egyptian Informatics Journal,0.9455,1,not stated
+heart,https://openalex.org/W7169065778,https://doi.org/10.46431/mejast.2026.9205,2026,Middle East Journal of Applied Science & Technology,0.9854,1,cross-validation
+heart,https://openalex.org/W7157593590,https://doi.org/10.17981/cesta.06.01.2025.03,2025,Computer and Electronic Sciences Theory and Applications,0.871,1,cross-validation
+heart,https://openalex.org/W4411283342,https://doi.org/10.13188/2332-3671.1000027,2025,Journal of Cardiobiology,0.86,1,single split
+heart,https://openalex.org/W7147706534,https://doi.org/10.13005/bpj/3357,2026,Biomedical & Pharmacology Journal,0.91,2,not stated
+heart,https://openalex.org/W4379377266,https://doi.org/10.1080/10255842.2023.2218520,2023,Computer Methods in Biomechanics & Biomedical Engineering,0.9259999999999999,2,not stated
+heart,https://openalex.org/W7161001253,https://doi.org/10.31449/inf.v49i30.8069,2026,Informatica,0.937,1,not stated
+heart,https://openalex.org/W4403146033,https://doi.org/10.53759/7669/jmc202404110,2024,Journal of Machine and Computing,0.953,1,not stated
+heart,https://openalex.org/W7166342722,https://doi.org/10.55041/isjem08044,2026,International Scientific Journal of Engineering and Management,0.878,1,not stated
+heart,https://openalex.org/W4413007776,https://doi.org/10.1177/14604582251366160,2025,Health Informatics Journal,0.95,1,single split
+heart,https://openalex.org/W7204693313,https://doi.org/10.70729/se26821220154,2026,International Journal of Scientific Engineering and Research,0.8361,1,not stated
+heart,https://openalex.org/W4390176983,https://doi.org/10.11591/ijai.v13.i1.pp730-736,2023,IAES International Journal of Artificial Intelligence,0.8991,1,not stated
+heart,https://openalex.org/W7212761640,https://doi.org/10.3390/a19090788,2026,Algorithms,0.945,1,cross-validation
+heart,https://openalex.org/W7225933754,,2026,DOAJ (DOAJ: Directory of Open Access Journals),0.9344,2,not stated
+heart,https://openalex.org/W7171310874,https://doi.org/10.34012/jurnalsisteminformasidanilmukomputer.v7i2.4848,2024,Jurnal Sistem Informasi dan Ilmu Komputer Prima(JUSIKOM PRIMA),0.8852,1,not stated
+heart,https://openalex.org/W4414414416,https://doi.org/10.47392/irjaeh.2025.0517,2025,International Research Journal on Advanced Engineering Hub (IRJAEH),0.93,1,not stated
+heart,https://openalex.org/W7154852232,https://doi.org/10.1177/20552076261443069,2026,Digital Health,0.9201999999999999,3,cross-validation
+heart,https://openalex.org/W7225171035,https://doi.org/10.56975/ijcrt.v14i10.400646,2026,INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS,0.953,1,not stated
+heart,https://openalex.org/W4387422734,https://doi.org/10.29304/jqcm.2023.15.1.1137,2023,Journal of Al-Qadisiyah for Computer Science and Mathematics,0.9740000000000001,1,cross-validation
+heart,https://openalex.org/W7204250589,https://doi.org/10.69626/cai.2025.0246,2025,CompSci & AI Advances,0.9173,2,not stated
+heart,https://openalex.org/W7211886140,https://doi.org/10.51483/ijaiml.6.2.2026.441-457,2026,International Journal of Artificial Intelligence and Machine Learning,0.9520000000000001,1,not stated
+heart,https://openalex.org/W7172385357,https://doi.org/10.22214/ijraset.2026.84470,2026,International Journal for Research in Applied Science and Engineering Technology,0.773,1,single split
+heart,https://openalex.org/W3159716340,https://doi.org/10.1016/j.imu.2021.100584,2021,Informatics in Medicine Unlocked,0.9437000000000001,2,single split
+heart,https://openalex.org/W7217693378,,2024,Journal of Electrical Systems,0.91,1,not stated

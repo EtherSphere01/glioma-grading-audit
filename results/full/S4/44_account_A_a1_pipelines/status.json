@@ -1,0 +1,14 @@
+{
+ "TCGA|A1_S045_weighted_FS_SVM": "complete",
+ "TCGA|A1_S080_LR": "complete",
+ "TCGA|A1_S002_gated_fusion": "complete",
+ "TCGA|A1_S016_VQC": "complete",
+ "MSK|A1_S045_weighted_FS_SVM": "complete",
+ "MSK|A1_S080_LR": "complete",
+ "MSK|A1_S002_gated_fusion": "complete",
+ "MSK|A1_S016_VQC": "complete",
+ "GLASS|A1_S045_weighted_FS_SVM": "complete",
+ "GLASS|A1_S080_LR": "complete",
+ "GLASS|A1_S002_gated_fusion": "complete",
+ "GLASS|A1_S016_VQC": "complete"
+}

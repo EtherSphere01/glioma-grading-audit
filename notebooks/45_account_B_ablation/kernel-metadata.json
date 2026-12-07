@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_B/gaudit-45-account-b-ablation",
+ "title": "gaudit 45_account_B_ablation",
+ "code_file": "../45_account_B_ablation.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

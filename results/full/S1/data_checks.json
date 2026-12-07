@@ -1,0 +1,39 @@
+{
+ "status": "PASS",
+ "discrepancies": [],
+ "rules_version": "cns5-rules-v1 (, frozen with Plan v4)",
+ "split_hashes": {
+  "TCGA": "fe57c10ae2a155aea3b0bbcb708c278207187736c9d16dff643d85567d45d6dc",
+  "MSK": "a2bbf5db020e2fef16b517137312f8c7fbe880963ed3664b4f48a3771a5705ce",
+  "GLASS": "dfc5c6ff212a3e852c0f2fbbaa88553f2319e0752e60e3fecef76fdd8ecf9bcf"
+ },
+ "split_source": {
+  "TCGA": "frozen (configs/splits/TCGA.json)",
+  "MSK": "frozen (configs/splits/MSK.json)",
+  "GLASS": "frozen (configs/splits/GLASS.json)"
+ },
+ "eligibility_excluded": {
+  "GLASS": {
+   "excluded: First Recurrence": 291,
+   "excluded: TCGA patient (overlap with TCGA cohort) - present in UCI table": 51,
+   "excluded: Second Recurrence": 45,
+   "excluded: histology without type (Diffuse Glioma)": 15,
+   "excluded: Third Recurrence": 14,
+   "excluded: TCGA patient (overlap with TCGA cohort)": 7,
+   "excluded: Fourth recurrence": 2,
+   "excluded: First Metastasis": 1
+  },
+  "MSK": {
+   "excluded: recurrence specimen": 271,
+   "excluded: FoundationOne panel (gene coverage unknown)": 129,
+   "excluded: histology not a typed adult diffuse glioma (Diffuse Glioma)": 6,
+   "excluded: histology not a typed adult diffuse glioma (Rosette-forming Glioneuronal Tumor of the Fourth Ventricle)": 1,
+   "excluded: additional primary specimen of same patient": 1,
+   "excluded: histology not a typed adult diffuse glioma (Ganglioglioma)": 1,
+   "excluded: histology not a typed adult diffuse glioma (Pilocytic Astrocytoma)": 1
+  },
+  "TCGA": {
+   "excluded: missing value ('--'/'not reported') in UCI row": 23
+  }
+ }
+}

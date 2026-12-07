@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaudit"
+version = "0.1.0"
+description = "Beyond Accuracy: multi-cohort audit of reproducibility, dataset confounding and explanation reliability in molecular glioma classification"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn>=1.4", "matplotlib", "shap", "imbalanced-learn", "jinja2"]
+
+[project.optional-dependencies]
+kaggle = ["xgboost", "lightgbm", "catboost", "interpret", "tabpfn", "torch", "huggingface_hub"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["realdata: needs the raw data in data/raw (skipped otherwise)"]

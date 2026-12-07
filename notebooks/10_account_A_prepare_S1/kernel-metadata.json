@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_A/gaudit-10-account-a-prepare-s1",
+ "title": "gaudit 10_account_A_prepare_S1",
+ "code_file": "../10_account_A_prepare_S1.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

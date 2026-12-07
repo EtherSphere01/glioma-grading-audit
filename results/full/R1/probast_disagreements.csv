@@ -1,0 +1,15 @@
+study,item,FBZ,SA
+S016,1 Protocol,cross-validation,both
+S035,1 Protocol,single split,not stated
+S112,1 Protocol,single split,both
+S005,2 Leakage before split,unclear,yes
+S001,2 Leakage before split,yes,unclear
+S006,2 Leakage before split,unclear,yes
+S045,2 Leakage before split,unclear,yes
+S021,3 Best of many on one test set,no,yes
+S080,3 Best of many on one test set,no,yes
+S014,RoB Participants,unclear,low
+S035,RoB Analysis,high,unclear
+S080,RoB Analysis,low,high
+S035,Overall,high,unclear
+S080,Overall,unclear,high

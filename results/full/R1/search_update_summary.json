@@ -1,0 +1,155 @@
+{
+ "v1_unique_records": 891,
+ "openalex_rank_bands": {
+  "glioma grading mutation machine learning": {
+   "1-200": {
+    "records": 200,
+    "pass_rules": 73,
+    "pass_rules_new": 2
+   },
+   "201-400": {
+    "records": 200,
+    "pass_rules": 52,
+    "pass_rules_new": 35
+   },
+   "401-600": {
+    "records": 200,
+    "pass_rules": 33,
+    "pass_rules_new": 26
+   },
+   "601-800": {
+    "records": 200,
+    "pass_rules": 27,
+    "pass_rules_new": 22
+   },
+   "801-1000": {
+    "records": 200,
+    "pass_rules": 19,
+    "pass_rules_new": 16
+   }
+  },
+  "glioma grade clinical mutation features classification": {
+   "1-200": {
+    "records": 200,
+    "pass_rules": 75,
+    "pass_rules_new": 2
+   },
+   "201-400": {
+    "records": 200,
+    "pass_rules": 40,
+    "pass_rules_new": 33
+   },
+   "401-600": {
+    "records": 200,
+    "pass_rules": 45,
+    "pass_rules_new": 36
+   },
+   "601-800": {
+    "records": 200,
+    "pass_rules": 36,
+    "pass_rules_new": 31
+   },
+   "801-1000": {
+    "records": 200,
+    "pass_rules": 35,
+    "pass_rules_new": 27
+   }
+  },
+  "lower grade glioma glioblastoma mutation machine learning TCGA": {
+   "1-200": {
+    "records": 200,
+    "pass_rules": 48,
+    "pass_rules_new": 0
+   },
+   "201-400": {
+    "records": 200,
+    "pass_rules": 35,
+    "pass_rules_new": 26
+   },
+   "401-600": {
+    "records": 200,
+    "pass_rules": 27,
+    "pass_rules_new": 25
+   },
+   "601-800": {
+    "records": 200,
+    "pass_rules": 30,
+    "pass_rules_new": 28
+   },
+   "801-1000": {
+    "records": 200,
+    "pass_rules": 19,
+    "pass_rules_new": 19
+   }
+  },
+  "glioma grading explainable artificial intelligence SHAP mutation": {
+   "1-200": {
+    "records": 200,
+    "pass_rules": 19,
+    "pass_rules_new": 0
+   },
+   "201-400": {
+    "records": 200,
+    "pass_rules": 3,
+    "pass_rules_new": 3
+   },
+   "401-600": {
+    "records": 75,
+    "pass_rules": 0,
+    "pass_rules_new": 0
+   }
+  },
+  "LGG GBM classification clinical molecular features": {
+   "1-200": {
+    "records": 200,
+    "pass_rules": 38,
+    "pass_rules_new": 0
+   },
+   "201-400": {
+    "records": 200,
+    "pass_rules": 28,
+    "pass_rules_new": 22
+   },
+   "401-600": {
+    "records": 200,
+    "pass_rules": 29,
+    "pass_rules_new": 20
+   },
+   "601-800": {
+    "records": 200,
+    "pass_rules": 20,
+    "pass_rules_new": 15
+   },
+   "801-1000": {
+    "records": 200,
+    "pass_rules": 21,
+    "pass_rules_new": 16
+   }
+  }
+ },
+ "sources": {
+  "C_search0": 1000,
+  "C_search1": 1000,
+  "C_search2": 1000,
+  "C_search3": 475,
+  "C_search4": 1000,
+  "A_cites_origin": 62,
+  "B_cites_uci": 14,
+  "E_europepmc": 2761
+ },
+ "unique_records_r1": 5580,
+ "new_vs_v1": 4689,
+ "new_pass_rules": 387,
+ "new_excluded_by_reason": {
+  "candidate: clinical/mutation features + grading + ML": 0,
+  "expression / omics input, not the mutation table": 173,
+  "imaging / pathology-image input": 242,
+  "no abstract available": 0,
+  "no clinical-mutation features": 90,
+  "no machine-learning classifier": 1071,
+  "not glioma": 1748,
+  "not grading / LGG vs GBM": 527,
+  "review": 451
+ },
+ "europepmc_query": "(glioma AND (grading OR \"lower grade\" OR LGG OR \"low grade\") AND (glioblastoma OR GBM OR \"high grade\") AND (\"machine learning\" OR \"deep learning\" OR classifier OR ensemble OR \"artificial intelligence\") AND (mutation OR molecular OR genetic) AND (TCGA OR \"Cancer Genome Atlas\" OR UCI OR \"clinical and mutation\")) AND PUB_YEAR:[2019 TO 2026]"
+}

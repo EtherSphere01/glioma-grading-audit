@@ -1,0 +1,28 @@
+Study,pipeline,1 Protocol,2 Leakage before split,3 Best of many on one test set,4 Simple baseline,5 Uncertainty reported,6 External validation,7 Calibration,RoB Participants,RoB Predictors,RoB Outcome,RoB Analysis,Overall,Evidence (page/section),Note,resolution
+S016,S016,cross-validation,unclear,yes,no,no,no,no,low,low,unclear,high,high,"p. 4, Methods",hybrid quantum-classical VQC compared across configs,A+B
+S018,P3,cross-validation,yes,yes,no,no,yes,no,low,low,unclear,high,high,Materials & Methods,external validation on CGGA; SMOTE/balancing used,agreed independently
+S014,,single split,unclear,no,no,no,no,no,low,low,unclear,high,high,"p. 2, Materials & Methods",856 TCGA patients; MLP classifier on single split,third person (M.N.R.)
+S091,,not stated,unclear,no,no,no,no,no,unclear,low,unclear,unclear,unclear,"p. 2, Methods",DL + SHAP; split protocol and sample count unclear,agreed independently
+S004,,not stated,unclear,unclear,no,no,no,no,unclear,low,unclear,unclear,unclear,"p. 3, Methodology",20-gene panel reduced to 5; split protocol not stated,agreed independently
+S033,P5,both,no,yes,no,no,no,no,low,low,unclear,high,high,"p. 4, Experimental Design",839 records; LightGBM + XAI,agreed independently
+S046,,single split,yes,yes,yes,no,no,no,low,low,unclear,high,high,"p. 2, Feature Selection",862 instances; MI/Chi2/Lasso + LR/KNN/SVM,agreed independently
+S035,,single split,unclear,no,no,no,no,no,low,low,unclear,high,high,"p. 2, Proposed Method",GA-optimized MLP on UCI gene mutation table,A+B
+S021,,single split,unclear,yes,yes,no,no,no,low,low,unclear,high,high,"p. 2, Methods",839 records; compares Decision Tree vs Naive Bayes,A+B
+S005,,single split,unclear,yes,yes,no,no,no,low,low,unclear,high,high,"p. 2, Experimental Setup",TCGA 862 rows; compares multiple classifiers including LR,A+B
+S007,,cross-validation,yes,yes,no,no,no,no,unclear,low,unclear,high,high,"p. 2, Dataset & Methods",832 instances (7 rows dropped?); soft voting ensemble,agreed independently
+S037,,both,unclear,yes,yes,no,no,no,low,low,unclear,high,high,"p. 3, Results",19 ML models incl. Optuna-tuned LR on 839 rows,agreed independently
+S002,S002,cross-validation,no,no,no,yes,no,yes,low,low,unclear,low,unclear,"Section III-B, IV",5-fold stratified CV; reports ECE calibration and uncertainty,agreed independently
+S020,,single split,yes,yes,yes,no,no,no,low,low,unclear,high,high,"p. 3, Preprocessing",839 records; oversampling + feature selection,agreed independently
+S001,P2,single split,yes,yes,no,no,no,no,low,low,unclear,high,high,"p. 4, Methods 2.2","Kaggle 839 dataset; feature ranking before split, single test set",A+B
+S057,P8,both,unclear,yes,no,no,yes,yes,low,low,unclear,high,high,"Section 2, Methods",hierarchical voting ensemble; external CGGA + calibration,agreed independently
+S112,,both,unclear,yes,no,no,no,no,low,low,unclear,high,high,"p. 2, Model Training",Optuna-tuned XGBoost/CatBoost on TCGA dataset,A+B
+S032,P6,cross-validation,yes,yes,no,no,no,no,low,low,unclear,high,high,"p. 5, Methods",resampling/imbalance handling on TCGA data,agreed independently
+S117,P7,single split,unclear,yes,yes,no,no,no,unclear,low,unclear,high,high,"Section 3, Methodology",compares 10+ models incl. LR + XAI; dataset source vague,agreed independently
+S003,P1,both,no,yes,yes,no,no,yes,low,low,unclear,high,high,"p. 3, Preprocessing & Training",5-fold CV + test set; explicitly prevents data leakage; reports MSE/RMSE,agreed independently
+S044,,single split,unclear,yes,no,no,no,no,low,low,unclear,high,high,"p. 2, Methodology",optimized ensemble on 839-patient table,agreed independently
+S080,S080,cross-validation,no,no,yes,yes,no,no,low,low,unclear,low,unclear,"Methods, Fairness","LR, RF, XGBoost with bias mitigation and repeated CV",A+B
+S006,,single split,unclear,yes,yes,no,no,yes,low,low,unclear,high,high,"p. 3, Model Evaluation",single split; compares multiple models incl. LR,A+B
+S036,,single split,unclear,yes,no,no,no,no,low,low,unclear,high,high,"p. 3, Experiments",DL models on TCGA 20-gene dataset,agreed independently
+S054,,single split,unclear,no,no,no,no,no,unclear,low,unclear,high,high,"p. 2, Data",LSTM+CNN; dataset size/source not clearly detailed,agreed independently
+S045,S045,cross-validation,unclear,yes,no,no,yes,no,low,low,unclear,high,high,"Section 2, Methods",GradWise mRMR+LASSO; externally validated on CGGA,A+B
+S100,P4,both,yes,yes,yes,no,no,yes,low,low,unclear,high,high,"Section 2, Feature Selection",Boruta + LASSO + RF/SVM/XGBoost/LR; calibration curve,agreed independently

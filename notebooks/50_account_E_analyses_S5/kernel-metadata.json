@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_E/gaudit-50-account-e-analyses-s5",
+ "title": "gaudit 50_account_E_analyses_S5",
+ "code_file": "../50_account_E_analyses_S5.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

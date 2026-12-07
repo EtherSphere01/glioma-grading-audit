@@ -1,0 +1,7 @@
+cohort,cns5_grade,n_hist_gbm,n_hist_lgg,note,rmst_hist_gbm,rmst_hist_lgg,rmst_diff_months,ci95_lo,ci95_hi
+GLASS,2-3,2,79,fewer than 10 in a group: not estimated,,,,,
+GLASS,4,171,4,fewer than 10 in a group: not estimated,,,,,
+MSK,2-3,0,147,fewer than 10 in a group: not estimated,,,,,
+MSK,4,368,54,,30.552187070990684,24.85936201029328,5.692825060697402,-1.711680971796506,11.76234252065153
+TCGA,2-3,0,343,fewer than 10 in a group: not estimated,,,,,
+TCGA,4,339,70,,17.10745020059361,26.316540914509247,-9.209090713915636,-17.34483577429551,-1.6794695717816046

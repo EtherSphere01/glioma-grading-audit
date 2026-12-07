@@ -1,0 +1,141 @@
+{
+ "TCGA": {
+  "n_genes": 18,
+  "unstable_bootstrap_lr": [
+   "ATRX",
+   "BCOR",
+   "FAT4",
+   "FUBP1",
+   "PDGFRA",
+   "PIK3CA",
+   "RB1"
+  ],
+  "unstable_families": [
+   "ATRX",
+   "BCOR",
+   "EGFR",
+   "FAT4",
+   "FUBP1",
+   "PDGFRA",
+   "PIK3CA"
+  ],
+  "both": [
+   "ATRX",
+   "BCOR",
+   "FAT4",
+   "FUBP1",
+   "PDGFRA",
+   "PIK3CA"
+  ],
+  "families_only": [
+   "EGFR"
+  ],
+  "bootstrap_only": [
+   "RB1"
+  ],
+  "unstable_within_idh_mut": [
+   "ATRX",
+   "BCOR",
+   "FAT4",
+   "PDGFRA",
+   "PIK3CA",
+   "PTEN"
+  ],
+  "unstable_within_idh_wt": [
+   "ATRX",
+   "BCOR",
+   "CIC",
+   "FAT4",
+   "FUBP1",
+   "PDGFRA",
+   "PIK3CA",
+   "RB1",
+   "SMARCA4"
+  ]
+ },
+ "MSK": {
+  "n_genes": 14,
+  "unstable_bootstrap_lr": [
+   "BCOR",
+   "NF1",
+   "NOTCH1",
+   "PDGFRA",
+   "PIK3CA",
+   "PIK3R1",
+   "SMARCA4"
+  ],
+  "unstable_families": [
+   "BCOR",
+   "NF1",
+   "NOTCH1",
+   "PDGFRA",
+   "PIK3CA",
+   "PIK3R1",
+   "SMARCA4"
+  ],
+  "both": [
+   "BCOR",
+   "NF1",
+   "NOTCH1",
+   "PDGFRA",
+   "PIK3CA",
+   "PIK3R1",
+   "SMARCA4"
+  ],
+  "families_only": [],
+  "bootstrap_only": [],
+  "unstable_within_idh_mut": [
+   "BCOR",
+   "CIC",
+   "NOTCH1",
+   "PIK3CA",
+   "PIK3R1"
+  ],
+  "unstable_within_idh_wt": [
+   "ATRX",
+   "BCOR",
+   "EGFR",
+   "NF1",
+   "NOTCH1",
+   "PDGFRA",
+   "PIK3CA",
+   "PIK3R1",
+   "SMARCA4"
+  ]
+ },
+ "GLASS": {
+  "n_genes": 8,
+  "unstable_bootstrap_lr": [
+   "ATRX",
+   "EGFR",
+   "NF1"
+  ],
+  "unstable_families": [
+   "EGFR",
+   "NF1"
+  ],
+  "both": [
+   "EGFR",
+   "NF1"
+  ],
+  "families_only": [],
+  "bootstrap_only": [
+   "ATRX"
+  ],
+  "unstable_within_idh_mut": [
+   "ATRX",
+   "EGFR",
+   "MUC16",
+   "PIK3CA",
+   "PTEN",
+   "RB1",
+   "TP53"
+  ],
+  "unstable_within_idh_wt": [
+   "ATRX",
+   "EGFR",
+   "NF1",
+   "TP53"
+  ]
+ }
+}

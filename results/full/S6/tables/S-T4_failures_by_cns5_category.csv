@@ -1,0 +1,157 @@
+cohort,model,cns5_category,n,errors,error_rate
+TCGA,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 2-3",226,3,0.01327433628318584
+TCGA,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",20,4,0.2
+TCGA,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (histology)",19,19,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype",320,2,0.00625
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: +7/-10)",11,11,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,3,0.75
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: EGFR amp/+7/-10)",16,16,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp)",8,8,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp/+7/-10)",14,14,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",3,3,1.0
+TCGA,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp/+7/-10)",12,12,1.0
+TCGA,LR_age_IDH,"IDH-wildtype diffuse glioma, NEC",4,3,0.75
+TCGA,LR_age_IDH,OUT OF SCOPE: H3-altered,3,2,0.6666666666666666
+TCGA,LR_age_IDH,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+TCGA,LR_age_IDH,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",161,0,0.0
+TCGA,LR_age_IDH,UNRESOLVED: IDH unknown or non-canonical,7,2,0.2857142857142857
+TCGA,LR_age_IDH,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",7,7,1.0
+TCGA,LR_age_IDH,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",2,0,0.0
+TCGA,LR,"Astrocytoma, IDH-mutant, grade 2-3",226,3,0.01327433628318584
+TCGA,LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",20,5,0.25
+TCGA,LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",19,19,1.0
+TCGA,LR,"Glioblastoma, IDH-wildtype",320,8,0.025
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: +7/-10)",11,10,0.9090909090909091
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,3,0.75
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp/+7/-10)",16,14,0.875
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp)",8,8,1.0
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/+7/-10)",14,13,0.9285714285714286
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",3,3,1.0
+TCGA,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp/+7/-10)",12,12,1.0
+TCGA,LR,"IDH-wildtype diffuse glioma, NEC",4,1,0.25
+TCGA,LR,OUT OF SCOPE: H3-altered,3,2,0.6666666666666666
+TCGA,LR,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+TCGA,LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",161,0,0.0
+TCGA,LR,UNRESOLVED: IDH unknown or non-canonical,7,1,0.14285714285714285
+TCGA,LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",7,7,1.0
+TCGA,LR,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",2,0,0.0
+TCGA,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 2-3",226,3,0.01327433628318584
+TCGA,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",20,5,0.25
+TCGA,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",19,19,1.0
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype",320,7,0.021875
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: +7/-10)",11,10,0.9090909090909091
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,3,0.75
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp/+7/-10)",16,14,0.875
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp)",8,8,1.0
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/+7/-10)",14,14,1.0
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",3,3,1.0
+TCGA,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp/+7/-10)",12,12,1.0
+TCGA,RS_stacking_GB_LR,"IDH-wildtype diffuse glioma, NEC",4,1,0.25
+TCGA,RS_stacking_GB_LR,OUT OF SCOPE: H3-altered,3,1,0.3333333333333333
+TCGA,RS_stacking_GB_LR,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+TCGA,RS_stacking_GB_LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",161,0,0.0
+TCGA,RS_stacking_GB_LR,UNRESOLVED: IDH unknown or non-canonical,7,1,0.14285714285714285
+TCGA,RS_stacking_GB_LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",7,7,1.0
+TCGA,RS_stacking_GB_LR,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",2,0,0.0
+TCGA,P2_GAM,"Astrocytoma, IDH-mutant, grade 2-3",226,3,0.01327433628318584
+TCGA,P2_GAM,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",20,5,0.25
+TCGA,P2_GAM,"Astrocytoma, IDH-mutant, grade 4 (histology)",19,19,1.0
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype",320,9,0.028125
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: +7/-10)",11,9,0.8181818181818182
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,4,1.0
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: EGFR amp/+7/-10)",16,14,0.875
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: TERTp)",8,8,1.0
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: TERTp/+7/-10)",14,14,1.0
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",3,3,1.0
+TCGA,P2_GAM,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp/+7/-10)",12,12,1.0
+TCGA,P2_GAM,"IDH-wildtype diffuse glioma, NEC",4,1,0.25
+TCGA,P2_GAM,OUT OF SCOPE: H3-altered,3,2,0.6666666666666666
+TCGA,P2_GAM,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+TCGA,P2_GAM,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",161,0,0.0
+TCGA,P2_GAM,UNRESOLVED: IDH unknown or non-canonical,7,1,0.14285714285714285
+TCGA,P2_GAM,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",7,7,1.0
+TCGA,P2_GAM,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",2,0,0.0
+MSK,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 2-3",80,0,0.0
+MSK,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",8,4,0.5
+MSK,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (histology)",15,15,1.0
+MSK,LR_age_IDH,"Glioblastoma, IDH-wildtype",349,0,0.0
+MSK,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",1,1,1.0
+MSK,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp)",29,29,1.0
+MSK,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",20,20,1.0
+MSK,LR_age_IDH,OUT OF SCOPE: H3-altered,7,0,0.0
+MSK,LR_age_IDH,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+MSK,LR_age_IDH,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",67,0,0.0
+MSK,LR_age_IDH,UNRESOLVED: IDH unknown or non-canonical,3,3,1.0
+MSK,LR_age_IDH,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",13,13,1.0
+MSK,LR,"Astrocytoma, IDH-mutant, grade 2-3",80,1,0.0125
+MSK,LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",8,4,0.5
+MSK,LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",15,13,0.8666666666666667
+MSK,LR,"Glioblastoma, IDH-wildtype",349,1,0.0028653295128939827
+MSK,LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",1,1,1.0
+MSK,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp)",29,28,0.9655172413793104
+MSK,LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",20,19,0.95
+MSK,LR,OUT OF SCOPE: H3-altered,7,2,0.2857142857142857
+MSK,LR,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+MSK,LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",67,3,0.04477611940298507
+MSK,LR,UNRESOLVED: IDH unknown or non-canonical,3,2,0.6666666666666666
+MSK,LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",13,12,0.9230769230769231
+MSK,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 2-3",80,1,0.0125
+MSK,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",8,4,0.5
+MSK,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",15,12,0.8
+MSK,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype",349,1,0.0028653295128939827
+MSK,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",1,1,1.0
+MSK,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp)",29,28,0.9655172413793104
+MSK,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",20,19,0.95
+MSK,RS_stacking_GB_LR,OUT OF SCOPE: H3-altered,7,0,0.0
+MSK,RS_stacking_GB_LR,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+MSK,RS_stacking_GB_LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",67,0,0.0
+MSK,RS_stacking_GB_LR,UNRESOLVED: IDH unknown or non-canonical,3,3,1.0
+MSK,RS_stacking_GB_LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",13,12,0.9230769230769231
+MSK,A1_S045_weighted_FS_SVM,"Astrocytoma, IDH-mutant, grade 2-3",80,1,0.0125
+MSK,A1_S045_weighted_FS_SVM,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",8,3,0.375
+MSK,A1_S045_weighted_FS_SVM,"Astrocytoma, IDH-mutant, grade 4 (histology)",15,13,0.8666666666666667
+MSK,A1_S045_weighted_FS_SVM,"Glioblastoma, IDH-wildtype",349,0,0.0
+MSK,A1_S045_weighted_FS_SVM,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",1,1,1.0
+MSK,A1_S045_weighted_FS_SVM,"Glioblastoma, IDH-wildtype (molecular: TERTp)",29,28,0.9655172413793104
+MSK,A1_S045_weighted_FS_SVM,"Glioblastoma, IDH-wildtype (molecular: TERTp/EGFR amp)",20,20,1.0
+MSK,A1_S045_weighted_FS_SVM,OUT OF SCOPE: H3-altered,7,0,0.0
+MSK,A1_S045_weighted_FS_SVM,OUT OF SCOPE: age < 18 (paediatric-type possible),2,0,0.0
+MSK,A1_S045_weighted_FS_SVM,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",67,2,0.029850746268656716
+MSK,A1_S045_weighted_FS_SVM,UNRESOLVED: IDH unknown or non-canonical,3,1,0.3333333333333333
+MSK,A1_S045_weighted_FS_SVM,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",13,12,0.9230769230769231
+GLASS,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 2-3",55,0,0.0
+GLASS,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",2,2,1.0
+GLASS,LR_age_IDH,"Astrocytoma, IDH-mutant, grade 4 (histology)",4,4,1.0
+GLASS,LR_age_IDH,"Glioblastoma, IDH-wildtype",166,1,0.006024096385542169
+GLASS,LR_age_IDH,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,4,1.0
+GLASS,LR_age_IDH,OUT OF SCOPE: H3-altered,1,0,0.0
+GLASS,LR_age_IDH,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",26,4,0.15384615384615385
+GLASS,LR_age_IDH,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",3,3,1.0
+GLASS,LR_age_IDH,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",6,5,0.8333333333333334
+GLASS,LR,"Astrocytoma, IDH-mutant, grade 2-3",55,0,0.0
+GLASS,LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",2,1,0.5
+GLASS,LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",4,4,1.0
+GLASS,LR,"Glioblastoma, IDH-wildtype",166,3,0.018072289156626505
+GLASS,LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,4,1.0
+GLASS,LR,OUT OF SCOPE: H3-altered,1,0,0.0
+GLASS,LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",26,4,0.15384615384615385
+GLASS,LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",3,3,1.0
+GLASS,LR,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",6,4,0.6666666666666666
+GLASS,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 2-3",55,0,0.0
+GLASS,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",2,0,0.0
+GLASS,RS_stacking_GB_LR,"Astrocytoma, IDH-mutant, grade 4 (histology)",4,3,0.75
+GLASS,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype",166,1,0.006024096385542169
+GLASS,RS_stacking_GB_LR,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,4,1.0
+GLASS,RS_stacking_GB_LR,OUT OF SCOPE: H3-altered,1,0,0.0
+GLASS,RS_stacking_GB_LR,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",26,3,0.11538461538461539
+GLASS,RS_stacking_GB_LR,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",3,3,1.0
+GLASS,RS_stacking_GB_LR,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",6,3,0.5
+GLASS,MLP,"Astrocytoma, IDH-mutant, grade 2-3",55,0,0.0
+GLASS,MLP,"Astrocytoma, IDH-mutant, grade 4 (CDKN2A/B homdel)",2,0,0.0
+GLASS,MLP,"Astrocytoma, IDH-mutant, grade 4 (histology)",4,4,1.0
+GLASS,MLP,"Glioblastoma, IDH-wildtype",166,6,0.03614457831325301
+GLASS,MLP,"Glioblastoma, IDH-wildtype (molecular: EGFR amp)",4,4,1.0
+GLASS,MLP,OUT OF SCOPE: H3-altered,1,0,0.0
+GLASS,MLP,"Oligodendroglioma, IDH-mutant, 1p/19q-codeleted",26,4,0.15384615384615385
+GLASS,MLP,"UNRESOLVED: IDH-wildtype, molecular GBM markers partly unmeasured",3,3,1.0
+GLASS,MLP,"UNRESOLVED: astrocytoma IDH-mutant, CDKN2A/B not profiled",6,2,0.3333333333333333

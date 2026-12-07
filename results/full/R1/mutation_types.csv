@@ -1,0 +1,19 @@
+cohort,mutation_type,n_calls,counted_as_mutated
+MSK,Missense_Mutation,809.0,True
+MSK,Frame_Shift_Del,185.0,True
+MSK,Nonsense_Mutation,159.0,True
+MSK,Splice_Site,86.0,True
+MSK,Frame_Shift_Ins,68.0,True
+MSK,In_Frame_Del,61.0,True
+MSK,In_Frame_Ins,17.0,True
+MSK,Translation_Start_Site,4.0,True
+GLASS,Missense_Mutation,369.0,True
+GLASS,Frame_Shift_Del,65.0,True
+GLASS,Nonsense_Mutation,49.0,True
+GLASS,Splice_Site,28.0,True
+GLASS,Frame_Shift_Ins,15.0,True
+GLASS,Splice_Region,15.0,True
+GLASS,In_Frame_Del,14.0,True
+GLASS,In_Frame_Ins,3.0,True
+GLASS,Translation_Start_Site,1.0,True
+TCGA,UCI MUTATED flag (non-silent TCGA calls),,True

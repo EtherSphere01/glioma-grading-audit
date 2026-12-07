@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.egg-info/
+catboost_info/
+# downloaded and generated (see README: data come from the public sources, results from Zenodo)
+data/raw/
+data/processed/
+# the paper's results are shipped in results/full/; new runs of other modes stay local
+results/*
+!results/full/
+outputs/
+plan_build/lit/
+# secrets
+.env
+*.token
+kaggle.json

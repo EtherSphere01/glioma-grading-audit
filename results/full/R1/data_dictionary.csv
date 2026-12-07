@@ -1,0 +1,13 @@
+harmonised,TCGA,MSK,GLASS
+y_hist,UCI Grade (GBM vs LGG),CANCER_TYPE_DETAILED (Glioblastoma/Gliosarcoma vs grade 2-3 astrocytoma/oligodendroglioma/oligoastrocytoma),CANCER_TYPE_DETAILED (same rule)
+AGE,UCI Age_at_diagnosis (years + days),AGE = cBioPortal 'Diagnosis Age',AGE (age at initial diagnosis)
+SEX_M,UCI Gender,SEX,SEX
+RACE,UCI Race (sensitivity only),not available,not available
+20 genes,UCI MUTATED/NOT_MUTATED flags,"cBioPortal mutations, any non-silent call; NaN if the gene is not on the sample's IMPACT panel","cBioPortal mutations, any non-silent call (WES/WGS)"
+IDH (CNS5),UCI IDH1/IDH2 + TCGA hotspot calls,hotspot calls IDH1 R132 / IDH2 R172,"clinical IDH_STATUS, else hotspot calls"
+1p/19q,TCGA 2016 clinical (codeletion),parsed from WHO_CLASSIFICATION_OF_DX_TUMOR text (exhaustive table msk_codel_parse.csv),IDH_CODEL_STATUS
+"CDKN2A/B HD, EGFR amp",cBioPortal CNA (-2 / +2),cBioPortal CNA (-2 / +2),cBioPortal CNA (-2 / +2)
+TERTp,TCGA 2016 clinical,TERT 5'Flank call if TERT on panel,not available
++7/-10,TCGA 2016 clinical,not available,not available
+"OS_T, OS_E",TCGA 2016 OS_MONTHS / OS_STATUS,OS_MONTHS / OS_STATUS,OS_MONTHS / OS_STATUS
+specimen,one row per UCI case,first primary specimen per patient; recurrences and FoundationOne panels excluded,Tumor Primary (initial tumour) only; TCGA-project patients excluded

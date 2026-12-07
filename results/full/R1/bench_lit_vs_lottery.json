@@ -1,0 +1,74 @@
+{
+ "heart": {
+  "n": 106,
+  "lottery_max_p97_5": 0.902,
+  "best_lottery_mean": 0.831,
+  "median_reported": 0.934,
+  "share_above": 0.66,
+  "by_protocol": {
+   "cross-validation": {
+    "n": 31,
+    "median": 0.94,
+    "share_above": 0.71
+   },
+   "not stated": {
+    "n": 66,
+    "median": 0.934,
+    "share_above": 0.667
+   },
+   "single split": {
+    "n": 9,
+    "median": 0.9,
+    "share_above": 0.444
+   }
+  }
+ },
+ "pima": {
+  "n": 125,
+  "lottery_max_p97_5": 0.825,
+  "best_lottery_mean": 0.77,
+  "median_reported": 0.85,
+  "share_above": 0.592,
+  "by_protocol": {
+   "cross-validation": {
+    "n": 23,
+    "median": 0.852,
+    "share_above": 0.609
+   },
+   "not stated": {
+    "n": 91,
+    "median": 0.863,
+    "share_above": 0.615
+   },
+   "single split": {
+    "n": 11,
+    "median": 0.764,
+    "share_above": 0.364
+   }
+  }
+ },
+ "wdbc": {
+  "n": 103,
+  "lottery_max_p97_5": 1.0,
+  "best_lottery_mean": 0.977,
+  "median_reported": 0.981,
+  "share_above": 0.0,
+  "by_protocol": {
+   "cross-validation": {
+    "n": 22,
+    "median": 0.982,
+    "share_above": 0.0
+   },
+   "not stated": {
+    "n": 67,
+    "median": 0.981,
+    "share_above": 0.0
+   },
+   "single split": {
+    "n": 14,
+    "median": 0.975,
+    "share_above": 0.0
+   }
+  }
+ }
+}

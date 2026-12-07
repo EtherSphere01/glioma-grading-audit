@@ -1,0 +1,31 @@
+id,doi,year,ta_decision,existing_pipeline,venue,open_access,full_text
+S001,10.1016/j.jgeb.2026.100669,2026,include,P2,,,already read (P1-P8)
+S002,10.1109/access.2026.3701753,2026,include,,IEEE Access,yes,NEEDED from user
+S003,10.1016/j.cmpbup.2026.100265,2026,include,P1,,,already read (P1-P8)
+S004,10.48009/1_iis_2026_115,2026,full text,,Issues in Information Systems,yes,obtained: pdf
+S005,10.1117/12.3115083,2026,include,,International Conference on Electronic Information Engineering and Data Processing (EIEDP),no,NEEDED from user
+S006,10.25236/ajcis.2026.090113,2026,include,,Academic Journal of Computing & Information Science,yes,obtained: pdf
+S007,10.1109/qpain69676.2026.11546282,2026,include,,"IEEE International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",no,NEEDED from user
+S014,10.5455/medscience.2025.09.257,2026,include,,Medicine Science | International Medical Journal,yes,obtained: pdf
+S016,10.1038/s41598-025-97067-3,2025,include,,Scientific Reports,yes,obtained: xml
+S018,10.1371/journal.pone.0314831,2025,include,P3,,,already read (P1-P8)
+S020,10.1109/isemantic67418.2025.11292231,2025,include,,International Seminar on Application for Technology of Information and Communication (iSemantic),no,NEEDED from user
+S021,10.35335/mandiri.v13i4.389,2025,include,,Jurnal Mandiri IT,yes,obtained: pdf
+S032,10.1038/s41598-024-68291-0,2024,include,P6,,,already read (P1-P8)
+S033,10.1016/j.infoh.2024.12.001,2024,include,P5,,,already read (P1-P8)
+S035,10.1109/comnetsat63286.2024.10862533,2024,include,,"IEEE International Conference on Communication, Networks and Satellite (COMNETSAT)",no,NEEDED from user
+S036,10.54254/2755-2721/31/20230173,2024,include,,Applied and Computational Engineering,yes,obtained: pdf
+S037,10.22457/jmi.v27a04248,2024,include,,Journal of Mathematics and Informatics,yes,obtained: pdf
+S044,10.1109/ictacs59847.2023.10390226,2023,include,,International Conference on Technological Advancements in Computational Sciences (ICTACS),no,NEEDED from user
+S045,10.3390/cancers15184628,2023,include,,Cancers,yes,obtained: xml
+S046,10.1109/mosicom59118.2023.10458825,2023,include,,"International Conference on Modeling, Simulation & Intelligent Computing (MoSICom)",no,NEEDED from user
+S054,10.46572/naturengs.1397010,2023,full text,,NATURENGS MTU Journal of Engineering and Natural Sciences Malatya Turgut Ozal University,yes,obtained: pdf
+S057,10.3390/ijms232214155,2022,include,P8,,,already read (P1-P8)
+S080,10.1038/s41598-026-40555-x,2026,include,,Scientific Reports,yes,obtained: xml
+S081,10.1007/978-3-032-30494-0_13,2026,uncertain,,Lecture notes in computer science,no,NEEDED from user
+S083,10.1007/978-3-032-08246-6_12,2026,uncertain,,Lecture notes in networks and systems,no,NEEDED from user
+S091,10.1109/icecte69292.2026.11429296,2026,full text,,"International Conference on Electrical, Computer & Telecommunication Engineering (ICECTE)",no,NEEDED from user
+S100,10.3390/biomedinformatics5030034,2025,include,P4,,,already read (P1-P8)
+S101,10.1007/978-981-97-7498-2_25,2025,uncertain,,"Smart innovation, systems and technologies",no,NEEDED from user
+S112,10.1109/iri62200.2024.00064,2024,include,,IEEE International Conference on Information Reuse and Integration (IRI),no,NEEDED from user
+S117,10.1109/access.2024.3370238,2024,include,P7,,,already read (P1-P8)

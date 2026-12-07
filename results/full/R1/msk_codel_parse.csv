@@ -1,0 +1,13 @@
+who_text,n,parsed_codel,idh_hotspot_mutant
+"Glioblastoma, IDH-wildtype",346,{},0
+"Anaplastic astrocytoma, IDH-mutant",53,"{""False"": 53}",53
+"Anaplastic astrocytoma, IDH-wildtype",48,{},0
+"Oligodendroglioma, IDH-mutant and 1p/19q-codeleted",41,"{""True"": 41}",41
+"Diffuse astrocytoma, IDH-mutant",33,"{""False"": 33}",33
+"Anaplastic oligodendroglioma, IDH-mutant and 1p/19q-codeleted",26,"{""True"": 26}",26
+"Glioblastoma, IDH-mutant",19,"{""False"": 19}",19
+"Diffuse astrocytoma, IDH-wildtype",13,{},0
+Gliosarcoma,10,{},0
+"Diffuse midline glioma, H3 K27M-mutant",3,{},0
+"Oligodendroglioma, NOS",1,{},0
+"Pilocytic astrocytoma/Diffuse astrocytoma, IDH mutant",1,{},0

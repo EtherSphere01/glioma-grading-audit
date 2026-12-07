@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_D/gaudit-42-account-d-benchmark-gpu",
+ "title": "gaudit 42_account_D_benchmark_gpu",
+ "code_file": "../42_account_D_benchmark_gpu.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

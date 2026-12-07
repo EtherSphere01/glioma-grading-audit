@@ -1,0 +1,15 @@
+{
+ "repo_https": "<your git remote>",
+ "branch": "main",
+ "hf_repo": "<namespace>/<results-store>",
+ "slug_prefix": "gaudit",
+ "kaggle_users": {
+  "a": "KAGGLE_USER_A",
+  "b": "KAGGLE_USER_B",
+  "c": "KAGGLE_USER_C",
+  "d": "KAGGLE_USER_D",
+  "e": "KAGGLE_USER_E"
+ },
+ "_note": "Replace KAGGLE_USER_* with the five Kaggle usernames, then re-run python kaggle/make_notebooks.py. Nothing is pushed or run automatically.",
+ "_note_hf": "'auto/<name>' = upload under the Hugging Face username that owns HF_TOKEN (detected with whoami). Set '<namespace>/<name>' to force an org."
+}

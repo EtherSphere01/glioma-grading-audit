@@ -1,0 +1,57 @@
+{
+ "n_items": 90,
+ "tolerance": 0.0015,
+ "inter_rater": {
+  "n": 90,
+  "kappa_eligible": 0.0,
+  "kappa_version": 0.9625026332420477,
+  "kappa_protocol": 0.9580188679245283,
+  "kappa_protocol_fulltext": 0.8815701929474384,
+  "pct_eligible_agree": 0.9888888888888889,
+  "pct_accuracy_identical": 0.9555555555555556,
+  "n_disagreements": 18
+ },
+ "automated_vs_consensus": "consensus_sheet.xlsx not found yet",
+ "automated_vs_agreed_raters": {
+  "n_both_ineligible_or_disagree_eligibility": 1,
+  "n_both_eligible": 89,
+  "n_records_full_agreement": 76,
+  "accuracy": {
+   "n": 86,
+   "share_auto_correct": 0.7906976744186046
+  },
+  "protocol": {
+   "n": 87,
+   "share_auto_correct": 0.9425287356321839
+  },
+  "version": {
+   "n": 87,
+   "share_auto_correct": 0.5057471264367817
+  },
+  "above_range": {
+   "n": 86,
+   "share_auto": 0.46511627906976744,
+   "share_human": 0.3953488372093023
+  },
+  "by_benchmark": {
+   "heart": {
+    "n": 30,
+    "accuracy_correct": 0.7666666666666667,
+    "above_auto": 0.6666666666666666,
+    "above_human": 0.5666666666666667
+   },
+   "pima": {
+    "n": 27,
+    "accuracy_correct": 0.8518518518518519,
+    "above_auto": 0.7407407407407407,
+    "above_human": 0.6296296296296297
+   },
+   "wdbc": {
+    "n": 29,
+    "accuracy_correct": 0.7586206896551724,
+    "above_auto": 0.0,
+    "above_human": 0.0
+   }
+  }
+ }
+}

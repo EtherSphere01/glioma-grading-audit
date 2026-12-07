@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_A/gaudit-01-any-account-gpu-smoke-test",
+ "title": "gaudit 01_any_account_gpu_smoke_test",
+ "code_file": "../01_any_account_gpu_smoke_test.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

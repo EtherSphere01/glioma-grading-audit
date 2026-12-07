@@ -1,0 +1,26 @@
+\begin{tabular}{llllrlrr}
+\toprule
+pipeline & set & venue\_quartile & metric & reported & protocol & fair\_tcga\_fold\_mean & gap\_reported\_minus\_fair \\
+\midrule
+P1\_stacking\_GB\_LR & P1-P8 & Q1 & acc & 0.941 & single split & 0.871 & 0.069 \\
+P1\_stacking\_GB\_LR & P1-P8 & Q1 & auc & 0.960 & single split & 0.920 & 0.040 \\
+P2\_GAM & P1-P8 & Q2 & acc & 0.901 & single split & 0.870 & 0.031 \\
+P2\_GAM & P1-P8 & Q2 & acc & 0.871 & cross-validation & 0.870 & 0.001 \\
+P3\_RFE\_SMOTE\_voting & P1-P8 & Q1 & auc & 0.928 & single split & 0.908 & 0.020 \\
+P4\_LASSO\_XGBoost & P1-P8 & Q1 & acc & 0.863 & single split & 0.868 & -0.005 \\
+P4\_LASSO\_XGBoost & P1-P8 & Q1 & auc & 0.930 & single split & 0.917 & 0.013 \\
+P5\_LightGBM & P1-P8 & not indexed & acc & 0.899 & single split & 0.857 & 0.042 \\
+P6\_oversampling\_ensemble & P1-P8 & Q1 & acc & 0.882 & cross-validation & 0.873 & 0.009 \\
+P6\_oversampling\_ensemble & P1-P8 & Q1 & auc & 0.923 & cross-validation & 0.919 & 0.004 \\
+P7\_XGBoost & P1-P8 & Q1 & acc & 0.880 & single split & 0.853 & 0.027 \\
+P7\_XGBoost & P1-P8 & Q1 & auc & 0.920 & single split & 0.911 & 0.009 \\
+P8\_voting\_FS\_ensemble & P1-P8 & Q1 & acc & 0.876 & cross-validation & 0.871 & 0.005 \\
+A1\_S045\_weighted\_FS\_SVM & A1 & Q1 & acc & 0.870 & cross-validation & 0.870 & -0.000 \\
+A1\_S045\_weighted\_FS\_SVM & A1 & Q1 & auc & 0.911 & cross-validation & 0.911 & 0.000 \\
+A1\_S080\_LR & A1 & Q1 & mcc & 0.742 & cross-validation & 0.744 & -0.002 \\
+A1\_S002\_gated\_fusion & A1 & Q1 & acc & 0.864 & cross-validation & 0.858 & 0.006 \\
+A1\_S002\_gated\_fusion & A1 & Q1 & auc & 0.919 & cross-validation & 0.913 & 0.006 \\
+A1\_S016\_VQC & A1 & Q1 & acc & 0.740 & single split (size not stated) & 0.850 & -0.110 \\
+A1\_S016\_VQC & A1 & Q1 & acc & 0.830 & cross-validation & 0.850 & -0.020 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,91 @@
+item_id,dataset,wid,doi,year,headline_acc,protocol,version,above_range,range_threshold
+V001,pima,W4393342543,https://doi.org/10.58346/jowua.2024.i1.015,2024,0.76,single split,version not stated,False,0.825
+V002,pima,W3056393250,https://doi.org/10.1515/jib-2019-0097,2020,0.9687,not stated,version not stated,True,0.825
+V003,pima,W7203728474,https://doi.org/10.29024/jsim.283,2026,0.98,not stated,version not stated,True,0.825
+V004,heart,W4384694684,https://doi.org/10.3390/diagnostics13142392,2023,0.9856,not stated,version not stated,True,0.902
+V005,heart,W4210779967,https://doi.org/10.35940/ijrte.e6768.0110522,2022,0.9804999999999999,not stated,version not stated,True,0.902
+V006,wdbc,W4416864592,https://doi.org/10.12688/f1000research.161073.4,2025,0.9868000000000001,not stated,canonical stated,False,1.0
+V007,pima,W3204734758,https://doi.org/10.1155/2021/9930985,2021,0.8726,not stated,version not stated,True,0.825
+V008,pima,W7162937213,https://doi.org/10.64290/ijsat.v1i1.8,2026,0.85,single split,canonical stated,True,0.825
+V009,wdbc,W4309007274,https://doi.org/10.3390/app122211455,2022,0.9640000000000001,not stated,canonical stated,False,1.0
+V010,wdbc,W4386453486,https://doi.org/10.1109/access.2023.3312305,2023,0.9952,cross-validation,canonical stated,False,1.0
+V011,pima,W7163586059,https://doi.org/10.55041/isjem07791,2026,0.7532,not stated,canonical stated,False,0.825
+V012,pima,W4392599054,https://doi.org/10.4108/eetiot.5348,2024,0.9109999999999999,not stated,version not stated,True,0.825
+V013,heart,W4323341780,https://doi.org/10.14569/ijacsa.2023.0140223,2023,0.9873000000000001,not stated,canonical stated,True,0.902
+V014,pima,W7170145828,https://doi.org/10.7717/peerj-cs.4031,2026,0.84,not stated,version not stated,True,0.825
+V015,heart,W7166313368,https://doi.org/10.63158/journalisi.v8i3.1668,2026,0.8167,not stated,canonical stated,False,0.902
+V016,heart,W7223330211,https://doi.org/10.63158/journalisi.v8i5.1794,2026,0.8167,cross-validation,version not stated,False,0.902
+V017,heart,W4283066933,https://doi.org/10.3390/healthcare10061137,2022,0.9903,not stated,altered/other version,True,0.902
+V018,heart,W4405159458,https://doi.org/10.70504/ijepe.v1i1.11597,2024,0.8852,not stated,altered/other version,False,0.902
+V019,wdbc,W4415737364,https://doi.org/10.37943/24utrw4400,2025,0.996,cross-validation,canonical stated,False,1.0
+V020,wdbc,W7224703378,,2025,0.96,not stated,canonical stated,False,1.0
+V021,wdbc,W7220557209,,2024,0.9864,not stated,canonical stated,False,1.0
+V022,heart,W4402760983,https://doi.org/10.38016/jista.1439504,2024,0.91,cross-validation,altered/other version,True,0.902
+V023,wdbc,W4401287413,https://doi.org/10.14569/ijacsa.2024.0150792,2024,0.9942,not stated,canonical stated,False,1.0
+V024,wdbc,W3215813502,https://doi.org/10.30880/ijie.2021.13.05.012,2021,0.9895,cross-validation,canonical stated,False,1.0
+V025,wdbc,W7221444338,https://doi.org/10.29207/resti.v10i4.7216,2026,0.9309999999999999,single split,canonical stated,False,1.0
+V026,pima,W4405145798,https://doi.org/10.70729/se211220184029,2021,0.8523999999999999,not stated,version not stated,True,0.825
+V027,pima,W4387881537,https://doi.org/10.1016/j.health.2023.100273,2023,0.91,not stated,version not stated,True,0.825
+V028,wdbc,W7202287665,https://doi.org/10.5336/biostatic.2026-121060,2026,0.976,single split,altered/other version,False,1.0
+V029,pima,W4401869092,https://doi.org/10.47191/ijmcr/v12i8.05,2024,0.91,not stated,version not stated,True,0.825
+V030,heart,W3191461861,,2021,0.8598,not stated,version not stated,False,0.902
+V031,pima,W4387293609,https://doi.org/10.1186/s12859-023-05488-6,2023,0.9612999999999999,not stated,version not stated,True,0.825
+V032,pima,W7219315992,,2026,0.991,single split,canonical stated,True,0.825
+V033,heart,W7130646694,https://doi.org/10.47772/ijriss.2026.10190030,2026,0.88,not stated,version not stated,False,0.902
+V034,heart,W4379377266,https://doi.org/10.1080/10255842.2023.2218520,2023,0.9259999999999999,not stated,version not stated,True,0.902
+V035,heart,W4365517060,https://doi.org/10.3390/pr11041210,2023,0.95,cross-validation,version not stated,True,0.902
+V036,pima,W7124266853,https://doi.org/10.1038/s41598-025-24964-y,2026,0.9998,not stated,version not stated,True,0.825
+V037,heart,W4414998026,https://doi.org/10.38124/ijisrt/25sep429,2025,0.902,cross-validation,version not stated,True,0.902
+V038,pima,W7219403119,,2025,0.88,not stated,version not stated,True,0.825
+V039,pima,W4390780014,https://doi.org/10.1155/2024/6688934,2024,0.9740000000000001,not stated,version not stated,True,0.825
+V040,wdbc,W7117237917,https://doi.org/10.17654/0973514326002,2025,0.993,cross-validation,canonical stated,False,1.0
+V041,heart,W4411156545,https://doi.org/10.63682/jns.v14i31s.7080,2025,0.9245,not stated,version not stated,True,0.902
+V042,wdbc,W7162946637,https://doi.org/10.5281/zenodo.20478100,2026,0.9737,single split,canonical stated,False,1.0
+V043,wdbc,W4405702334,https://doi.org/10.51483/ijdsbda.4.2.2024.1-11,2024,0.9737,not stated,canonical stated,False,1.0
+V044,wdbc,W7202259375,https://doi.org/10.11648/j.ajcst.20260903.11,2026,0.956,single split,canonical stated,False,1.0
+V045,wdbc,W4220706313,https://doi.org/10.3390/ijerph19063211,2022,0.9761,cross-validation,canonical stated,False,1.0
+V046,wdbc,W4307703018,https://doi.org/10.3390/su142113998,2022,0.9945,not stated,version not stated,False,1.0
+V047,wdbc,W4393267767,https://doi.org/10.31557/apjcp.2024.25.3.1077,2024,0.9649,not stated,canonical stated,False,1.0
+V048,pima,W4313622669,https://doi.org/10.33166/aetic.2023.01.003,2023,0.9417,cross-validation,version not stated,True,0.825
+V049,heart,W7147706534,https://doi.org/10.13005/bpj/3357,2026,0.91,not stated,version not stated,True,0.902
+V050,heart,W7163379862,https://doi.org/10.3390/epidemiologia7030075,2026,0.8667,cross-validation,version not stated,False,0.902
+V051,pima,W4286517661,https://doi.org/10.18280/ria.360301,2022,0.882,not stated,version not stated,True,0.825
+V052,pima,W4405934136,https://doi.org/10.3390/healthcare13010037,2024,0.8,not stated,version not stated,False,0.825
+V053,pima,W3126647681,https://doi.org/10.1016/j.ijcce.2021.01.001,2021,0.9702,not stated,version not stated,True,0.825
+V054,wdbc,W7216479636,https://doi.org/10.59287/ijanser.401,2023,0.993,single split,canonical stated,False,1.0
+V055,heart,W4412881093,https://doi.org/10.30574/gjeta.2025.24.2.0223,2025,0.88,not stated,version not stated,False,0.902
+V056,wdbc,W4381988505,https://doi.org/10.1016/j.health.2023.100218,2023,0.9912000000000001,cross-validation,canonical stated,False,1.0
+V057,heart,W3121216533,https://doi.org/10.1109/access.2021.3053759,2021,0.9904999999999999,not stated,version not stated,True,0.902
+V058,heart,W4413467060,https://doi.org/10.11591/ijai.v14.i4.pp2849-2863,2025,0.94,not stated,altered/other version,True,0.902
+V059,wdbc,W4280535922,https://doi.org/10.3390/fi14050153,2022,0.985,not stated,canonical stated,False,1.0
+V060,heart,W3001719400,https://doi.org/10.1080/03772063.2020.1713916,2020,0.9815,not stated,altered/other version,True,0.902
+V061,pima,W4319080633,https://doi.org/10.3390/info14020092,2023,0.9489,not stated,version not stated,True,0.825
+V062,wdbc,W4411652166,https://doi.org/10.17349/jmcv11n27-076,2025,0.965,single split,canonical stated,False,1.0
+V063,pima,W3130449168,https://doi.org/10.1016/j.icte.2021.02.004,2021,0.8859999999999999,not stated,canonical stated,True,0.825
+V064,pima,W4381489033,https://doi.org/10.1007/s44174-023-00104-w,2023,0.97,not stated,version not stated,True,0.825
+V065,wdbc,W4407144429,https://doi.org/10.14569/ijacsa.2025.01601129,2025,0.9813,cross-validation,altered/other version,False,1.0
+V066,heart,W4225312515,https://doi.org/10.1155/2022/6517716,2022,0.885,not stated,canonical stated,False,0.902
+V067,heart,W7172385357,https://doi.org/10.22214/ijraset.2026.84470,2026,0.773,single split,version not stated,False,0.902
+V068,pima,W4399717287,https://doi.org/10.12694/scpe.v25i4.2873,2024,0.93,not stated,version not stated,True,0.825
+V069,pima,W4393865573,https://doi.org/10.47836/pjst.32.3.19,2024,0.81,not stated,version not stated,False,0.825
+V070,wdbc,W7131864888,https://doi.org/10.1016/j.lddd.2026.100295,2025,0.9825,cross-validation,altered/other version,False,1.0
+V071,wdbc,W4401048344,https://doi.org/10.14419/ijet.v7i4.36.23737,2018,0.981,not stated,canonical stated,False,1.0
+V072,heart,W4311537573,https://doi.org/10.11591/ijece.v13i2.pp2177-2185,2022,0.96,not stated,altered/other version,True,0.902
+V073,wdbc,W4367294557,https://doi.org/10.3389/fonc.2023.1150840,2023,0.9837,not stated,altered/other version,False,1.0
+V074,heart,W7225171035,https://doi.org/10.56975/ijcrt.v14i10.400646,2026,0.953,not stated,altered/other version,True,0.902
+V075,pima,W2991751580,https://doi.org/10.3390/machines7040074,2019,0.77,cross-validation,canonical stated,False,0.825
+V076,heart,W4401157382,https://doi.org/10.38124/ijisrt/ijisrt24jul1400,2024,0.9790000000000001,not stated,version not stated,True,0.902
+V077,wdbc,W7215117945,https://doi.org/10.58190/ijamec.2026.171,2026,0.9894,not stated,altered/other version,False,1.0
+V078,heart,W4221059823,https://doi.org/10.1007/s11042-022-12425-x,2022,0.956,not stated,altered/other version,True,0.902
+V079,wdbc,W4410174014,https://doi.org/10.7763/ijmo.2025.v15.866,2025,0.98,not stated,altered/other version,False,1.0
+V080,pima,W4387954815,https://doi.org/10.26682/sjuod.2023.26.2.24,2023,0.85,single split,version not stated,True,0.825
+V081,wdbc,W4411610887,https://doi.org/10.12688/f1000research.161073.3,2024,0.9868000000000001,not stated,canonical stated,False,1.0
+V082,wdbc,W3019898597,https://doi.org/10.3390/healthcare8020111,2020,0.981,not stated,canonical stated,False,1.0
+V083,heart,W4200517787,https://doi.org/10.1155/2021/1792201,2021,0.9209999999999999,not stated,canonical stated,True,0.902
+V084,heart,W4200034720,https://doi.org/10.1155/2021/8500314,2021,0.95,not stated,canonical stated,True,0.902
+V085,wdbc,W3118625667,https://doi.org/10.1016/j.amsu.2020.12.043,2021,0.98,cross-validation,version not stated,False,1.0
+V086,pima,W4328122715,https://doi.org/10.22399/ijcesen.1185474,2023,0.8170999999999999,not stated,version not stated,False,0.825
+V087,heart,W7225379737,https://doi.org/10.48175/ijarsct-40571,2026,0.836,cross-validation,canonical stated,False,0.902
+V088,pima,W7225076033,https://doi.org/10.64388/ire1724619,2026,0.769,cross-validation,canonical stated,False,0.825
+V089,heart,W3159716340,https://doi.org/10.1016/j.imu.2021.100584,2021,0.9437000000000001,single split,altered/other version,True,0.902
+V090,pima,W2937002248,https://doi.org/10.5815/ijieeb.2019.02.03,2019,0.9834999999999999,cross-validation,version not stated,True,0.825

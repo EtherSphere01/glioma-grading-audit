@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_C/gaudit-40-account-c-benchmark-tcga-cpu",
+ "title": "gaudit 40_account_C_benchmark_TCGA_cpu",
+ "code_file": "../40_account_C_benchmark_TCGA_cpu.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

@@ -1,0 +1,42 @@
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+cohort & model & pooled\_auc & delta\_pooled & ci90\_lo & ci90\_hi & equivalent & delta\_fold\_mean & fold\_ci90\_lo & fold\_ci90\_hi & fold\_equivalent \\
+\midrule
+TCGA & A1\_S045\_weighted\_FS\_SVM & 0.913 & 0.005 & -0.008 & 0.019 & True & 0.009 & -0.005 & 0.023 & False \\
+TCGA & A1\_S080\_LR & 0.911 & 0.004 & -0.008 & 0.016 & True & 0.014 & 0.001 & 0.026 & False \\
+TCGA & A1\_S002\_gated\_fusion & 0.913 & 0.005 & -0.006 & 0.018 & True & 0.011 & -0.002 & 0.025 & False \\
+TCGA & A1\_S016\_VQC & 0.890 & -0.018 & -0.029 & -0.006 & False & -0.007 & -0.027 & 0.012 & False \\
+TCGA & P1\_stacking\_GB\_LR & 0.908 & 0.000 & -0.012 & 0.012 & True & 0.018 & 0.007 & 0.030 & False \\
+TCGA & P2\_GAM & 0.919 & 0.012 & 0.001 & 0.023 & False & 0.021 & 0.009 & 0.034 & False \\
+TCGA & P3\_RFE\_SMOTE\_voting & 0.910 & 0.003 & -0.010 & 0.016 & True & 0.006 & -0.007 & 0.020 & False \\
+TCGA & P4\_LASSO\_XGBoost & 0.909 & 0.001 & -0.010 & 0.013 & True & 0.015 & 0.003 & 0.027 & False \\
+TCGA & P5\_LightGBM & 0.915 & 0.007 & -0.004 & 0.019 & True & 0.015 & 0.003 & 0.027 & False \\
+TCGA & P6\_oversampling\_ensemble & 0.914 & 0.006 & -0.005 & 0.018 & True & 0.017 & 0.005 & 0.028 & False \\
+TCGA & P7\_XGBoost & 0.902 & -0.005 & -0.016 & 0.006 & True & 0.009 & -0.002 & 0.020 & False \\
+TCGA & P8\_voting\_FS\_ensemble & 0.915 & 0.008 & -0.004 & 0.019 & True & 0.011 & 0.000 & 0.022 & False \\
+MSK & A1\_S045\_weighted\_FS\_SVM & 0.862 & 0.043 & 0.020 & 0.067 & False & 0.027 & -0.001 & 0.056 & False \\
+MSK & A1\_S080\_LR & 0.859 & 0.040 & 0.023 & 0.058 & False & 0.027 & 0.007 & 0.048 & False \\
+MSK & A1\_S002\_gated\_fusion & 0.846 & 0.027 & 0.000 & 0.054 & False & 0.028 & 0.005 & 0.052 & False \\
+MSK & A1\_S016\_VQC & 0.837 & 0.018 & -0.009 & 0.044 & False & 0.012 & -0.017 & 0.041 & False \\
+MSK & P1\_stacking\_GB\_LR & 0.838 & 0.019 & -0.004 & 0.042 & False & 0.019 & -0.002 & 0.039 & False \\
+MSK & P2\_GAM & 0.861 & 0.042 & 0.018 & 0.067 & False & 0.030 & 0.010 & 0.050 & False \\
+MSK & P3\_RFE\_SMOTE\_voting & 0.840 & 0.021 & -0.004 & 0.047 & False & 0.010 & -0.013 & 0.034 & False \\
+MSK & P4\_LASSO\_XGBoost & 0.858 & 0.039 & 0.017 & 0.062 & False & 0.027 & 0.004 & 0.049 & False \\
+MSK & P5\_LightGBM & 0.861 & 0.042 & 0.020 & 0.066 & False & 0.027 & 0.003 & 0.050 & False \\
+MSK & P6\_oversampling\_ensemble & 0.857 & 0.038 & 0.013 & 0.063 & False & 0.030 & 0.008 & 0.052 & False \\
+MSK & P7\_XGBoost & 0.852 & 0.033 & 0.010 & 0.057 & False & 0.019 & -0.005 & 0.043 & False \\
+MSK & P8\_voting\_FS\_ensemble & 0.856 & 0.037 & 0.014 & 0.062 & False & 0.021 & -0.000 & 0.042 & False \\
+GLASS & A1\_S045\_weighted\_FS\_SVM & 0.942 & 0.015 & -0.010 & 0.042 & False & -0.014 & -0.045 & 0.017 & False \\
+GLASS & A1\_S080\_LR & 0.960 & 0.033 & 0.009 & 0.060 & False & 0.006 & -0.014 & 0.026 & False \\
+GLASS & A1\_S002\_gated\_fusion & 0.935 & 0.008 & -0.023 & 0.039 & False & -0.002 & -0.019 & 0.015 & True \\
+GLASS & A1\_S016\_VQC & 0.942 & 0.015 & -0.008 & 0.038 & False & -0.006 & -0.022 & 0.010 & False \\
+GLASS & P1\_stacking\_GB\_LR & 0.945 & 0.018 & -0.013 & 0.050 & False & 0.012 & -0.006 & 0.030 & False \\
+GLASS & P2\_GAM & 0.960 & 0.033 & 0.008 & 0.061 & False & 0.006 & -0.012 & 0.024 & False \\
+GLASS & P3\_RFE\_SMOTE\_voting & 0.956 & 0.029 & 0.005 & 0.056 & False & -0.000 & -0.014 & 0.014 & True \\
+GLASS & P4\_LASSO\_XGBoost & 0.950 & 0.023 & -0.001 & 0.050 & False & -0.002 & -0.017 & 0.013 & True \\
+GLASS & P5\_LightGBM & 0.955 & 0.028 & 0.004 & 0.054 & False & -0.004 & -0.019 & 0.011 & True \\
+GLASS & P6\_oversampling\_ensemble & 0.960 & 0.033 & 0.013 & 0.057 & False & 0.005 & -0.014 & 0.024 & False \\
+GLASS & P7\_XGBoost & 0.949 & 0.022 & -0.003 & 0.049 & False & -0.004 & -0.021 & 0.013 & False \\
+GLASS & P8\_voting\_FS\_ensemble & 0.961 & 0.034 & 0.010 & 0.060 & False & 0.006 & -0.012 & 0.023 & False \\
+\bottomrule
+\end{tabular}

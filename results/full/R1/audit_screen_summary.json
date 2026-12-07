@@ -1,0 +1,277 @@
+{
+ "key_sha256_verified": true,
+ "n": 221,
+ "validation_issues": {
+  "A": 0,
+  "B": 0
+ },
+ "counts_A": {
+  "exclude": 218,
+  "uncertain": 3
+ },
+ "counts_B": {
+  "exclude": 210,
+  "uncertain": 11
+ },
+ "all": {
+  "three_class": {
+   "kappa": -0.022,
+   "kappa_95ci": [
+    -0.04,
+    0.0
+   ],
+   "agreement_pct": 93.7,
+   "n": 221
+  },
+  "advance_vs_exclude": {
+   "kappa": -0.022,
+   "kappa_95ci": [
+    -0.04,
+    0.0
+   ],
+   "agreement_pct": 93.7,
+   "n": 221
+  },
+  "pabak": 0.874,
+  "gwet_ac1": 0.933
+ },
+ "keyword_exclusions": {
+  "n": 140,
+  "three_class": {
+   "kappa": -0.019,
+   "kappa_95ci": [
+    -0.037,
+    0.0
+   ],
+   "agreement_pct": 95.7,
+   "n": 140
+  },
+  "advance_vs_exclude": {
+   "kappa": -0.019,
+   "kappa_95ci": [
+    -0.037,
+    0.0
+   ],
+   "agreement_pct": 95.7,
+   "n": 140
+  },
+  "advanced_by_A": 2,
+  "advanced_by_B": 4,
+  "advanced_by_both": 0,
+  "advanced_by_either": 6,
+  "included_by_either": 0,
+  "pabak": 0.914
+ },
+ "search_update": {
+  "n": 81,
+  "three_class": {
+   "kappa": -0.022,
+   "kappa_95ci": [
+    -0.057,
+    0.0
+   ],
+   "agreement_pct": 90.1,
+   "n": 81
+  },
+  "advance_vs_exclude": {
+   "kappa": -0.022,
+   "kappa_95ci": [
+    -0.057,
+    0.0
+   ],
+   "agreement_pct": 90.1,
+   "n": 81
+  },
+  "advanced_by_A": 1,
+  "advanced_by_B": 7,
+  "advanced_by_both": 0,
+  "advanced_by_either": 8,
+  "included_by_either": 0,
+  "pabak": 0.802
+ },
+ "disagreements": 14,
+ "advanced_by_either_ids": [
+  {
+   "record": "K007",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.3389/fgene.2021.758596",
+   "A": [
+    "uncertain",
+    "2"
+   ],
+   "B": [
+    "exclude",
+    "E2"
+   ]
+  },
+  {
+   "record": "K032",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.1002/1878-0261.12633",
+   "A": [
+    "exclude",
+    "E2"
+   ],
+   "B": [
+    "uncertain",
+    "2"
+   ]
+  },
+  {
+   "record": "K038",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.1186/s40478-021-01222-6",
+   "A": [
+    "uncertain",
+    "3"
+   ],
+   "B": [
+    "exclude",
+    "E4"
+   ]
+  },
+  {
+   "record": "K048",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.3389/fmed.2023.1254955",
+   "A": [
+    "exclude",
+    "E2"
+   ],
+   "B": [
+    "uncertain",
+    "2"
+   ]
+  },
+  {
+   "record": "K050",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.3389/fonc.2026.1750334",
+   "A": [
+    "exclude",
+    "E2"
+   ],
+   "B": [
+    "uncertain",
+    "3"
+   ]
+  },
+  {
+   "record": "K055",
+   "origin": "v1 keyword exclusion",
+   "doi": "10.1016/j.medj.2023.06.002",
+   "A": [
+    "exclude",
+    "E1"
+   ],
+   "B": [
+    "uncertain",
+    "4"
+   ]
+  },
+  {
+   "record": "N014",
+   "origin": "search update",
+   "doi": "10.3889/oamjms.2021.5891",
+   "A": [
+    "exclude",
+    "E4"
+   ],
+   "B": [
+    "uncertain",
+    "4"
+   ]
+  },
+  {
+   "record": "N037",
+   "origin": "search update",
+   "doi": "10.1155/2023/1904309",
+   "A": [
+    "exclude",
+    "E3"
+   ],
+   "B": [
+    "uncertain",
+    "3"
+   ]
+  },
+  {
+   "record": "N043",
+   "origin": "search update",
+   "doi": "10.1016/j.isci.2025.112881",
+   "A": [
+    "exclude",
+    "E4"
+   ],
+   "B": [
+    "uncertain",
+    "4"
+   ]
+  },
+  {
+   "record": "N051",
+   "origin": "search update",
+   "doi": "10.1158/1538-7445.am2022-5746",
+   "A": [
+    "exclude",
+    "E4"
+   ],
+   "B": [
+    "uncertain",
+    "3"
+   ]
+  },
+  {
+   "record": "N060",
+   "origin": "search update",
+   "doi": "10.1145/3715020.3715057",
+   "A": [
+    "exclude",
+    "E2"
+   ],
+   "B": [
+    "uncertain",
+    "4"
+   ]
+  },
+  {
+   "record": "N063",
+   "origin": "search update",
+   "doi": "10.1093/neuonc/noab196.460",
+   "A": [
+    "exclude",
+    "E2"
+   ],
+   "B": [
+    "uncertain",
+    "2"
+   ]
+  },
+  {
+   "record": "N065",
+   "origin": "search update",
+   "doi": "10.1093/neuonc/noac209.598",
+   "A": [
+    "exclude",
+    "E3"
+   ],
+   "B": [
+    "uncertain",
+    "4"
+   ]
+  },
+  {
+   "record": "N067",
+   "origin": "search update",
+   "doi": "10.1007/s12033-023-01045-x",
+   "A": [
+    "uncertain",
+    "4"
+   ],
+   "B": [
+    "exclude",
+    "E2"
+   ]
+  }
+ ]
+}

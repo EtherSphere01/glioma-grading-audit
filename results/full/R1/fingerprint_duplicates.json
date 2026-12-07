@@ -1,0 +1,14 @@
+{
+ "rule": "same sex, |age diff| <= 1 y, identical 17-gene vector with >= 2 mutations",
+ "pairs_between": {
+  "GLASS-MSK": 131,
+  "GLASS-TCGA": 209,
+  "MSK-TCGA": 290
+ },
+ "pairs_within_cohorts_same_rule": 483,
+ "n_patients_with_ge2_mut": {
+  "GLASS": 148,
+  "MSK": 370,
+  "TCGA": 573
+ }
+}

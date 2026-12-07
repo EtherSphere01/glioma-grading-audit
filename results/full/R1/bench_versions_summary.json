@@ -1,0 +1,56 @@
+{
+ "heart": {
+  "altered/other version": {
+   "n": 32,
+   "share_above": 0.90625
+  },
+  "canonical stated": {
+   "n": 14,
+   "share_above": 0.6428571428571429
+  },
+  "version not stated": {
+   "n": 60,
+   "share_above": 0.5333333333333333
+  },
+  "all": {
+   "n": 106,
+   "share_above": 0.660377358490566
+  }
+ },
+ "pima": {
+  "altered/other version": {
+   "n": 2,
+   "share_above": 0.5
+  },
+  "canonical stated": {
+   "n": 25,
+   "share_above": 0.4
+  },
+  "version not stated": {
+   "n": 98,
+   "share_above": 0.6428571428571429
+  },
+  "all": {
+   "n": 125,
+   "share_above": 0.592
+  }
+ },
+ "wdbc": {
+  "altered/other version": {
+   "n": 19,
+   "share_above": 0.0
+  },
+  "canonical stated": {
+   "n": 77,
+   "share_above": 0.0
+  },
+  "version not stated": {
+   "n": 7,
+   "share_above": 0.0
+  },
+  "all": {
+   "n": 103,
+   "share_above": 0.0
+  }
+ }
+}

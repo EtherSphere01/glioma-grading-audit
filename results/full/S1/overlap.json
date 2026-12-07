@@ -1,0 +1,12 @@
+{
+ "within_cohort_duplicates": {
+  "GLASS": 0,
+  "MSK": 0,
+  "TCGA": 0
+ },
+ "cross_cohort_shared_ids": {
+  "GLASS-MSK": 0,
+  "GLASS-TCGA": 0,
+  "MSK-TCGA": 0
+ }
+}

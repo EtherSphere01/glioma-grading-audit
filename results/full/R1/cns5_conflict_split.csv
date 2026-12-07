@@ -1,0 +1,4 @@
+cohort,type_resolvable,type_conflicts,nomenclature_only,biological_lgg_to_gbm_idhwt,biological_gbm_to_lower,grade_resolvable,grade_upgrades,upgrade_idhwt_molecular,upgrade_idhmut_cdkn2ab,grade_downgrades,biological_type_pct,nomenclature_pct,all_type_pct
+GLASS,263,12,6,4,2,257,4,4,0,2,2.2813688212927756,2.2813688212927756,4.562737642585551
+MSK,569,69,19,50,0,569,54,50,4,0,8.787346221441124,3.3391915641476273,12.126537785588752
+TCGA,820,92,24,68,0,818,83,68,15,0,8.292682926829269,2.926829268292683,11.21951219512195

@@ -1,0 +1,180 @@
+{
+ "bootstrap": 10000,
+ "seed": 20261126,
+ "acc_all": {
+  "n": 10,
+  "sd_reported": 0.05165529854504549,
+  "sd_standardised": 0.008531590958884021,
+  "sd_gap": 0.04709530098689566,
+  "share_standardised": 0.027279116392500368,
+  "share_gap": 0.8312380249953842,
+  "share_2cov": 0.1414828586121154,
+  "share_gap_of_parts": 0.968225309574599,
+  "share_gap_of_parts_ci95": [
+   0.7663200943931218,
+   0.9834856602068988
+  ],
+  "range_standardised": [
+   0.8500584545195323,
+   0.8729312802965496
+  ],
+  "range_reported": [
+   0.74,
+   0.9405
+  ],
+  "pipelines": [
+   "P1_stacking_GB_LR",
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P6_oversampling_ensemble",
+   "P7_XGBoost",
+   "P8_voting_FS_ensemble",
+   "A1_S045_weighted_FS_SVM",
+   "A1_S002_gated_fusion",
+   "A1_S016_VQC"
+  ]
+ },
+ "acc_without_P1_S016": {
+  "n": 8,
+  "sd_reported": 0.014457049133307167,
+  "sd_standardised": 0.007580705634268099,
+  "sd_gap": 0.01660692439878166,
+  "share_standardised": 0.27495394282488195,
+  "share_gap": 1.3195294976466956,
+  "share_2cov": -0.5944834404715778,
+  "share_gap_of_parts": 0.8275592358967598,
+  "share_gap_of_parts_ci95": [
+   0.5639619739637645,
+   0.9394048667869698
+  ],
+  "range_standardised": [
+   0.8531522668947819,
+   0.8729312802965496
+  ],
+  "range_reported": [
+   0.863,
+   0.9012
+  ],
+  "pipelines": [
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P6_oversampling_ensemble",
+   "P7_XGBoost",
+   "P8_voting_FS_ensemble",
+   "A1_S045_weighted_FS_SVM",
+   "A1_S002_gated_fusion"
+  ]
+ },
+ "acc_without_P1": {
+  "n": 9,
+  "sd_reported": 0.04839174051426545,
+  "sd_standardised": 0.008679871961763274,
+  "sd_gap": 0.04427291262589897,
+  "share_standardised": 0.03217245130916746,
+  "share_gap": 0.8370158906214745,
+  "share_2cov": 0.13081165806935816,
+  "share_gap_of_parts": 0.9629856387193299,
+  "share_gap_of_parts_ci95": [
+   0.6844997504052711,
+   0.982926006271958
+  ],
+  "range_standardised": [
+   0.8500584545195323,
+   0.8729312802965496
+  ],
+  "range_reported": [
+   0.74,
+   0.9012
+  ],
+  "pipelines": [
+   "P2_GAM",
+   "P4_LASSO_XGBoost",
+   "P5_LightGBM",
+   "P6_oversampling_ensemble",
+   "P7_XGBoost",
+   "P8_voting_FS_ensemble",
+   "A1_S045_weighted_FS_SVM",
+   "A1_S002_gated_fusion",
+   "A1_S016_VQC"
+  ]
+ },
+ "auc_all": {
+  "n": 8,
+  "sd_reported": 0.014783557468639635,
+  "sd_standardised": 0.004142805475999966,
+  "sd_gap": 0.012561299355424946,
+  "share_standardised": 0.07852920041430023,
+  "share_gap": 0.7219568203129,
+  "share_2cov": 0.19951397927279993,
+  "share_gap_of_parts": 0.9018980989287476,
+  "share_gap_of_parts_ci95": [
+   0.579973394455934,
+   0.9545401901596082
+  ],
+  "range_standardised": [
+   0.9082893146804242,
+   0.9202229891022973
+  ],
+  "range_reported": [
+   0.911,
+   0.96
+  ],
+  "pipelines": [
+   "P1_stacking_GB_LR",
+   "P3_RFE_SMOTE_voting",
+   "P4_LASSO_XGBoost",
+   "P6_oversampling_ensemble",
+   "P7_XGBoost",
+   "A1_S045_weighted_FS_SVM",
+   "A1_S002_gated_fusion",
+   "P8_voting_FS_ensemble"
+  ]
+ },
+ "auc_without_P1": {
+  "n": 7,
+  "sd_reported": 0.006294366339755551,
+  "sd_standardised": 0.003559052281097783,
+  "sd_gap": 0.006401061578507131,
+  "share_standardised": 0.31971624510977587,
+  "share_gap": 1.0341891538084647,
+  "share_2cov": -0.35390539891824063,
+  "share_gap_of_parts": 0.7638562890987608,
+  "share_gap_of_parts_ci95": [
+   0.3527028358889619,
+   0.9397605338021104
+  ],
+  "range_standardised": [
+   0.9082893146804242,
+   0.9186741141145209
+  ],
+  "range_reported": [
+   0.911,
+   0.93
+  ],
+  "pipelines": [
+   "P3_RFE_SMOTE_voting",
+   "P4_LASSO_XGBoost",
+   "P6_oversampling_ensemble",
+   "P7_XGBoost",
+   "A1_S045_weighted_FS_SVM",
+   "A1_S002_gated_fusion",
+   "P8_voting_FS_ensemble"
+  ]
+ },
+ "context": {
+  "n_published_acc": 24,
+  "sd_published_acc": 0.05205103247663833,
+  "range_published_acc": [
+   0.74,
+   0.9943
+  ],
+  "sd_auc_37_models_tcga": 0.012298952687033729,
+  "sd_auc_12_pipelines_tcga": 0.007312928190234491,
+  "range_auc_12_pipelines_tcga": [
+   0.8945726964352917,
+   0.9231980678516714
+  ]
+ }
+}

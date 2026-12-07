@@ -1,0 +1,117 @@
+{
+ "n_configurations": 256,
+ "sklearn": "1.9.1",
+ "acc_min": 0.8273809523809523,
+ "acc_median": 0.8690476190476191,
+ "acc_max": 0.9107142857142857,
+ "share_ge_reported": 0.0,
+ "n_ge_reported": 0,
+ "reported": 0.9405,
+ "documented_reading": [
+  0.8690476190476191
+ ],
+ "by_factor": {
+  "source": {
+   "InfoWithGrade": {
+    "min": 0.8274,
+    "median": 0.875,
+    "max": 0.9107
+   },
+   "Mutations_all": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   }
+  },
+  "dedup": {
+   "false": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   },
+   "true": {
+    "min": 0.8274,
+    "median": 0.875,
+    "max": 0.9107
+   }
+  },
+  "order": {
+   "as distributed": {
+    "min": 0.8452,
+    "median": 0.869,
+    "max": 0.875
+   },
+   "reversed": {
+    "min": 0.8512,
+    "median": 0.8631,
+    "max": 0.9048
+   },
+   "shuffle 0": {
+    "min": 0.8512,
+    "median": 0.8899,
+    "max": 0.9107
+   },
+   "shuffle 1": {
+    "min": 0.8452,
+    "median": 0.875,
+    "max": 0.9048
+   },
+   "shuffle 2": {
+    "min": 0.8274,
+    "median": 0.872,
+    "max": 0.8869
+   },
+   "shuffle 3": {
+    "min": 0.8274,
+    "median": 0.8631,
+    "max": 0.8929
+   },
+   "shuffle 4": {
+    "min": 0.8393,
+    "median": 0.881,
+    "max": 0.9107
+   },
+   "sorted by label": {
+    "min": 0.8452,
+    "median": 0.869,
+    "max": 0.875
+   }
+  },
+  "stratify": {
+   "false": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   },
+   "true": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9048
+   }
+  },
+  "coding": {
+   "GBM=0": {
+    "min": 0.8274,
+    "median": 0.875,
+    "max": 0.9107
+   },
+   "GBM=1": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   }
+  },
+  "test_size": {
+   "0.2": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   },
+   "168.0": {
+    "min": 0.8274,
+    "median": 0.869,
+    "max": 0.9107
+   }
+  }
+ }
+}

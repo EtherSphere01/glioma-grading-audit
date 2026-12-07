@@ -1,0 +1,15 @@
+\begin{tabular}{lrllllrrrrrl}
+\toprule
+id & year & venue & task & method & key\_result & external\_testing & nested\_cv\_or\_bootstrap & seeds\_ge3 & calibration & xai\_quantitative & read\_level \\
+\midrule
+L01 & 2026 & Computer Methods and Programs in Biomedicine Update & LGG vs GBM & 14 ML + stacking/voting (GB+LR) + SHAP/LIME & Acc 94.05, AUC 0.96 (single 80/20, n\_test=168) & 0 & 0 & 0 & 0 & 0 & full \\
+L02 & 2024 & Informatics and Health & LGG vs GBM & LightGBM + SHAP & Acc 89.88 & 0 & 0 & 0 & 0 & 0 & abstract \\
+L03 & 2025 & PLoS ONE & LGG vs GBM & RFE-RF/ENR selection + SMOTE + 34 voting/stacking ensembles + SHAP & AUC 0.928 TCGA -> 0.794 CGGA & 1 & 0 & 0 & 0 & 0 & abstract \\
+L04 & 2026 & Journal of Genetic Engineering and Biotechnology & LGG vs GBM & Bayesian-optimised GAM + PFI/SHAP/PDP & Acc 0.901, F1 0.898 (held-out) & 0 & 0 & 0 & 0 & 0 & abstract \\
+L05 & 2024 & Scientific Reports & LGG vs GBM & data-centric: standardisation + oversampling; 4 ML + 2 ensembles; significance test & ensembles significantly better than 3/4 single models & 0 & 0 & 0 & 0 & 0 & abstract \\
+L06 & 2024 & IEEE Access & LGG vs GBM & 9 ML + ANN/CNN + SHAP/Eli5/LIME/QLattice & XGBoost Acc 88, AUC 92 & 0 & 0 & 0 & 0 & 0 & abstract \\
+L07 & 2022 & International Journal of Molecular Sciences & LGG vs GBM & hierarchical voting feature selection + soft voting & Acc 87.6 TCGA, 79.7 CGGA & 1 & 0 & 0 & 0 & 0 & abstract \\
+L08 & 2025 & BioMedInformatics & LGG vs GBM & Boruta+LASSO+SHAP selection; RF/SVM/XGB/LR; calibration + DCA & XGB AUC 0.93; Brier 0.103-0.124 & 0 & 0 & 0 & 1 & 0 & abstract \\
+L09 & 2024 & Journal of Mathematics and Informatics & LGG vs GBM & 19 ML + Optuna & Optuna-LR best & 0 & 0 & 0 & 0 & 0 & abstract \\
+\bottomrule
+\end{tabular}

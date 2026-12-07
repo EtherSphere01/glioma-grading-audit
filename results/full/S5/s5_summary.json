@@ -1,0 +1,467 @@
+{
+ "stability_TCGA_kernel_shap_IDH-wt": {
+  "n_models": 14,
+  "kendall_median": 0.6787330316742081,
+  "kendall_min": 0.4381603429135653,
+  "kendall_median_excl": 0.6207635834497364,
+  "kendall_min_excl": 0.39887312472274367,
+  "share_positive": {
+   "TP53": 1.0,
+   "ATRX": 0.42857142857142855,
+   "PTEN": 1.0,
+   "EGFR": 0.35714285714285715,
+   "CIC": 0.07142857142857142,
+   "MUC16": 1.0,
+   "PIK3CA": 0.5,
+   "NF1": 0.0,
+   "PIK3R1": 1.0,
+   "FUBP1": 0.07142857142857142,
+   "RB1": 0.7857142857142857,
+   "NOTCH1": 0.0,
+   "BCOR": 0.42857142857142855,
+   "CSMD3": 0.8571428571428571,
+   "SMARCA4": 0.0,
+   "GRIN2A": 1.0,
+   "IDH2": 0.0,
+   "FAT4": 0.2857142857142857,
+   "PDGFRA": 1.0
+  },
+  "sign_unstable_genes": [
+   "ATRX",
+   "EGFR",
+   "PIK3CA",
+   "RB1",
+   "BCOR",
+   "FAT4"
+  ]
+ },
+ "stability_TCGA_kernel_shap_all": {
+  "n_models": 14,
+  "kendall_median": 0.7056277056277056,
+  "kendall_min": 0.4632034632034632,
+  "kendall_median_excl": 0.6374269005847952,
+  "kendall_min_excl": 0.34502923976608185,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 1.0,
+   "ATRX": 0.42857142857142855,
+   "PTEN": 1.0,
+   "EGFR": 0.35714285714285715,
+   "CIC": 0.21428571428571427,
+   "MUC16": 1.0,
+   "PIK3CA": 0.5,
+   "NF1": 0.0,
+   "PIK3R1": 1.0,
+   "FUBP1": 0.35714285714285715,
+   "RB1": 0.7857142857142857,
+   "NOTCH1": 0.0,
+   "BCOR": 0.5,
+   "CSMD3": 0.8571428571428571,
+   "SMARCA4": 0.0,
+   "GRIN2A": 1.0,
+   "IDH2": 0.0,
+   "FAT4": 0.42857142857142855,
+   "PDGFRA": 1.0
+  },
+  "sign_unstable_genes": [
+   "ATRX",
+   "EGFR",
+   "CIC",
+   "PIK3CA",
+   "FUBP1",
+   "RB1",
+   "BCOR",
+   "FAT4"
+  ]
+ },
+ "stability_TCGA_permutation_all": {
+  "n_models": 14,
+  "kendall_median": 0.49457817010731153,
+  "kendall_min": 0.2727272727272727,
+  "kendall_median_excl": 0.3567251461988304,
+  "kendall_min_excl": 0.029239766081871343,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 1.0,
+   "ATRX": 0.42857142857142855,
+   "PTEN": 1.0,
+   "EGFR": 0.6428571428571429,
+   "CIC": 0.2857142857142857,
+   "MUC16": 1.0,
+   "PIK3CA": 0.6428571428571429,
+   "NF1": 0.0,
+   "PIK3R1": 1.0,
+   "FUBP1": 0.2857142857142857,
+   "RB1": 0.7857142857142857,
+   "NOTCH1": 0.0,
+   "BCOR": 0.42857142857142855,
+   "CSMD3": 0.8571428571428571,
+   "SMARCA4": 0.0,
+   "GRIN2A": 1.0,
+   "IDH2": 0.0,
+   "FAT4": 0.35714285714285715,
+   "PDGFRA": 1.0
+  },
+  "sign_unstable_genes": [
+   "ATRX",
+   "EGFR",
+   "CIC",
+   "PIK3CA",
+   "FUBP1",
+   "RB1",
+   "BCOR",
+   "FAT4"
+  ]
+ },
+ "label_permutation_sanity": {
+  "auc_permuted": 0.4566748513827863,
+  "max_abs_importance": 0.050810933057637606
+ },
+ "stability_MSK_kernel_shap_IDH-wt": {
+  "n_models": 7,
+  "kendall_median": 0.7872368854795619,
+  "kendall_min": 0.7048516300223985,
+  "kendall_median_excl": 0.7423871741592171,
+  "kendall_min_excl": 0.6319494127140443,
+  "share_positive": {
+   "TP53": 1.0,
+   "ATRX": 0.2857142857142857,
+   "PTEN": 1.0,
+   "EGFR": 1.0,
+   "CIC": 0.0,
+   "PIK3CA": 0.8571428571428571,
+   "NF1": 0.7142857142857143,
+   "PIK3R1": 0.0,
+   "RB1": 1.0,
+   "NOTCH1": 0.8571428571428571,
+   "BCOR": 0.8571428571428571,
+   "SMARCA4": 0.0,
+   "GRIN2A": 0.7142857142857143,
+   "PDGFRA": 0.8571428571428571
+  },
+  "sign_unstable_genes": [
+   "ATRX",
+   "NF1",
+   "GRIN2A"
+  ]
+ },
+ "stability_MSK_kernel_shap_all": {
+  "n_models": 7,
+  "kendall_median": 0.7631578947368421,
+  "kendall_min": 0.6401906392481045,
+  "kendall_median_excl": 0.7857142857142857,
+  "kendall_min_excl": 0.6785714285714285,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 1.0,
+   "ATRX": 0.0,
+   "PTEN": 1.0,
+   "EGFR": 1.0,
+   "CIC": 0.0,
+   "PIK3CA": 0.8571428571428571,
+   "NF1": 0.7142857142857143,
+   "PIK3R1": 0.0,
+   "FUBP1": 0.14285714285714285,
+   "RB1": 1.0,
+   "NOTCH1": 0.8571428571428571,
+   "BCOR": 0.7142857142857143,
+   "SMARCA4": 0.14285714285714285,
+   "GRIN2A": 0.8571428571428571,
+   "IDH2": 0.0,
+   "PDGFRA": 1.0
+  },
+  "sign_unstable_genes": [
+   "NF1",
+   "BCOR"
+  ]
+ },
+ "stability_MSK_permutation_all": {
+  "n_models": 7,
+  "kendall_median": 0.4479912236224531,
+  "kendall_min": 0.12919164779799233,
+  "kendall_median_excl": 0.3756590872259075,
+  "kendall_min_excl": 0.047619047619047616,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 0.8571428571428571,
+   "ATRX": 0.0,
+   "PTEN": 1.0,
+   "EGFR": 1.0,
+   "CIC": 0.0,
+   "MUC16": 0.0,
+   "PIK3CA": 0.8571428571428571,
+   "NF1": 0.7142857142857143,
+   "PIK3R1": 0.14285714285714285,
+   "FUBP1": 0.14285714285714285,
+   "RB1": 1.0,
+   "NOTCH1": 0.8571428571428571,
+   "BCOR": 0.5714285714285714,
+   "CSMD3": 0.0,
+   "SMARCA4": 0.0,
+   "GRIN2A": 0.8571428571428571,
+   "IDH2": 0.0,
+   "FAT4": 0.0,
+   "PDGFRA": 0.8571428571428571
+  },
+  "sign_unstable_genes": [
+   "NF1",
+   "BCOR"
+  ]
+ },
+ "stability_GLASS_kernel_shap_IDH-wt": {
+  "n_models": 9,
+  "kendall_median": 0.6484934749568505,
+  "kendall_min": 0.5294117647058824,
+  "kendall_median_excl": 0.5366256390882002,
+  "kendall_min_excl": 0.3878787878787879,
+  "share_positive": {
+   "TP53": 1.0,
+   "ATRX": 0.0,
+   "PTEN": 1.0,
+   "EGFR": 0.1111111111111111,
+   "MUC16": 0.8888888888888888,
+   "PIK3CA": 0.5555555555555556,
+   "NF1": 0.6666666666666666,
+   "PIK3R1": 0.8888888888888888,
+   "RB1": 0.7777777777777778,
+   "NOTCH1": 0.2222222222222222,
+   "BCOR": 0.7777777777777778,
+   "CSMD3": 0.7777777777777778,
+   "SMARCA4": 0.0,
+   "GRIN2A": 0.5555555555555556,
+   "PDGFRA": 0.1111111111111111
+  },
+  "sign_unstable_genes": [
+   "PIK3CA",
+   "NF1",
+   "RB1",
+   "NOTCH1",
+   "BCOR",
+   "CSMD3",
+   "GRIN2A"
+  ]
+ },
+ "stability_GLASS_kernel_shap_all": {
+  "n_models": 9,
+  "kendall_median": 0.6347826086956522,
+  "kendall_min": 0.43231853245164514,
+  "kendall_median_excl": 0.52046783625731,
+  "kendall_min_excl": 0.2580656257951885,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 1.0,
+   "ATRX": 0.0,
+   "PTEN": 1.0,
+   "EGFR": 0.1111111111111111,
+   "CIC": 0.0,
+   "MUC16": 1.0,
+   "PIK3CA": 0.8888888888888888,
+   "NF1": 0.7777777777777778,
+   "PIK3R1": 0.8888888888888888,
+   "FUBP1": 0.0,
+   "RB1": 0.8888888888888888,
+   "NOTCH1": 0.3333333333333333,
+   "BCOR": 0.6666666666666666,
+   "CSMD3": 0.8888888888888888,
+   "SMARCA4": 0.1111111111111111,
+   "GRIN2A": 0.5555555555555556,
+   "FAT4": 0.0,
+   "PDGFRA": 0.1111111111111111
+  },
+  "sign_unstable_genes": [
+   "NF1",
+   "NOTCH1",
+   "BCOR",
+   "GRIN2A"
+  ]
+ },
+ "stability_GLASS_permutation_all": {
+  "n_models": 9,
+  "kendall_median": 0.4376027166731661,
+  "kendall_min": 0.02229112850301411,
+  "kendall_median_excl": 0.32304710946324827,
+  "kendall_min_excl": -0.2616823374383936,
+  "share_positive": {
+   "IDH1": 0.0,
+   "TP53": 1.0,
+   "ATRX": 0.0,
+   "PTEN": 1.0,
+   "EGFR": 0.0,
+   "CIC": 0.0,
+   "MUC16": 0.7777777777777778,
+   "PIK3CA": 0.7777777777777778,
+   "NF1": 0.7777777777777778,
+   "PIK3R1": 0.7777777777777778,
+   "FUBP1": 0.0,
+   "RB1": 0.7777777777777778,
+   "NOTCH1": 0.3333333333333333,
+   "BCOR": 0.5555555555555556,
+   "CSMD3": 0.7777777777777778,
+   "SMARCA4": 0.0,
+   "GRIN2A": 0.7777777777777778,
+   "IDH2": 0.0,
+   "FAT4": 0.0,
+   "PDGFRA": 0.1111111111111111
+  },
+  "sign_unstable_genes": [
+   "MUC16",
+   "PIK3CA",
+   "NF1",
+   "PIK3R1",
+   "RB1",
+   "NOTCH1",
+   "BCOR",
+   "CSMD3",
+   "GRIN2A"
+  ]
+ },
+ "site_confounding": {
+  "n_sites": 43,
+  "sites_with_both_classes": 0,
+  "patients_in_mixed_sites": 0,
+  "site_label_auc_insample": 1.0,
+  "auc_random_patient_cv": 0.9133668564495053,
+  "auc_leave_site_out": 0.8997514933731566,
+  "idh_wt_gene_rates_by_label": {
+   "TP53": {
+    "GBM": 0.27217125382262997,
+    "LGG": 0.18823529411764706
+   },
+   "ATRX": {
+    "GBM": 0.04281345565749235,
+    "LGG": 0.11764705882352941
+   },
+   "PTEN": {
+    "GBM": 0.3486238532110092,
+    "LGG": 0.23529411764705882
+   },
+   "EGFR": {
+    "GBM": 0.23853211009174313,
+    "LGG": 0.35294117647058826
+   },
+   "CIC": {
+    "GBM": 0.0061162079510703364,
+    "LGG": 0.011764705882352941
+   },
+   "MUC16": {
+    "GBM": 0.1712538226299694,
+    "LGG": 0.07058823529411765
+   },
+   "PIK3CA": {
+    "GBM": 0.09480122324159021,
+    "LGG": 0.10588235294117647
+   },
+   "NF1": {
+    "GBM": 0.11314984709480122,
+    "LGG": 0.23529411764705882
+   },
+   "PIK3R1": {
+    "GBM": 0.08868501529051988,
+    "LGG": 0.047058823529411764
+   },
+   "FUBP1": {
+    "GBM": 0.0030581039755351682,
+    "LGG": 0.011764705882352941
+   },
+   "RB1": {
+    "GBM": 0.10091743119266056,
+    "LGG": 0.058823529411764705
+   },
+   "NOTCH1": {
+    "GBM": 0.0,
+    "LGG": 0.03529411764705882
+   },
+   "BCOR": {
+    "GBM": 0.03058103975535168,
+    "LGG": 0.03529411764705882
+   },
+   "CSMD3": {
+    "GBM": 0.04281345565749235,
+    "LGG": 0.023529411764705882
+   },
+   "SMARCA4": {
+    "GBM": 0.009174311926605505,
+    "LGG": 0.03529411764705882
+   },
+   "GRIN2A": {
+    "GBM": 0.05504587155963303,
+    "LGG": 0.023529411764705882
+   },
+   "FAT4": {
+    "GBM": 0.03058103975535168,
+    "LGG": 0.03529411764705882
+   },
+   "PDGFRA": {
+    "GBM": 0.04281345565749235,
+    "LGG": 0.047058823529411764
+   }
+  },
+  "note": "site and label are inseparable in TCGA; differences are shortcut potential, not evidence of a causal batch effect"
+ },
+ "split_lottery": {
+  "P1_stacking_GB_LR": {
+   "n": 1000,
+   "mean": 0.870529761904762,
+   "sd": 0.023017326086452097,
+   "p2_5": 0.8272321428571429,
+   "p97_5": 0.9107142857142857,
+   "max": 0.9523809523809523,
+   "reported": 0.9405,
+   "reported_percentile": 99.8,
+   "share_ge_reported": 0.002,
+   "approximate_reimplementation": false
+  },
+  "P2_GAM": {
+   "n": 1000,
+   "mean": 0.8677261904761905,
+   "sd": 0.023373019578515893,
+   "p2_5": 0.8214285714285714,
+   "p97_5": 0.9166666666666666,
+   "max": 0.9404761904761905,
+   "reported": 0.9012,
+   "reported_percentile": 92.30000000000001,
+   "share_ge_reported": 0.077,
+   "approximate_reimplementation": true,
+   "spec": "fulltext"
+  },
+  "P4_LASSO_XGBoost": {
+   "n": 1000,
+   "mean": 0.8601785714285715,
+   "sd": 0.023985879609364356,
+   "p2_5": 0.8095238095238095,
+   "p97_5": 0.9047619047619048,
+   "max": 0.9523809523809523,
+   "reported": 0.863,
+   "reported_percentile": 48.5,
+   "share_ge_reported": 0.515,
+   "approximate_reimplementation": true,
+   "spec": "fulltext"
+  },
+  "P5_LightGBM": {
+   "n": 1000,
+   "mean": 0.8582202380952381,
+   "sd": 0.02454679848866414,
+   "p2_5": 0.8095238095238095,
+   "p97_5": 0.9047619047619048,
+   "max": 0.9345238095238095,
+   "reported": 0.8988,
+   "reported_percentile": 93.60000000000001,
+   "share_ge_reported": 0.064,
+   "approximate_reimplementation": false,
+   "spec": "fulltext"
+  },
+  "P7_XGBoost": {
+   "n": 1000,
+   "mean": 0.8464761904761905,
+   "sd": 0.024440113768101252,
+   "p2_5": 0.7976190476190477,
+   "p97_5": 0.8928571428571429,
+   "max": 0.9285714285714286,
+   "reported": 0.88,
+   "reported_percentile": 89.9,
+   "share_ge_reported": 0.101,
+   "approximate_reimplementation": false,
+   "spec": "fulltext"
+  }
+ }
+}

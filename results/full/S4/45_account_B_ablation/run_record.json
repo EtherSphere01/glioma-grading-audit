@@ -1,0 +1,37 @@
+{
+ "args": {
+  "results": "/kaggle/working/results",
+  "smoke": false,
+  "cohorts": "TCGA",
+  "models": "ablation",
+  "device": "any"
+ },
+ "commit": "2e99d4a",
+ "env": {
+  "python": "3.13.18",
+  "machine": "x86_64",
+  "system": "Linux",
+  "numpy": "2.5.4",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.9.1",
+  "shap": "0.54.1",
+  "imblearn": "0.14.2",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "catboost": "1.2.10",
+  "interpret": "0.7.8",
+  "tabpfn": "9.2.0",
+  "torch": "2.11.0+cpu",
+  "cuda": false
+ },
+ "configs": {
+  "datasets.json": "7ee81bb65ad809acc786f9d8bbcde771ebf7032e9c23face4a300fbaaf098a1d",
+  "discarded_commits.json": "d8f54c6cdf3ff86613685adfac471168edd2d3ddad3d23224992556264f8664a",
+  "expected_counts.json": "ed69260e197587cf1e6189742e798125897a88e61a2c88ddcb16358e6c443c08",
+  "experiment.json": "c0180aa76e975da8b399138956b773463bfb161fbe48239cc0769e69618bd55d",
+  "prereg_hashes.json": "dab8c6ef8d9b5f2db4d5ed2dbc0dd9517aa138c311fd3a49fffe880d78f64759",
+  "published_claims.json": "86196f5ddfd2604f647f1fda593f38a3ab4c832c06b8def74a56a1b5a03cc581"
+ },
+ "complete": true
+}

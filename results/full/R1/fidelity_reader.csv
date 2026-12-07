@@ -1,0 +1,26 @@
+pipeline,grade_v1,grade_r1,item,paper_states (source),standardised re-implementation (ours),difference,grade_show
+P1,R2,R2,split,"stratified 80/20, seed 42 (Methods)",documented split executed exactly (H1); standardised: frozen 5x5 nested CV,none for H1,R2
+P1,R2,R2,model,"stacking: GB + LR base models, LR meta-learner (Methods)","GB (lr 0.01, depth 3, 200 trees) + LR (C 10, liblinear, scaled); LR meta on 5-fold out-of-fold probabilities",settings reconstructed; 13 plausible variants all give 0.869 on the seed-42 split,
+P1,R2,R2,tuning,stated values (Methods),"pre-specified grid over GB learning rate, trees, meta C (12 configs); post hoc: 200-config random search (budget sensitivity)",none,
+P2,R3,R2,model,boosted GAM with pairwise interactions (MATLAB fitcgam; Methods),EBM with interactions (interpret; boosted shallow-tree shape functions + pairwise terms); post hoc also spline GAM (pyGAM),EBM is the same model class as fitcgam (boosted-tree shape functions); exact MATLAB Bayesian-optimisation path not reproducible (paper says so),R3/R2
+P2,R3,R2,selection,mRMR on all data; removed BCOR only (Section 3.1),BCOR dropped (as documented); no other selection,selection-before-split in the paper (one feature; negligible),
+P2,R3,R2,split,80/20 hold-out; 10-fold CV tuning on training; own CV accuracy 0.871 (Results),frozen 5x5 nested CV; lottery for H1,none,
+P3,R1,R1,selection,"RFE(RF) ∩ RFE(elastic net), 11 features; authors' code fits both on all 839 patients before the split (S1 File, cells 13-15)","same intersection rule refitted inside each training fold (14 kept, as in the code)",paper: selection before the split (leakage); ours: inside folds,R1
+P3,R1,R1,split,"train_test_split(test 0.2, random_state 42), not stratified (S1 File)",frozen 5x5 nested CV,"not testable under H1 (non-stratified, outcome coding differs)",
+P3,R1,R1,model,SMOTE (training only) + soft voting KNN + XGBoost + RF; best of 43 models chosen on the test set (Results),SMOTE inside folds + soft voting KNN + XGBoost + RF,we do not select among 43 models on the test set,
+P4,R3,R2,selection,Boruta ∩ LASSO (5-fold CV) ∩ XGBoost-SHAP (mean |SHAP| > 0.02) on training data (Methods),pre-specified: L1-logistic selector (approximation); post hoc: exact Boruta ∩ LASSO-CV ∩ SHAP inside each training fold (BorutaPy),pre-specified approximation replaced post hoc,R3/R2
+P4,R3,R2,model,"XGBoost (AUC 0.93), LR (accuracy 0.881) on stratified 80/20 (Results)",XGBoost; reported XGBoost accuracy 0.863 used for H1,none,
+P4,R3,R2,tuning,"randomised search, 5-fold CV (Methods)",pre-specified grid (18 configs); post hoc 200-config random search,none,
+P5,R2,R2,model,"LightGBM n_estimators 450, max_depth 5, learning_rate 0.028, subsample 0.46, colsample_bytree 0.26 (Results)",exact settings for H1 lottery; standardised: grid / post hoc random search,none,R2
+P5,R2,R2,split,"80/20, random_state 42, stratification not stated (Methods)",lottery of stratified 80/20 splits,stratification assumed,
+P6,R2,R2,model,z-score age; SMOTE on training; RF (best) and CatBoost; 10-fold CV (Methods),SMOTE inside folds + RF,paper tuned on an 80/20 hold-out of the same data that is then cross-validated (mild optimism),R2
+P7,R2,R2,selection,"8 features chosen on all data by correlation, MI and PCA (Methods)","the 8 documented features (IDH1, age, PIK3CA, ATRX, PTEN, CIC, EGFR, TP53); scaling inside folds",paper: selection and scaling before the split,R2
+P7,R2,R2,model,"XGBoost, grid search with 5-fold CV, single shuffled 80/20 split (Methods)","XGBoost, inner 4-fold grid / post hoc random search",none,
+P8,R2,R2,selection,"vote over WoE, RFE(LR), RF importance, LASSO (min votes 1), inside 10-fold CV (Methods)",same four-method vote inside training folds,none,R2
+P8,R2,R2,model,"soft voting SVM + RF + AdaBoost, library defaults; best of 16 combinations by CV accuracy (Results)",SVM + RF + AdaBoost defaults,we do not select among 16 combinations,
+S045,R2,R2,selection,rank-weighted LASSO + mRMR inside 5-fold CV; minimum-weight threshold by CV accuracy (Methods),as stated; mRMR = MID criterion; LassoCV(10),mRMR implementation not stated,R2
+S045,R2,R2,model,SVM (settings not stated),"SVC defaults (RBF, C 1)",settings not stated,
+S080,R2,R2,model,"logistic regression, random search; z-score age (Methods)","L2 LR, C grid by inner CV",search space not stated,R2
+S002,R2,R2,model,"gated two-stream MLP; MI top-10 genes; Adam, early stopping, temperature scaling (Methods)","as stated; hidden widths 32/64, dropout 0.3, batch 32 (not stated)",unstated widths and dropout,R2
+S016,R2,R2,selection,"19-method ensemble, top-5 features (IDH1, age, PTEN, EGFR, ATRX) chosen on all data (Methods)",same 19 methods inside training folds,paper: selection on all data,R2
+S016,R2,R2,model,"5-qubit VQC (Qiskit), AQGD, ~60 epochs; circuit layout in Supplementary Figs. 1-3 (not obtained)",Qiskit defaults of the named components; exact statevector simulation; 100 iterations,circuit repetitions/entanglement not available,

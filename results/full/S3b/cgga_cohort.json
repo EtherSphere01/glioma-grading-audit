@@ -1,0 +1,11 @@
+{
+ "all": 195,
+ "primary": 129,
+ "primary_gbm": 54,
+ "recurrent": 66,
+ "source": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0314831.s002/s003",
+ "checksums": {
+  "cgga_coded.csv": "018ce3ac36652446d05db90587d63232c4935187f974b0beec2bc96881e7008e",
+  "cgga_uncoded.xlsx": "6e74a31aaeebf840666c02a9483010c7c2c0cde8de610ac588d5c66500b62463"
+ }
+}

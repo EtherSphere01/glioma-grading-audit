@@ -1,0 +1,11 @@
+{
+ "TCGA|TabPFNv2": "complete",
+ "TCGA|FT_Transformer": "complete",
+ "TCGA|NAIM": "skipped: not run: authors' code must be vendored (authorisation pending)",
+ "MSK|TabPFNv2": "complete",
+ "MSK|FT_Transformer": "complete",
+ "MSK|NAIM": "skipped: not run: authors' code must be vendored (authorisation pending)",
+ "GLASS|TabPFNv2": "complete",
+ "GLASS|FT_Transformer": "complete",
+ "GLASS|NAIM": "skipped: not run: authors' code must be vendored (authorisation pending)"
+}

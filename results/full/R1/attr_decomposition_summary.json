@@ -1,0 +1,187 @@
+{
+ "near_equal_on_cv": {
+  "GLASS": {
+   "families": [
+    "ExtraTrees",
+    "LR",
+    "RF",
+    "RS_stacking_GB_LR"
+   ],
+   "cv_auc": {
+    "ExtraTrees": 0.9589,
+    "GB": 0.9485,
+    "HistGB": 0.9499,
+    "LR": 0.9668,
+    "RF": 0.9607,
+    "RS_stacking_GB_LR": 0.9677
+   }
+  },
+  "MSK": {
+   "families": [
+    "ExtraTrees",
+    "LR",
+    "RF"
+   ],
+   "cv_auc": {
+    "ExtraTrees": 0.8696,
+    "GB": 0.8529,
+    "HistGB": 0.8536,
+    "LR": 0.8665,
+    "RF": 0.866,
+    "RS_stacking_GB_LR": 0.8541
+   }
+  },
+  "TCGA": {
+   "families": [
+    "ExtraTrees",
+    "GB",
+    "HistGB",
+    "LR",
+    "RF",
+    "RS_stacking_GB_LR"
+   ],
+   "cv_auc": {
+    "ExtraTrees": 0.9204,
+    "GB": 0.915,
+    "HistGB": 0.9127,
+    "LR": 0.9172,
+    "RF": 0.9185,
+    "RS_stacking_GB_LR": 0.9208
+   }
+  }
+ },
+ "GLASS_shap": {
+  "n_genes": 9,
+  "n_non_idh": 8,
+  "n_unstable20_nearequal_cv": 2,
+  "unstable_genes": [
+   "EGFR",
+   "NF1"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.6269253013515159,
+   "family": 0.03423244145460449,
+   "split_x_family": 0.20507735872667995,
+   "seed": 0.1337648984671997
+  },
+  "n_unstable_family_dominant": 0,
+  "n_unstable_split_dominant": 2,
+  "mean_disagree_across_splits": 0.10416666666666666,
+  "mean_disagree_families_same_split": 0.01875,
+  "mean_disagree_seeds": 0.030208333333333334
+ },
+ "GLASS_tog": {
+  "n_genes": 9,
+  "n_non_idh": 8,
+  "n_unstable20_nearequal_cv": 1,
+  "unstable_genes": [
+   "EGFR"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.7674418604651163,
+   "family": 0.026162790697674417,
+   "split_x_family": 0.128875968992248,
+   "seed": 0.07751937984496123
+  },
+  "n_unstable_family_dominant": 0,
+  "n_unstable_split_dominant": 1,
+  "mean_disagree_across_splits": 0.08333333333333333,
+  "mean_disagree_families_same_split": 0.043750000000000004,
+  "mean_disagree_seeds": 0.005208333333333333
+ },
+ "MSK_shap": {
+  "n_genes": 15,
+  "n_non_idh": 14,
+  "n_unstable20_nearequal_cv": 7,
+  "unstable_genes": [
+   "PIK3CA",
+   "NF1",
+   "PIK3R1",
+   "NOTCH1",
+   "BCOR",
+   "SMARCA4",
+   "PDGFRA"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.3234019173289883,
+   "family": 0.13017645517573984,
+   "split_x_family": 0.37738352890607235,
+   "seed": 0.16903809858919952
+  },
+  "n_unstable_family_dominant": 3,
+  "n_unstable_split_dominant": 4,
+  "mean_disagree_across_splits": 0.13333333333333333,
+  "mean_disagree_families_same_split": 0.09523809523809523,
+  "mean_disagree_seeds": 0.030357142857142857
+ },
+ "MSK_tog": {
+  "n_genes": 15,
+  "n_non_idh": 14,
+  "n_unstable20_nearequal_cv": 4,
+  "unstable_genes": [
+   "PIK3CA",
+   "PIK3R1",
+   "NOTCH1",
+   "BCOR"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.3393041311832826,
+   "family": 0.17252078124581574,
+   "split_x_family": 0.3923316262091322,
+   "seed": 0.0958434613617695
+  },
+  "n_unstable_family_dominant": 2,
+  "n_unstable_split_dominant": 2,
+  "mean_disagree_across_splits": 0.1261904761904762,
+  "mean_disagree_families_same_split": 0.07619047619047621,
+  "mean_disagree_seeds": 0.014285714285714285
+ },
+ "TCGA_shap": {
+  "n_genes": 20,
+  "n_non_idh": 18,
+  "n_unstable20_nearequal_cv": 7,
+  "unstable_genes": [
+   "ATRX",
+   "EGFR",
+   "PIK3CA",
+   "FUBP1",
+   "BCOR",
+   "FAT4",
+   "PDGFRA"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.2054202023896928,
+   "family": 0.24928449189242094,
+   "split_x_family": 0.42074110191042574,
+   "seed": 0.12455420380746055
+  },
+  "n_unstable_family_dominant": 4,
+  "n_unstable_split_dominant": 3,
+  "mean_disagree_across_splits": 0.10925925925925925,
+  "mean_disagree_families_same_split": 0.12777777777777777,
+  "mean_disagree_seeds": 0.01712962962962963
+ },
+ "TCGA_tog": {
+  "n_genes": 20,
+  "n_non_idh": 18,
+  "n_unstable20_nearequal_cv": 5,
+  "unstable_genes": [
+   "EGFR",
+   "PIK3CA",
+   "FUBP1",
+   "BCOR",
+   "FAT4"
+  ],
+  "mean_shares_unstable_genes": {
+   "split": 0.39207249561271684,
+   "family": 0.2692140581597092,
+   "split_x_family": 0.2911353218371493,
+   "seed": 0.04757812439042465
+  },
+  "n_unstable_family_dominant": 2,
+  "n_unstable_split_dominant": 3,
+  "mean_disagree_across_splits": 0.09629629629629628,
+  "mean_disagree_families_same_split": 0.1074074074074074,
+  "mean_disagree_seeds": 0.0032407407407407406
+ }
+}

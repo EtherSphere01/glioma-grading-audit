@@ -1,0 +1,4 @@
+cohort,included,GBM,LGG,with_survival,type_discordant,grade_discordant,unresolved,out_of_scope,needs_review,excluded_rows
+TCGA,839,352,487,778,92/820 (11.2%),83/818 (10.1%),16,5,135,23
+MSK,594,378,216,594,69/569 (12.1%),54/569 (9.5%),16,9,176,410
+GLASS,267,174,93,266,12/263 (4.6%),6/257 (2.3%),9,1,26,426

@@ -1,0 +1,18 @@
+study,doi,source,protocol,accuracy,auc,note
+P1,10.1016/j.cmpbup.2026.100265,full text,single split,0.9405,0.96,reference study; seed 42 stratified 80/20
+P2,10.1016/j.jgeb.2026.100669,full text,single split,0.9012,,held-out 20 %
+P2-cv,10.1016/j.jgeb.2026.100669,full text,cross-validation,0.871,,"same paper, its own 10-fold CV error 0.129"
+P3,10.1371/journal.pone.0314831,full text,single split,0.863,0.928,best base-model test accuracy (XGBoost); best ensemble AUC 0.928
+P4,10.3390/biomedinformatics5030034,full text,single split,0.881,0.93,"stratified 80/20; LR accuracy, XGBoost AUC"
+P5,10.1016/j.infoh.2024.12.001,full text,single split,0.8988,,80/20 seed 42
+P6,10.1038/s41598-024-68291-0,full text,cross-validation,0.882,0.923,"10-fold CV, SMOTE"
+P7,10.1109/access.2024.3370238,full text,single split,0.88,0.92,80/20
+P8,10.3390/ijms232214155,full text,cross-validation,0.876,0.92,10-fold CV; data set origin
+L-a,10.1109/access.2026.3701753,abstract,cross-validation,0.864,0.919,5-fold stratified CV
+L-b,10.1117/12.3115083,abstract,single split,0.8613,0.9057,test set
+L-c,10.35335/mandiri.v13i4.389,abstract,single split,0.76,,decision tree test accuracy
+L-d,10.1109/isemantic67418.2025.11292231,abstract,not stated,0.881,0.92,CNN-1D + PSO
+L-e,10.1109/ictacs59847.2023.10390226,abstract,not stated,0.963,,optimised ensemble
+L-f,10.1109/mosicom59118.2023.10458825,abstract,not stated,0.907,,'validation accuracy'
+L-g,10.1109/iri62200.2024.00064,abstract,not stated,0.8808,0.9181,XGBoost
+L-h,10.1038/s41598-025-97067-3,abstract,not stated,0.74,,quantum classifier headline

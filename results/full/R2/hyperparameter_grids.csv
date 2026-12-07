@@ -1,0 +1,120 @@
+group,model,parameter,values,n_configs
+clinical comparator,IDH_rule,(none),fixed settings; no fitting,1
+clinical comparator,LR_age_IDH,C,"0.01, 0.1, 1, 10, 100",5
+standard model,LR,C,"0.01, 0.1, 1, 10",8
+standard model,LR,solver,"liblinear, saga",8
+standard model,SVM,C,"0.1, 1, 10",18
+standard model,SVM,kernel,"linear, rbf, poly",18
+standard model,SVM,gamma,"scale, auto",18
+standard model,DT,criterion,"gini, entropy",24
+standard model,DT,max_depth,"None, 10, 20, 30",24
+standard model,DT,min_samples_split,"2, 5, 10",24
+standard model,RF,n_estimators,"50, 100, 200",27
+standard model,RF,max_depth,"None, 10, 20",27
+standard model,RF,min_samples_split,"2, 5, 10",27
+standard model,GB,n_estimators,"50, 100, 200",27
+standard model,GB,learning_rate,"0.01, 0.1, 0.2",27
+standard model,GB,max_depth,"3, 5, 7",27
+standard model,AdaBoost,n_estimators,"50, 100, 200",9
+standard model,AdaBoost,learning_rate,"0.01, 0.1, 1",9
+standard model,Bagging,n_estimators,"10, 50, 100",9
+standard model,Bagging,max_samples,"0.5, 0.7, 1.0",9
+standard model,ExtraTrees,n_estimators,"50, 100, 200",27
+standard model,ExtraTrees,max_depth,"None, 10, 20",27
+standard model,ExtraTrees,min_samples_split,"2, 5, 10",27
+standard model,KNN,n_neighbors,"3, 5, 7",12
+standard model,KNN,weights,"uniform, distance",12
+standard model,KNN,metric,"euclidean, manhattan",12
+standard model,NB,(none),fixed settings,1
+standard model,Ridge,alpha,"0.1, 1, 10",9
+standard model,Ridge,solver,"auto, sparse_cg, saga",9
+standard model,LDA,solver,"svd, lsqr",2
+standard model,QDA,reg_param,"0.01, 0.1, 0.5",3
+standard model,MLP,hidden_layer_sizes,"(50), (100), (50,50)",12
+standard model,MLP,activation,"relu, tanh",12
+standard model,MLP,learning_rate_init,"0.001, 0.01",12
+standard model,XGBoost,max_depth,"2, 3, 5",12
+standard model,XGBoost,learning_rate,"0.03, 0.1",12
+standard model,XGBoost,n_estimators,"200, 400",12
+standard model,LightGBM,num_leaves,"7, 15, 31",12
+standard model,LightGBM,learning_rate,"0.03, 0.1",12
+standard model,LightGBM,n_estimators,"200, 400",12
+standard model,CatBoost,depth,"3, 4, 6",6
+standard model,CatBoost,learning_rate,"0.03, 0.1",6
+standard model,HistGB,max_leaf_nodes,"7, 15, 31",6
+standard model,HistGB,learning_rate,"0.03, 0.1",6
+standard model,EBM,(none),fixed settings; GAM family (cf. P2 GAM),1
+standard model,TabPFNv2,(none),fixed settings; no tuning by design,1
+standard model,FT_Transformer,lr,"0.0001, 0.0003, 0.001",6
+standard model,FT_Transformer,weight_decay,"1e-05, 0.0001",6
+standard model,RS_stacking_GB_LR,(none),fixed settings; reference study; see reference.py,1
+standard model,RS_voting_GB_LR,(none),fixed settings,1
+audited pipeline,P1_stacking_GB_LR,gb.learning_rate,"0.01, 0.1",12
+audited pipeline,P1_stacking_GB_LR,gb.n_estimators,"100, 200",12
+audited pipeline,P1_stacking_GB_LR,final_estimator.C,"0.1, 1, 10",12
+audited pipeline,P2_GAM,interactions,"0, 10",4
+audited pipeline,P2_GAM,learning_rate,"0.01, 0.03",4
+audited pipeline,P3_RFE_SMOTE_voting,rfe.n_features,"11, 14, 17",6
+audited pipeline,P3_RFE_SMOTE_voting,rf.n_estimators,"200, 400",6
+audited pipeline,P4_LASSO_XGBoost,lasso.estimator.C,"0.1, 0.5, 1.0",18
+audited pipeline,P4_LASSO_XGBoost,max_depth,"2, 3, 5",18
+audited pipeline,P4_LASSO_XGBoost,learning_rate,"0.03, 0.1",18
+audited pipeline,P5_LightGBM,max_depth,"2, 3, 5",6
+audited pipeline,P5_LightGBM,learning_rate,"0.03, 0.1",6
+audited pipeline,P6_oversampling_ensemble,n_estimators,"100, 300",4
+audited pipeline,P6_oversampling_ensemble,max_depth,"None, 10",4
+audited pipeline,P7_XGBoost,max_depth,"2, 3, 5",6
+audited pipeline,P7_XGBoost,learning_rate,"0.03, 0.1",6
+audited pipeline,P8_voting_FS_ensemble,vote_select.min_votes,"1, 2, 3",3
+audited pipeline,A1_S045_weighted_FS_SVM,(none),fixed published settings,1
+audited pipeline,A1_S080_LR,C,"0.01, 0.1, 1, 10, 100",5
+audited pipeline,A1_S002_gated_fusion,(none),fixed published settings,1
+audited pipeline,A1_S016_VQC,(none),fixed published settings,1
+tuning-budget check (random search),P1_stacking_GB_LR,gb.learning_rate,"log-uniform [0.005, 0.3]",200
+tuning-budget check (random search),P1_stacking_GB_LR,gb.n_estimators,integers 50--599,200
+tuning-budget check (random search),P1_stacking_GB_LR,gb.max_depth,integers 1--5,200
+tuning-budget check (random search),P1_stacking_GB_LR,gb.subsample,"uniform [0.5, 1]",200
+tuning-budget check (random search),P1_stacking_GB_LR,final_estimator.C,"log-uniform [0.001, 100]",200
+tuning-budget check (random search),P4_LASSO_XGBoost,lasso.estimator.C,"log-uniform [0.01, 10]",200
+tuning-budget check (random search),P4_LASSO_XGBoost,max_depth,integers 1--7,200
+tuning-budget check (random search),P4_LASSO_XGBoost,learning_rate,"log-uniform [0.005, 0.3]",200
+tuning-budget check (random search),P4_LASSO_XGBoost,n_estimators,integers 50--799,200
+tuning-budget check (random search),P4_LASSO_XGBoost,subsample,"uniform [0.5, 1]",200
+tuning-budget check (random search),P4_LASSO_XGBoost,colsample_bytree,"uniform [0.3, 1]",200
+tuning-budget check (random search),P4_LASSO_XGBoost,min_child_weight,"log-uniform [0.5, 20]",200
+tuning-budget check (random search),P5_LightGBM,max_depth,integers 2--9,200
+tuning-budget check (random search),P5_LightGBM,learning_rate,"log-uniform [0.005, 0.3]",200
+tuning-budget check (random search),P5_LightGBM,n_estimators,integers 50--999,200
+tuning-budget check (random search),P5_LightGBM,num_leaves,integers 4--63,200
+tuning-budget check (random search),P5_LightGBM,subsample,"uniform [0.4, 1]",200
+tuning-budget check (random search),P5_LightGBM,colsample_bytree,"uniform [0.2, 1]",200
+tuning-budget check (random search),P5_LightGBM,min_child_samples,integers 5--59,200
+tuning-budget check (random search),P6_oversampling_ensemble,n_estimators,integers 100--799,200
+tuning-budget check (random search),P6_oversampling_ensemble,max_depth,"None, 3, 5, 8, 12, 20",200
+tuning-budget check (random search),P6_oversampling_ensemble,min_samples_leaf,integers 1--19,200
+tuning-budget check (random search),P6_oversampling_ensemble,max_features,"sqrt, log2, 0.3, 0.5, 0.8",200
+tuning-budget check (random search),P7_XGBoost,max_depth,integers 1--7,200
+tuning-budget check (random search),P7_XGBoost,learning_rate,"log-uniform [0.005, 0.3]",200
+tuning-budget check (random search),P7_XGBoost,n_estimators,integers 50--799,200
+tuning-budget check (random search),P7_XGBoost,subsample,"uniform [0.5, 1]",200
+tuning-budget check (random search),P7_XGBoost,colsample_bytree,"uniform [0.3, 1]",200
+tuning-budget check (random search),P7_XGBoost,min_child_weight,"log-uniform [0.5, 20]",200
+tuning-budget check (random search),P8_voting_FS_ensemble,vote_select.min_votes,"1, 2, 3, 4",200
+tuning-budget check (random search),P8_voting_FS_ensemble,svm.C,"log-uniform [0.01, 100]",200
+tuning-budget check (random search),P8_voting_FS_ensemble,svm.gamma,"scale, auto",200
+tuning-budget check (random search),P8_voting_FS_ensemble,rf.n_estimators,integers 50--499,200
+tuning-budget check (random search),P8_voting_FS_ensemble,rf.max_depth,"None, 3, 5, 10",200
+tuning-budget check (random search),P8_voting_FS_ensemble,ada.n_estimators,integers 20--299,200
+tuning-budget check (random search),P8_voting_FS_ensemble,ada.learning_rate,"log-uniform [0.01, 2]",200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,rfe.n_features,integers 6--20,200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,rf.n_estimators,integers 100--599,200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,rf.max_depth,"None, 5, 10",200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,knn.knn.n_neighbors,integers 3--39,200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,xgb.max_depth,integers 1--6,200
+tuning-budget check (random search),P3_RFE_SMOTE_voting,xgb.learning_rate,"log-uniform [0.01, 0.3]",200
+tuning-budget check (random search),A1_S002_gated_fusion,n_genes,integers 5--20,200
+tuning-budget check (random search),A1_S002_gated_fusion,lr,"log-uniform [0.0001, 0.01]",200
+tuning-budget check (random search),A1_S002_gated_fusion,weight_decay,"log-uniform [1e-06, 0.001]",200
+tuning-budget check (random search),A1_S002_gated_fusion,dropout,"uniform [0.1, 0.5]",200
+tuning-budget check (random search),A1_S002_gated_fusion,lam,"log-uniform [0.001, 0.1]",200
+tuning-budget check (random search),A1_S002_gated_fusion,batch,"16, 32, 64",200

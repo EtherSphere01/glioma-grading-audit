@@ -1,0 +1,54 @@
+{
+ "_source": "08_GATE_REPORT.md (counts) + erratum (TCGA resolved denominators 820/818: 7 patients with missing TCGA-2016 IDH status are UNRESOLVED)",
+ "included": {
+  "TCGA": 839,
+  "MSK": 594,
+  "GLASS": 267
+ },
+ "gbm": {
+  "TCGA": 352,
+  "MSK": 378,
+  "GLASS": 174
+ },
+ "source_rows": {
+  "TCGA": 862,
+  "MSK": 1004,
+  "GLASS": 693
+ },
+ "discordance": {
+  "TCGA": {
+   "type_discordant": 92,
+   "grade_discordant": 83,
+   "any_axis_discordant": 107,
+   "type_resolved": 820,
+   "grade_resolved": 818
+  },
+  "MSK": {
+   "type_discordant": 69,
+   "grade_discordant": 54,
+   "any_axis_discordant": 73,
+   "type_resolved": 569,
+   "grade_resolved": 569
+  },
+  "GLASS": {
+   "type_discordant": 12,
+   "grade_discordant": 6,
+   "any_axis_discordant": 12,
+   "type_resolved": 263,
+   "grade_resolved": 257
+  }
+ },
+ "rs_reconstruction": {
+  "seed42_acc": 0.869,
+  "seed42_correct": 146,
+  "n_test": 168,
+  "variants_acc_all": 0.869,
+  "best_of_26": 0.881,
+  "resample25_acc_mean": 0.87,
+  "resample25_acc_sd": 0.022
+ },
+ "external_auc_rs_full_tcga": {
+  "MSK": 0.8514,
+  "GLASS": 0.9557
+ }
+}

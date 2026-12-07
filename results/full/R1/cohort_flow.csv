@@ -1,0 +1,4 @@
+cohort,source_rows,included,adult,cns5_resolvable_type,survival_any,survival_os_gt0,idhwt_hotspot_all,idhwt_features_all,idhwt_hotspot_surv,idhwt_features_surv,idhwt_hotspot_surv_gbm,idhwt_hotspot_surv_lgg,idhwt_hotspot_all_gbm,idhwt_hotspot_all_lgg
+GLASS,693,267,267,,266,266,174,183,173,182,165,8,166,8
+MSK,1004,594,592,,594,594,419,419,419,419,356,63,356,63
+TCGA,862,839,837,,778,772,402,412,389,398,317,72,321,81

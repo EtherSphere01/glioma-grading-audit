@@ -1,0 +1,37 @@
+\begin{tabular}{llrrrrrll}
+\toprule
+model & kind & fit\_s\_median & predict\_ms\_per\_patient & model\_bytes & n & repeats & hardware & python \\
+\midrule
+IDH\_rule & model & 0.000 & 0.000 & 210 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+LR\_age\_IDH & model & 0.005 & 0.003 & 1401 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+LR & model & 0.008 & 0.003 & 2303 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+SVM & model & 0.117 & 0.034 & 76540 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+DT & model & 0.006 & 0.003 & 25521 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+RF & model & 0.276 & 0.045 & 2758237 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+GB & model & 0.224 & 0.005 & 138079 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+AdaBoost & model & 0.120 & 0.017 & 29565 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+Bagging & model & 0.035 & 0.017 & 172654 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+ExtraTrees & model & 0.209 & 0.056 & 5588903 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+KNN & model & 0.006 & 0.010 & 156467 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+NB & model & 0.004 & 0.003 & 1904 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+Ridge & model & 0.007 & 0.003 & 2320 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+LDA & model & 0.009 & 0.004 & 3112 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+QDA & model & 0.025 & 0.005 & 10520 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+MLP & model & 1.862 & 0.005 & 95030 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+XGBoost & model & 0.109 & 0.007 & 330297 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+LightGBM & model & 0.122 & 0.016 & 528047 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+CatBoost & model & 0.269 & 0.005 & 106461 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+HistGB & model & 0.398 & 0.011 & 357993 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+EBM & model & 10.752 & 0.004 & 886100 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+RS\_stacking\_GB\_LR & model & 2.570 & 0.013 & 281147 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+RS\_voting\_GB\_LR & model & 0.458 & 0.008 & 280575 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P1\_stacking\_GB\_LR & pipeline & 2.566 & 0.013 & 281170 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P2\_GAM & pipeline & 5.558 & 0.004 & 264719 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P3\_RFE\_SMOTE\_voting & pipeline & 6.597 & 0.160 & 7843751 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P4\_LASSO\_XGBoost & pipeline & 0.092 & 0.008 & 335430 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P5\_LightGBM & pipeline & 0.147 & 0.017 & 444078 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P6\_oversampling\_ensemble & pipeline & 0.271 & 0.044 & 3033186 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P7\_XGBoost & pipeline & 0.079 & 0.007 & 342660 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+P8\_voting\_FS\_ensemble & pipeline & 1.157 & 0.102 & 2748757 & 839 & 3 & x86\_64 Linux & 3.13.18 \\
+\bottomrule
+\end{tabular}

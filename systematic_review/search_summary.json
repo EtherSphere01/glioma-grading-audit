@@ -1,0 +1,38 @@
+{
+ "identified": {
+  "A_cites_origin": 62,
+  "B_cites_uci": 14,
+  "C_search0": 200,
+  "C_search1": 200,
+  "C_search2": 200,
+  "C_search3": 200,
+  "C_search4": 200,
+  "D_pubmed": 18
+ },
+ "identified_total": 1094,
+ "after_dedup": 891,
+ "excluded_auto": {
+  "review": 119,
+  "imaging / pathology-image input": 129,
+  "no machine-learning classifier": 135,
+  "not grading / LGG vs GBM": 86,
+  "no clinical-mutation features": 30,
+  "not glioma": 166,
+  "expression / omics input, not the mutation table": 36
+ },
+ "to_manual_screening": 190,
+ "pubmed_query": "glioma[tiab] AND (grading[tiab] OR grade[tiab] OR LGG[tiab] OR \"lower-grade\"[tiab] OR \"low-grade\"[tiab]) AND (GBM[tiab] OR glioblastoma[tiab] OR \"high-grade\"[tiab]) AND (\"machine learning\"[tiab] OR \"deep learning\"[tiab] OR classifier*[tiab] OR \"artificial intelligence\"[tiab] OR ensemble[tiab]) AND (mutation*[tiab] OR \"molecular features\"[tiab] OR \"genetic\"[tiab]) AND (TCGA[tiab] OR \"Cancer Genome Atlas\"[tiab] OR UCI[tiab] OR \"clinical and mutation\"[tiab]) AND (\"2019\"[dp] : \"2026\"[dp])",
+ "openalex_searches": [
+  "glioma grading mutation machine learning",
+  "glioma grade clinical mutation features classification",
+  "lower grade glioma glioblastoma mutation machine learning TCGA",
+  "glioma grading explainable artificial intelligence SHAP mutation",
+  "LGG GBM classification clinical molecular features"
+ ],
+ "manual_screening": {
+  "exclude": 160,
+  "include": 27,
+  "uncertain": 3
+ },
+ "screener": "preliminary automated pre-screen, superseded by blinded human screening (see blinded_human_screen_summary.json)"
+}

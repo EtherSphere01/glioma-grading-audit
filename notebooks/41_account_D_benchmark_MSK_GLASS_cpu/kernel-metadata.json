@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_D/gaudit-41-account-d-benchmark-msk-glass-cpu",
+ "title": "gaudit 41_account_D_benchmark_MSK_GLASS_cpu",
+ "code_file": "../41_account_D_benchmark_MSK_GLASS_cpu.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

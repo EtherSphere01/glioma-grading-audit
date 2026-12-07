@@ -1,0 +1,2 @@
+n_sites,sites_with_both_classes,patients_in_mixed_sites,site_label_auc_insample,auc_random_patient_cv,auc_leave_site_out,note
+43,0,0,1.0,0.9133668564495053,0.8997514933731566,"site and label are inseparable in TCGA; differences are shortcut potential, not evidence of a causal batch effect"

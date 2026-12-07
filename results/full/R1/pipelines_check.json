@@ -1,0 +1,7 @@
+{
+ "model": "P7_XGBoost",
+ "n_folds": 25,
+ "max_abs_fold_diff": 0.0,
+ "mean_local": 0.911137614663364,
+ "mean_kaggle": 0.9111376146633642
+}

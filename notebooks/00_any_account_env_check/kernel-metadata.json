@@ -1,0 +1,13 @@
+{
+ "id": "KAGGLE_USER_A/gaudit-00-any-account-env-check",
+ "title": "gaudit 00_any_account_env_check",
+ "code_file": "../00_any_account_env_check.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "competition_sources": []
+}

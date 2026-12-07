@@ -1,0 +1,37 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+pipeline & ablation & n\_folds & delta\_auc\_mean & ci90\_lo & ci90\_hi & folds\_variant\_better & changes\_more\_than\_0\_01 \\
+\midrule
+A1\_S002\_gated\_fusion & lr\_final & 25 & -0.003 & -0.012 & 0.005 & 9 & False \\
+A1\_S002\_gated\_fusion & no\_fs & 25 & 0.008 & 0.000 & 0.016 & 21 & False \\
+A1\_S016\_VQC & lr\_final & 25 & 0.016 & -0.004 & 0.035 & 21 & True \\
+A1\_S045\_weighted\_FS\_SVM & lr\_final & 25 & 0.005 & -0.007 & 0.017 & 19 & False \\
+A1\_S045\_weighted\_FS\_SVM & no\_fs & 25 & 0.003 & -0.006 & 0.013 & 15 & False \\
+P1\_stacking\_GB\_LR & best\_member & 25 & -0.003 & -0.008 & 0.001 & 6 & False \\
+P1\_stacking\_GB\_LR & lr\_final & 25 & -0.003 & -0.007 & 0.001 & 7 & False \\
+P1\_stacking\_GB\_LR & no\_tuning & 25 & 0.001 & -0.003 & 0.004 & 14 & False \\
+P2\_GAM & lr\_final & 25 & -0.005 & -0.011 & 0.002 & 7 & False \\
+P2\_GAM & no\_fs & 25 & -0.001 & -0.004 & 0.003 & 10 & False \\
+P2\_GAM & no\_tuning & 25 & 0.000 & -0.003 & 0.003 & 11 & False \\
+P3\_RFE\_SMOTE\_voting & best\_member & 25 & 0.004 & -0.006 & 0.015 & 15 & False \\
+P3\_RFE\_SMOTE\_voting & lr\_final & 25 & 0.005 & -0.008 & 0.017 & 18 & False \\
+P3\_RFE\_SMOTE\_voting & no\_fs & 25 & 0.005 & -0.004 & 0.014 & 19 & False \\
+P3\_RFE\_SMOTE\_voting & no\_oversampling & 25 & -0.001 & -0.007 & 0.005 & 12 & False \\
+P3\_RFE\_SMOTE\_voting & no\_tuning & 25 & -0.001 & -0.005 & 0.004 & 12 & False \\
+P4\_LASSO\_XGBoost & lr\_final & 25 & -0.001 & -0.007 & 0.006 & 12 & False \\
+P4\_LASSO\_XGBoost & no\_fs & 25 & -0.000 & -0.003 & 0.002 & 6 & False \\
+P4\_LASSO\_XGBoost & no\_tuning & 25 & 0.003 & -0.005 & 0.010 & 16 & False \\
+P5\_LightGBM & lr\_final & 25 & 0.001 & -0.007 & 0.008 & 11 & False \\
+P5\_LightGBM & no\_tuning & 25 & 0.002 & -0.002 & 0.006 & 19 & False \\
+P6\_oversampling\_ensemble & lr\_final & 25 & -0.002 & -0.008 & 0.005 & 11 & False \\
+P6\_oversampling\_ensemble & no\_oversampling & 25 & 0.001 & -0.003 & 0.005 & 17 & False \\
+P6\_oversampling\_ensemble & no\_tuning & 25 & -0.017 & -0.026 & -0.007 & 0 & True \\
+P7\_XGBoost & lr\_final & 25 & -0.000 & -0.010 & 0.009 & 10 & False \\
+P7\_XGBoost & no\_fs & 25 & 0.005 & 0.000 & 0.010 & 20 & False \\
+P7\_XGBoost & no\_tuning & 25 & -0.000 & -0.006 & 0.005 & 11 & False \\
+P8\_voting\_FS\_ensemble & best\_member & 25 & -0.000 & -0.012 & 0.012 & 14 & False \\
+P8\_voting\_FS\_ensemble & lr\_final & 25 & 0.004 & -0.006 & 0.014 & 18 & False \\
+P8\_voting\_FS\_ensemble & no\_fs & 25 & 0.002 & -0.005 & 0.008 & 16 & False \\
+P8\_voting\_FS\_ensemble & no\_tuning & 25 & 0.003 & -0.002 & 0.008 & 10 & False \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,241 @@
+{
+ "project": "glioma-audit-triage",
+ "task": "tabular_binary + triage",
+ "datasets": [
+  "TCGA_UCI",
+  "MSK_2019",
+  "GLASS"
+ ],
+ "models": [
+  "LR",
+  "SVM",
+  "DT",
+  "RF",
+  "GB",
+  "AdaBoost",
+  "Bagging",
+  "ExtraTrees",
+  "KNN",
+  "NB",
+  "Ridge",
+  "LDA",
+  "QDA",
+  "MLP",
+  "XGBoost",
+  "LightGBM",
+  "CatBoost",
+  "EBM",
+  "FT-Transformer",
+  "IDH-only rule",
+  "TabPFNv2",
+  "NAIM",
+  "LR_age_IDH",
+  "RS_stacking_GB_LR",
+  "RS_voting_GB_LR"
+ ],
+ "sota_models": [
+  "P1 stacking GB+LR",
+  "P2 Bayesian-optimised GAM",
+  "P3 RFE/ENR+SMOTE+voting",
+  "P4 Boruta+LASSO+XGBoost",
+  "P5 tuned LightGBM",
+  "P6 oversampling ensembles",
+  "P7 XGBoost",
+  "TabPFN v2 (Hollmann 2025)",
+  "NAIM (Caruso 2026)"
+ ],
+ "pipelines": [
+  "P1_stacking_GB_LR",
+  "P2_GAM",
+  "P3_RFE_SMOTE_voting",
+  "P4_LASSO_XGBoost",
+  "P5_LightGBM",
+  "P6_oversampling_ensemble",
+  "P7_XGBoost",
+  "P8_voting_FS_ensemble"
+ ],
+ "ablations": [
+  "features:IDH_only",
+  "features:age+IDH",
+  "features:all_minus_IDH",
+  "leak:smote_before_split",
+  "leak:select_before_split",
+  "leak:select_model_on_test",
+  "triage:no_calibration",
+  "triage:no_crc_fixed_lambda",
+  "triage:lookahead2",
+  "triage:no_histology",
+  "triage:predictor_gbdt",
+  "triage:predictor_tabpfn",
+  "triage:alpha_0.01",
+  "triage:alpha_0.05"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "protocol": "nested",
+ "outer_folds": 5,
+ "outer_repeats": 5,
+ "inner_folds": 4,
+ "search_budget": 50,
+ "bootstrap_n": 2000,
+ "split_lottery_n": 1000,
+ "equivalence_margin_auc": 0.02,
+ "features": [
+  "AGE",
+  "SEX_M",
+  "IDH1",
+  "TP53",
+  "ATRX",
+  "PTEN",
+  "EGFR",
+  "CIC",
+  "MUC16",
+  "PIK3CA",
+  "NF1",
+  "PIK3R1",
+  "FUBP1",
+  "RB1",
+  "NOTCH1",
+  "BCOR",
+  "CSMD3",
+  "SMARCA4",
+  "GRIN2A",
+  "IDH2",
+  "FAT4",
+  "PDGFRA"
+ ],
+ "subgroup_cols": [
+  "SEX_M",
+  "age_band",
+  "race",
+  "idh_status",
+  "panel"
+ ],
+ "data_fractions": [
+  0.1,
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "robustness": {
+  "fn_rates": [
+   0.05,
+   0.1,
+   0.2
+  ],
+  "fp_rates": [
+   0.01,
+   0.05
+  ],
+  "age_noise_years": [
+   2,
+   5
+  ]
+ },
+ "triage": {
+  "alpha": 0.02,
+  "delta": 0.1,
+  "alpha_grid": [
+   0.01,
+   0.02,
+   0.05
+  ],
+  "lambda_grid": [
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   0.97,
+   0.98,
+   0.99,
+   0.995
+  ],
+  "tests": [
+   "IHC_panel",
+   "IDH_seq",
+   "1p19q",
+   "CDKN2A",
+   "TERTp",
+   "EGFR_amp",
+   "chr7_10",
+   "NGS_panel"
+  ],
+  "free_inputs": [
+   "AGE",
+   "SEX_M",
+   "histology"
+  ],
+  "predictors": [
+   "lr",
+   "gbdt",
+   "tabpfn"
+  ],
+  "cost_profiles": [
+   "H",
+   "L",
+   "sweep"
+  ],
+  "cost_source": "Jagasia 2022 (10.3390/biomedicines10123029) + Kasi 2026 tiers; relative units, to extract in P7",
+  "ihc_error": {
+   "idh1_r132h_coverage": [
+    1.0,
+    0.9,
+    0.8
+   ],
+   "atrx_discordance": [
+    0.0,
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "comparators": [
+   "F1 test-all",
+   "F2 EANO 2023 order (10.1093/neuonc/noad100)",
+   "F3 Reuss-type IHC-first",
+   "F4 Wu 2025 layered (10.1186/s12916-025-04124-9)",
+   "F5 Kasi 2026 three-tier (10.1055/s-0046-1825869)",
+   "L1 best static order",
+   "L2 VoI no risk control",
+   "L3 greedy information gain"
+  ]
+ },
+ "stages": {
+  "S1": "prepare",
+  "S2": "essential baselines + P1 reproduction",
+  "S3": "external protocol (historical label)",
+  "S4": "full benchmark (Kaggle)",
+  "S5": "analyses",
+  "S6": "stats + report"
+ },
+ "essential_models": [
+  "IDH_rule",
+  "LR_age_IDH",
+  "LR",
+  "RS_stacking_GB_LR",
+  "HistGB"
+ ],
+ "near_equal_auc_tolerance": 0.01,
+ "shap": {
+  "background_kmeans": 15,
+  "nsamples": 200,
+  "seeded": true
+ },
+ "rid": {
+  "n_boot": 20,
+  "regularization": 0.01,
+  "rashomon_multiplier": 0.05,
+  "depth": 3,
+  "max_trees": 200,
+  "method": "RID-style (Donnelly et al., NeurIPS 2023) over TreeFARMS Rashomon sets"
+ }
+}

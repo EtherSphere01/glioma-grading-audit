@@ -1,0 +1,31 @@
+id,venue,venue_type,rank_source,rank_year,category,rank,meets_A1_rule,checked_by,note
+S005,International Conference on Electronic Information Engineering and Data Processing (EIEDP),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S007,IEEE International Conference on Quantum Photonics Artificial Intelligence & Networking (QPAIN),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S020,International Seminar on Application for Technology of Information and Communication (iSemantic),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S035,IEEE International Conference on Communication Networks and Satellite (COMNETSAT),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S044,International Conference on Technological Advancements in Computational Sciences (ICTACS),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S046,International Conference on Modeling Simulation & Intelligent Computing (MoSICom),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S081,ICCSA 2026 (Lecture Notes in Computer Science),conference,CORE2023,2023,,C,no,CORE portal (rank list),
+S083,Smart Computing Paradigms (Lecture Notes in Networks and Systems),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S091,International Conference on Electrical Computer & Telecommunication Engineering (ICECTE),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S101,Innovation in Medicine and Healthcare (Smart Innovation Systems and Technologies),conference,CORE2023,2023,,not listed,no,CORE portal (rank list),
+S112,IEEE International Conference on Information Reuse and Integration (IRI),conference,CORE2023,2023,,National: USA,no,CORE portal (rank list),
+S002,IEEE Access,journal,SJR,2025,Computer Science (miscellaneous),Q1,yes,"SCImago (rank list)",published 2026; latest ranked year 2025
+S004,Issues in Information Systems,journal,SJR,2025,"Business, Management and Accounting (misc.)",Q4,no,"SCImago (rank list)",
+S006,Academic Journal of Computing & Information Science,journal,SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S014,Medicine Science (International Medical Journal),journal,SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S016,Scientific Reports,journal,SJR,2025,Multidisciplinary,Q1,yes,"SCImago (rank list)",
+S021,Jurnal Mandiri IT,journal,SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S036,Applied and Computational Engineering,journal (proceedings),SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S037,Journal of Mathematics and Informatics,journal,SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S045,Cancers,journal,SJR,2023,Oncology,Q1,yes,"SCImago (rank list)",Cancer Research Q2
+S054,NATURENGS MTU Journal of Engineering and Natural Sciences,journal,SJR,,,not indexed in SJR,no,"SCImago (rank list)",searched by title and ISSN
+S080,Scientific Reports,journal,SJR,2025,Multidisciplinary,Q1,yes,"SCImago (rank list)",published 2026; latest ranked year 2025
+P1,Computer Methods and Programs in Biomedicine Update,"journal (primary set P1-P8, not filtered)",SJR,2025,best category,Q1,n/a,"SCImago (rank list)",published 2026
+P2,Journal of Genetic Engineering and Biotechnology,"journal (primary set P1-P8, not filtered)",SJR,2025,best category,Q2,n/a,"SCImago (rank list)",published 2026
+P3,PLOS ONE,"journal (primary set P1-P8, not filtered)",SJR,2025,best category,Q1,n/a,"SCImago (rank list)",
+P4,BioMedInformatics,"journal (primary set P1-P8, not filtered)",SJR,2025,best category,Q1,n/a,"SCImago (rank list)",
+P5,Informatics and Health,"journal (primary set P1-P8, not filtered)",SJR,,best category,not indexed in SJR,n/a,"SCImago (rank list)",
+P6,Scientific Reports,"journal (primary set P1-P8, not filtered)",SJR,2024,best category,Q1,n/a,"SCImago (rank list)",
+P7,IEEE Access,"journal (primary set P1-P8, not filtered)",SJR,2024,best category,Q1,n/a,"SCImago (rank list)",Computer Science (misc.)
+P8,International Journal of Molecular Sciences,"journal (primary set P1-P8, not filtered)",SJR,2022,best category,Q1,n/a,"SCImago (rank list)",

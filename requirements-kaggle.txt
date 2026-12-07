@@ -1,0 +1,12 @@
+# Installed inside Kaggle notebooks on top of requirements.txt (Kaggle images already ship torch, xgboost, lightgbm, catboost).
+-r requirements.txt
+xgboost
+lightgbm
+catboost
+interpret
+tabpfn
+huggingface_hub
+treefarms
+rtdl_revisiting_models
+qiskit==2.6.2
+mlxtend==0.25.0

@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrrrrrl}
+\toprule
+cohort & model & n\_repeats & auc\_mean & auc\_sd & acc\_mean & delta\_auc\_fold\_vs\_ref & folds\_better\_than\_ref & n\_fold\_units & published\_comparison \\
+\midrule
+CGGA (primary) & P8\_voting\_FS\_ensemble & 5 & 0.831 & 0.013 & 0.766 & 0.027 & 14 & 25 & P8 reported within-CGGA 10-fold CV accuracy 0.797 (n = 286 extract) \\
+CGGA (primary) & P2\_GAM & 5 & 0.824 & 0.007 & 0.777 & 0.020 & 13 & 25 &  \\
+CGGA (primary) & P3\_RFE\_SMOTE\_voting & 5 & 0.820 & 0.023 & 0.764 & 0.005 & 14 & 25 &  \\
+CGGA (primary) & LR & 5 & 0.806 & 0.016 & 0.767 & 0.014 & 14 & 25 &  \\
+CGGA (primary) & P5\_LightGBM & 5 & 0.805 & 0.011 & 0.753 & -0.007 & 12 & 25 &  \\
+CGGA (primary) & P6\_oversampling\_ensemble & 5 & 0.805 & 0.020 & 0.747 & -0.009 & 12 & 25 &  \\
+CGGA (primary) & LR\_age\_IDH & 5 & 0.801 & 0.011 & 0.726 & 0.000 & 0 & 25 &  \\
+CGGA (primary) & RS\_stacking\_GB\_LR & 5 & 0.797 & 0.025 & 0.772 & 0.007 & 14 & 25 &  \\
+CGGA (primary) & P1\_stacking\_GB\_LR & 5 & 0.796 & 0.036 & 0.738 & -0.001 & 13 & 25 &  \\
+CGGA (primary) & P7\_XGBoost & 5 & 0.793 & 0.027 & 0.761 & -0.011 & 10 & 25 &  \\
+CGGA (primary) & HistGB & 5 & 0.789 & 0.022 & 0.746 & -0.017 & 8 & 25 &  \\
+CGGA (primary) & P4\_LASSO\_XGBoost & 5 & 0.787 & 0.017 & 0.757 & -0.021 & 10 & 25 &  \\
+CGGA (primary) & IDH\_rule & 5 & 0.754 & 0.000 & NaN & -0.064 & 5 & 25 &  \\
+\bottomrule
+\end{tabular}

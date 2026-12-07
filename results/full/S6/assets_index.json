@@ -1,0 +1,156 @@
+{
+ "tables": {
+  "M-T1_literature_summary_INTERIM": 9,
+  "M-T2_cohorts_and_cns5_adjudication": 3,
+  "S-T14_cns5_categories": 39,
+  "M-T4_main_comparison": 111,
+  "M-T4b_tests_vs_LR_age_IDH": 108,
+  "S-T16_H2_fold_averaged_sensitivity": 108,
+  "S-T1_fold_auc": 2775,
+  "S-T2_friedman_nemenyi": 37,
+  "S-T3_subgroups": 92,
+  "S-T4_failures_by_cns5_category": 156,
+  "S-T5_selective_prediction": 60,
+  "S-T6_decision_curves": 228,
+  "M-T3_reproduction_all_pipelines": 8,
+  "M-T5a_incremental_value": 50,
+  "M-T5b_leakage_optimism_LEAKY_BY_DESIGN": 3,
+  "M-T6_transport": 30,
+  "S-T19_literature_reported_accuracy": 17,
+  "S-T17_cgga_transport": 47,
+  "S-T18_cgga_internal": 13,
+  "M-T7a_explanation_stability": 9,
+  "S-T15_label_permutation_sanity": 1,
+  "S-T7_rid_full": 69,
+  "M-T7b_rid_top5": 15,
+  "M-T7c_cross_cohort_sign_consistency": 39,
+  "S-T8_survival_validity": 6,
+  "S-T9_robustness": 17,
+  "S-T10_cns5_label_task_EXPLORATORY": 3,
+  "S-T11_efficiency_cpu": 31,
+  "S-T12_xai_cross_cohort_long": 104,
+  "S-T13_site_confounding": 1,
+  "S-T21_A1_vs_LR_age_IDH": 36,
+  "S-T22_literature_gap_L-A1": 20,
+  "S-T20_component_ablation": 31,
+  "S-T20b_component_ablation_summary": 5
+ },
+ "figures": {
+  "S-F1_mean_ranks": [
+   "S-F1_mean_ranks.pdf",
+   "S-F1_mean_ranks.png"
+  ],
+  "S-F2_reliability_TCGA": [
+   "S-F2_reliability_TCGA.pdf",
+   "S-F2_reliability_TCGA.png"
+  ],
+  "S-F3_dca_TCGA": [
+   "S-F3_dca_TCGA.pdf",
+   "S-F3_dca_TCGA.png"
+  ],
+  "S-F2_reliability_MSK": [
+   "S-F2_reliability_MSK.pdf",
+   "S-F2_reliability_MSK.png"
+  ],
+  "S-F3_dca_MSK": [
+   "S-F3_dca_MSK.pdf",
+   "S-F3_dca_MSK.png"
+  ],
+  "S-F2_reliability_GLASS": [
+   "S-F2_reliability_GLASS.pdf",
+   "S-F2_reliability_GLASS.png"
+  ],
+  "S-F3_dca_GLASS": [
+   "S-F3_dca_GLASS.pdf",
+   "S-F3_dca_GLASS.png"
+  ],
+  "S-F4_subgroups_LR": [
+   "S-F4_subgroups_LR.pdf",
+   "S-F4_subgroups_LR.png"
+  ],
+  "F10_incremental_value": [
+   "F10_incremental_value.pdf",
+   "F10_incremental_value.png"
+  ],
+  "S-F5_transport_HistGB": [
+   "S-F5_transport_HistGB.pdf",
+   "S-F5_transport_HistGB.png"
+  ],
+  "S-F5_transport_IDH_rule": [
+   "S-F5_transport_IDH_rule.pdf",
+   "S-F5_transport_IDH_rule.png"
+  ],
+  "F13_transport_LR": [
+   "F13_transport_LR.pdf",
+   "F13_transport_LR.png"
+  ],
+  "S-F5_transport_LR_age_IDH": [
+   "S-F5_transport_LR_age_IDH.pdf",
+   "S-F5_transport_LR_age_IDH.png"
+  ],
+  "S-F5_transport_RS_stacking_GB_LR": [
+   "S-F5_transport_RS_stacking_GB_LR.pdf",
+   "S-F5_transport_RS_stacking_GB_LR.png"
+  ],
+  "S-F6_reliability_external_LR": [
+   "S-F6_reliability_external_LR.pdf",
+   "S-F6_reliability_external_LR.png"
+  ],
+  "S-F9_literature_protocol": [
+   "S-F9_literature_protocol.pdf",
+   "S-F9_literature_protocol.png"
+  ],
+  "F19_sign_stability_TCGA": [
+   "F19_sign_stability_TCGA.pdf",
+   "F19_sign_stability_TCGA.png"
+  ],
+  "F7_split_lottery": [
+   "F7_split_lottery.pdf",
+   "F7_split_lottery.png"
+  ],
+  "F16_km_idhwt_by_label": [
+   "F16_km_idhwt_by_label.pdf",
+   "F16_km_idhwt_by_label.png"
+  ],
+  "S-F7_learning_curve": [
+   "S-F7_learning_curve.pdf",
+   "S-F7_learning_curve.png"
+  ],
+  "F1_workflow": [
+   "F1_workflow.pdf",
+   "F1_workflow.png",
+   "F1_workflow.drawio"
+  ],
+  "F4_label_audit": [
+   "F4_label_audit.pdf",
+   "F4_label_audit.png",
+   "F4_label_audit.drawio"
+  ],
+  "S-F8_protocol": [
+   "S-F8_protocol.pdf",
+   "S-F8_protocol.png",
+   "S-F8_protocol.drawio"
+  ]
+ },
+ "skipped": {
+  "F20/M-T7d": "needs published claims for >= 2 pipelines (have 1); full-text extraction pending"
+ },
+ "stages_present": [
+  "S2",
+  "S3",
+  "S4",
+  "S5"
+ ],
+ "note": "results - validate (tools/sync_results.py) before use",
+ "H2_A1": {
+  "best": "P2_GAM",
+  "delta": 0.01151239033040874,
+  "ci90": [
+   0.0006466095646894157,
+   0.022993569379249294
+  ],
+  "equivalent": false,
+  "n_equivalent": 10,
+  "n": 12
+ }
+}

@@ -1,0 +1,18 @@
+kind,fn_rate,fp_rate,auc,fraction,n_train
+mutation-call noise,0.0,0.0,0.9048849831997932,,
+mutation-call noise,0.0,0.01,0.9018480227448953,,
+mutation-call noise,0.0,0.05,0.8492504523132592,,
+mutation-call noise,0.05,0.0,0.8836262600155079,,
+mutation-call noise,0.05,0.01,0.8886663220470407,,
+mutation-call noise,0.05,0.05,0.8801369863013699,,
+mutation-call noise,0.1,0.0,0.8847893512535538,,
+mutation-call noise,0.1,0.01,0.8727061256138537,,
+mutation-call noise,0.1,0.05,0.8133884724735073,,
+mutation-call noise,0.2,0.0,0.8517704833290256,,
+mutation-call noise,0.2,0.01,0.8356810545360559,,
+mutation-call noise,0.2,0.05,0.7969759627810804,,
+data fraction,,,0.8475704316360817,0.1,58.0
+data fraction,,,0.8694753166192815,0.25,146.0
+data fraction,,,0.8899586456448695,0.5,293.0
+data fraction,,,0.9035926596019643,0.75,440.0
+data fraction,,,0.9048849831997932,1.0,587.0

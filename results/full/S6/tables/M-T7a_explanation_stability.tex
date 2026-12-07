@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrrlrll}
+\toprule
+key & n\_models & kendall\_median & kendall\_min & kendall\_median\_excl & kendall\_min\_excl & sign\_unstable\_genes & n\_model\_types & sign\_unstable\_by\_model\_type & sign\_too\_little\_data \\
+\midrule
+stability\_TCGA\_kernel\_shap\_IDH-wt & 14 & 0.679 & 0.438 & 0.621 & 0.399 & ATRX, EGFR, PIK3CA, RB1, BCOR, FAT4 & 3 & ATRX, EGFR, CIC, FUBP1, BCOR, FAT4 & CIC, FUBP1, NOTCH1, IDH2 \\
+stability\_TCGA\_kernel\_shap\_all & 14 & 0.706 & 0.463 & 0.637 & 0.345 & ATRX, EGFR, CIC, PIK3CA, FUBP1, RB1, BCOR, FAT4 & 3 & ATRX, EGFR, CIC, FUBP1, BCOR, FAT4 &  \\
+stability\_TCGA\_permutation\_all & 14 & 0.495 & 0.273 & 0.357 & 0.029 & ATRX, EGFR, CIC, PIK3CA, FUBP1, RB1, BCOR, FAT4 & 3 & ATRX, EGFR, CIC, BCOR, FAT4 &  \\
+stability\_MSK\_kernel\_shap\_IDH-wt & 7 & 0.787 & 0.705 & 0.742 & 0.632 & ATRX, NF1, GRIN2A & 5 & ATRX, PIK3CA, NOTCH1, BCOR, GRIN2A, PDGFRA & CIC \\
+stability\_MSK\_kernel\_shap\_all & 7 & 0.763 & 0.640 & 0.786 & 0.679 & NF1, BCOR & 5 & PIK3CA, FUBP1, NOTCH1, BCOR, SMARCA4, GRIN2A &  \\
+stability\_MSK\_permutation\_all & 7 & 0.448 & 0.129 & 0.376 & 0.048 & NF1, BCOR & 5 & TP53, PIK3CA, PIK3R1, FUBP1, NOTCH1, BCOR, GRIN2A, PDGFRA &  \\
+stability\_GLASS\_kernel\_shap\_IDH-wt & 9 & 0.648 & 0.529 & 0.537 & 0.388 & NF1, RB1, NOTCH1, CSMD3 & 4 & PIK3R1, RB1, CSMD3, GRIN2A & ATRX \\
+stability\_GLASS\_kernel\_shap\_all & 9 & 0.635 & 0.432 & 0.520 & 0.258 & NF1, NOTCH1 & 4 & CSMD3, SMARCA4, GRIN2A & FAT4 \\
+stability\_GLASS\_permutation\_all & 9 & 0.438 & 0.022 & 0.323 & -0.262 & MUC16, PIK3CA, NF1, PIK3R1, RB1, NOTCH1, BCOR, CSMD3, GRIN2A & 4 & MUC16, PIK3CA, PIK3R1, RB1, BCOR, CSMD3, GRIN2A &  \\
+\bottomrule
+\end{tabular}
