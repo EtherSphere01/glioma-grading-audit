@@ -1,6 +1,6 @@
 # Published accuracies in glioma grading reflect evaluation protocol more than model choice
 
-Code, results, review records and Additional analysis for the article **"Published accuracies in glioma grading reflect evaluation protocol more than model choice"** (Md. Naimur Rahman, Sabbir Ahmed, Faiza Binte Zaman, Touhid Alam, Md Kishor Morol), submitted to *Patterns* (Cell Press).
+Code, results, review records and Additional analysis for the article **"Published accuracies in glioma grading reflect evaluation protocol more than model choice"** (Md Naimur Rahman, Sabbir Ahmed, Faiza Binte Zaman, Touhid Alam, Md Kishor Morol), submitted to *Patterns* (Cell Press).
 
 The code re-runs our audit of machine-learning glioma grading from the public data (analysis plan locked in version control before the
 main runs; every later analysis labelled post hoc), and the evaluation protocol can be reused on other clinical prediction tasks.

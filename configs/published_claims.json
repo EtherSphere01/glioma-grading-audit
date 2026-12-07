@@ -22,22 +22,22 @@
   "text_note": "text calls TP53 and PTEN 'negative indicators' (may refer to tumour-suppressor biology rather than the SHAP sign)"
  },
  "P2_GAM": {
-  "source": "pending full text",
+  "source": "not reported in the paper text",
   "text_claims": {},
   "figure_claims": {}
  },
  "P4_LASSO_XGBoost": {
-  "source": "pending full text",
+  "source": "not reported in the paper text",
   "text_claims": {},
   "figure_claims": {}
  },
  "P5_LightGBM": {
-  "source": "pending full text",
+  "source": "not reported in the paper text",
   "text_claims": {},
   "figure_claims": {}
  },
  "P7_XGBoost": {
-  "source": "pending full text",
+  "source": "not reported in the paper text",
   "text_claims": {},
   "figure_claims": {}
  }

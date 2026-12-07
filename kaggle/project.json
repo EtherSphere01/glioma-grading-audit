@@ -1,7 +1,7 @@
 {
- "repo_https": "<your git remote>",
+ "repo_https": "https://github.com/EtherSphere01/glioma-grading-audit",
  "branch": "main",
- "hf_repo": "<namespace>/<results-store>",
+ "hf_repo": "auto/gaudit-results",
  "slug_prefix": "gaudit",
  "kaggle_users": {
   "a": "KAGGLE_USER_A",

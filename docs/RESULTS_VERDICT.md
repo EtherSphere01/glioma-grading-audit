@@ -28,7 +28,7 @@ Runs: S1–S3, S5 on 091bac7; S4 TCGA / MSK+GLASS CPU on 4c4bf45; S4 GPU on 203a
 1. H2 primary vs sensitivity disagree; both are reported (D-H2-estimator, with its timing).
 2. P2–P8 now follow their full texts (D-FULLTEXT, run aa6d00d); P2 (EBM in place of the authors' MATLAB GAM) and P4 (Boruta/SHAP selection approximated by L1) remain flagged approximate. F20 still skipped (published claims for < 2 pipelines encoded).
 3. Labels: rule-based adjudication from measured markers only; no neuropathologist review was available (D-NO-NEUROPATH).
-4. NAIM not run (authorisation pending); TabPFN v2 untuned by design.
+4. NAIM not run (third-party code not vendored); TabPFN v2 untuned by design.
 5. The reference study's authors could not be contacted (D-NO-AUTHOR-CONTACT); the reproduction gap is reported without their explanation.
 
 ## Independent recheck
