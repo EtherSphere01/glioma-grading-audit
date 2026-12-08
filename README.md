@@ -1,5 +1,7 @@
 # Published accuracies in glioma grading reflect evaluation protocol more than model choice
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24967134
+
 Code, results, review records and Additional analysis for the article **"Published accuracies in glioma grading reflect evaluation protocol more than model choice"** (Md Naimur Rahman, Sabbir Ahmed, Faiza Binte Zaman, Touhid Alam, Md Kishor Morol), submitted to *Patterns* (Cell Press).
 
 The code re-runs our audit of machine-learning glioma grading from the public data (analysis plan locked in version control before the
@@ -173,7 +175,7 @@ Every table and figure of the article is generated from `results/full/` (`python
 
 ## Citation
 
-Please cite the article (details will be added on publication) and this repository (https://github.com/EtherSphere01/glioma-grading-audit).
+Please cite the article (details will be added on publication) and the archived version of this repository on Zenodo: https://doi.org/10.5281/zenodo.24967134 (DOI 10.5281/zenodo.24967134). Repository: https://github.com/EtherSphere01/glioma-grading-audit.
 
 ## Licence
 
